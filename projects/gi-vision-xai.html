@@ -72,7 +72,16 @@
       </div>
     </section>
 
-    
+    <section class="band" style="border-bottom:1px solid var(--line)">
+          <p class="band-eyebrow">Interactive Explorer</p>
+          <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">Evaluation <em>Plots.</em></h2>
+          <div class="lang-tabs" style="margin-top:1.1rem">
+            <button type="button" class="lang-tab is-active" data-img="../assets/projects/gi-vision-xai/confusion-matrix.png">Confusion Matrix</button>
+            <button type="button" class="lang-tab" data-img="../assets/projects/gi-vision-xai/roc-pr.png">ROC / PR Curves</button>
+            <button type="button" class="lang-tab" data-img="../assets/projects/gi-vision-xai/macro-f1.png">Validation Macro F1</button>
+          </div>
+          <div class="case-cover" style="background:#fff;padding:12px;margin-top:0.5rem"><img id="gi-preview" src="../assets/projects/gi-vision-xai/confusion-matrix.png" alt="GI-Vision XAI evaluation plot" style="max-height:540px;object-fit:contain;margin:auto" /></div>
+        </section>
 
     <section class="band" style="border-bottom:1px solid var(--line)">
       <p class="band-eyebrow">Authentic Artifacts</p>
@@ -100,7 +109,7 @@
       try{localStorage.setItem('om_theme',n);}catch(e){}
       btn.textContent=n==='dark'?'Light':'Dark';
     });
-    
+    document.querySelectorAll('.lang-tab').forEach(t=>t.addEventListener('click',()=>{document.querySelectorAll('.lang-tab').forEach(x=>x.classList.remove('is-active'));t.classList.add('is-active');document.getElementById('gi-preview').src=t.dataset.img;}));
   </script>
 </body>
 </html>

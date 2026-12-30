@@ -72,7 +72,16 @@
       </div>
     </section>
 
-    
+    <section class="band" style="border-bottom:1px solid var(--line)">
+          <p class="band-eyebrow">Interactive Preview</p>
+          <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">Desktop <em>Captures.</em></h2>
+          <div class="lang-tabs" style="margin-top:1.1rem">
+            <button type="button" class="lang-tab is-active" data-img="../assets/projects/hyperluma/screen-1.png">ROI + Grad-CAM + Spectrum</button>
+            <button type="button" class="lang-tab" data-img="../assets/projects/hyperluma/screen-2.png">Screen 2</button>
+            <button type="button" class="lang-tab" data-img="../assets/projects/hyperluma/screen-3.png">Screen 3</button>
+          </div>
+          <div class="case-cover" style="margin-top:0.5rem"><img id="hl-preview" src="../assets/projects/hyperluma/screen-1.png" alt="HYPERLUMA desktop capture" /></div>
+        </section>
 
     <section class="band" style="border-bottom:1px solid var(--line)">
       <p class="band-eyebrow">Authentic Artifacts</p>
@@ -100,7 +109,7 @@
       try{localStorage.setItem('om_theme',n);}catch(e){}
       btn.textContent=n==='dark'?'Light':'Dark';
     });
-    
+    document.querySelectorAll('.lang-tab').forEach(t=>t.addEventListener('click',()=>{document.querySelectorAll('.lang-tab').forEach(x=>x.classList.remove('is-active'));t.classList.add('is-active');document.getElementById('hl-preview').src=t.dataset.img;}));
   </script>
 </body>
 </html>

@@ -71,12 +71,25 @@
       </div>
     </section>
 
-    
+    <section class="band" style="border-bottom:1px solid var(--line)">
+          <p class="band-eyebrow">Authentic Comparison</p>
+          <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">Before &amp; After <em>Restoration Slider.</em></h2>
+          <p class="band-intro">Drag the handle to compare the real degraded SEM input against Restormer’s actual restored output cropped directly from <code>Outputs/Output_Imgs/Test_Outputs/Restormer_test_comparison.png</code>.</p>
+          <div class="ba-wrap" id="ba-wrap">
+            <img src="../assets/projects/ai-restoration-studio/sample-input.png" alt="Degraded SEM input image" />
+            <img id="ba-after" class="ba-after" src="../assets/projects/ai-restoration-studio/sample-restored.png" alt="Restormer restored SEM output" />
+            <div id="ba-divider" class="ba-divider"></div>
+            <span class="ba-tag ba-tag-left">DEGRADED INPUT</span>
+            <span class="ba-tag ba-tag-right">RESTORMER OUTPUT</span>
+          </div>
+          <label for="ba-range" class="sr-only">Slide to compare degraded input and Restormer restored output</label>
+          <input id="ba-range" class="ba-range" type="range" min="0" max="100" value="50" />
+        </section>
 
     <section class="band" style="border-bottom:1px solid var(--line)">
       <p class="band-eyebrow">Authentic Artifacts</p>
       <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">Evidence &amp; <em>Visuals.</em></h2>
-      <div class="case-gallery"><figure><img src="../assets/projects/ai-restoration-studio/restormer-curves.png" alt="Restormer training loss and learning-rate curves" loading="lazy"/><figcaption>Restormer training loss and learning-rate curves</figcaption></figure><figure><img src="../assets/projects/ai-restoration-studio/edsr-curves.png" alt="EDSR 2× super-resolution training curves" loading="lazy"/><figcaption>EDSR 2× super-resolution training curves</figcaption></figure></div>
+      <div class="case-gallery"><figure><img src="../assets/projects/ai-restoration-studio/sample-triplet.png" alt="Real Restormer test output: Input · Prediction · Ground Truth (HR)" loading="lazy"/><figcaption>Real Restormer test output: Input · Prediction · Ground Truth (HR)</figcaption></figure><figure><img src="../assets/projects/ai-restoration-studio/restormer-curves.png" alt="Restormer training loss and learning-rate curves" loading="lazy"/><figcaption>Restormer training loss and learning-rate curves</figcaption></figure><figure><img src="../assets/projects/ai-restoration-studio/edsr-curves.png" alt="EDSR 2× super-resolution training curves" loading="lazy"/><figcaption>EDSR 2× super-resolution training curves</figcaption></figure></div>
       <div class="case-limit">
         <strong>Scientific Scope &amp; Limitations:</strong> Research tool for microscopy and semiconductor inspection. Learned restoration models can suppress faint genuine features or synthesize plausible-looking artifacts; outputs must be interpreted cautiously.
       </div>
@@ -99,7 +112,8 @@
       try{localStorage.setItem('om_theme',n);}catch(e){}
       btn.textContent=n==='dark'?'Light':'Dark';
     });
-    
+    const rng=document.getElementById('ba-range'),aft=document.getElementById('ba-after'),div=document.getElementById('ba-divider');
+rng.addEventListener('input',()=>{const v=rng.value;aft.style.clipPath=`inset(0 0 0 ${v}%)`;div.style.left=`${v}%`;});
   </script>
 </body>
 </html>

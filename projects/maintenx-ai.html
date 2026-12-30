@@ -73,12 +73,21 @@
       </div>
     </section>
 
-    
+    <section class="band" style="border-bottom:1px solid var(--line)">
+          <p class="band-eyebrow">Interactive Benchmark</p>
+          <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">FD001 Test <em>RMSE Explorer.</em></h2>
+          <div class="lang-tabs" role="tablist" aria-label="RMSE evaluation mode" style="margin-top:1.1rem">
+            <button type="button" class="lang-tab is-active" data-mode="cap">Capped (125 cyc)</button>
+            <button type="button" class="lang-tab" data-mode="uncap">Uncapped</button>
+          </div>
+          <div class="bench-list" id="mx-bench"></div>
+          <p class="showcase-note" style="margin-top:0.9rem">Lower RMSE is better. Official FD001 test partition (100 engines) is a historical benchmark comparison, not a newly unseen blind holdout.</p>
+        </section>
 
     <section class="band" style="border-bottom:1px solid var(--line)">
       <p class="band-eyebrow">Authentic Artifacts</p>
       <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">Evidence &amp; <em>Visuals.</em></h2>
-      <div class="case-gallery"><figure><img src="../assets/projects/maintenx-ai/trajectories.png" alt="NASA C-MAPSS FD001 sensor degradation trajectories" loading="lazy"/><figcaption>NASA C-MAPSS FD001 sensor degradation trajectories</figcaption></figure><figure><img src="../assets/projects/maintenx-ai/diagnostics.png" alt="Champion model residual & prediction diagnostics" loading="lazy"/><figcaption>Champion model residual & prediction diagnostics</figcaption></figure><figure><img src="../assets/projects/maintenx-ai/comparison.png" alt="Model comparison across baselines, XGBoost, and deep sequence models" loading="lazy"/><figcaption>Model comparison across baselines, XGBoost, and deep sequence models</figcaption></figure><figure><img src="../assets/projects/maintenx-ai/cover-raw.png" alt="MaintenX AI cinematic product thumbnail" loading="lazy"/><figcaption>MaintenX AI cinematic product thumbnail</figcaption></figure></div>
+      <div class="case-gallery"><figure><img src="../assets/projects/maintenx-ai/trajectories.png" alt="NASA C-MAPSS FD001 sensor degradation trajectories" loading="lazy"/><figcaption>NASA C-MAPSS FD001 sensor degradation trajectories</figcaption></figure><figure><img src="../assets/projects/maintenx-ai/diagnostics.png" alt="Champion model residual & prediction diagnostics" loading="lazy"/><figcaption>Champion model residual & prediction diagnostics</figcaption></figure><figure><img src="../assets/projects/maintenx-ai/comparison.png" alt="Model comparison across baselines, XGBoost, and deep sequence models" loading="lazy"/><figcaption>Model comparison across baselines, XGBoost, and deep sequence models</figcaption></figure><figure><img src="../assets/projects/maintenx-ai/cover-raw.png" alt="MaintenX AI product visual" loading="lazy"/><figcaption>MaintenX AI product visual</figcaption></figure></div>
       <div class="case-limit">
         <strong>Scientific Scope &amp; Limitations:</strong> Trained and evaluated exclusively on simulated NASA C-MAPSS FD001 turbofan degradation data. Not a certified industrial control system. Official FD001 test metrics are historical benchmark comparisons, not a newly unseen blind holdout.
       </div>
@@ -101,7 +110,24 @@
       try{localStorage.setItem('om_theme',n);}catch(e){}
       btn.textContent=n==='dark'?'Light':'Dark';
     });
-    
+    const mxData=[
+  {name:'GRU (offline GPU)',sub:'Research leader · Kaggle T4',cap:14.08,uncap:15.23,muted:false},
+  {name:'XGBoost v2.0.0',sub:'Active served champion',cap:15.83,uncap:17.07,muted:false},
+  {name:'Ridge Regression',sub:'Linear baseline',cap:17.41,uncap:18.65,muted:true},
+  {name:'Median Baseline',sub:'Dummy reference',cap:49.20,uncap:49.82,muted:true}
+];
+function renderMx(mode){
+  const max=52;
+  document.getElementById('mx-bench').innerHTML=mxData.map(d=>{
+    const v=d[mode];const pct=Math.max(4,(v/max)*100).toFixed(1);
+    return `<div class="bench-row"><div class="bench-label">${d.name}<small>${d.sub}</small></div><div class="bench-track"><div class="bench-fill ${d.muted?'is-muted':''}" style="width:${pct}%"></div></div><div class="bench-val">${v.toFixed(2)}</div></div>`;
+  }).join('');
+}
+renderMx('cap');
+document.querySelectorAll('.lang-tab').forEach(t=>t.addEventListener('click',()=>{
+  document.querySelectorAll('.lang-tab').forEach(x=>x.classList.remove('is-active'));
+  t.classList.add('is-active');renderMx(t.dataset.mode);
+}));
   </script>
 </body>
 </html>

@@ -161,8 +161,36 @@ PAGES = [
             ("trajectories.png", "NASA C-MAPSS FD001 sensor degradation trajectories"),
             ("diagnostics.png", "Champion model residual & prediction diagnostics"),
             ("comparison.png", "Model comparison across baselines, XGBoost, and deep sequence models"),
-            ("cover-raw.png", "MaintenX AI cinematic product thumbnail"),
+            ("cover-raw.png", "MaintenX AI product visual"),
         ],
+        extra_section="""<section class="band" style="border-bottom:1px solid var(--line)">
+          <p class="band-eyebrow">Interactive Benchmark</p>
+          <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">FD001 Test <em>RMSE Explorer.</em></h2>
+          <div class="lang-tabs" role="tablist" aria-label="RMSE evaluation mode" style="margin-top:1.1rem">
+            <button type="button" class="lang-tab is-active" data-mode="cap">Capped (125 cyc)</button>
+            <button type="button" class="lang-tab" data-mode="uncap">Uncapped</button>
+          </div>
+          <div class="bench-list" id="mx-bench"></div>
+          <p class="showcase-note" style="margin-top:0.9rem">Lower RMSE is better. Official FD001 test partition (100 engines) is a historical benchmark comparison, not a newly unseen blind holdout.</p>
+        </section>""",
+        extra_js="""const mxData=[
+  {name:'GRU (offline GPU)',sub:'Research leader · Kaggle T4',cap:14.08,uncap:15.23,muted:false},
+  {name:'XGBoost v2.0.0',sub:'Active served champion',cap:15.83,uncap:17.07,muted:false},
+  {name:'Ridge Regression',sub:'Linear baseline',cap:17.41,uncap:18.65,muted:true},
+  {name:'Median Baseline',sub:'Dummy reference',cap:49.20,uncap:49.82,muted:true}
+];
+function renderMx(mode){
+  const max=52;
+  document.getElementById('mx-bench').innerHTML=mxData.map(d=>{
+    const v=d[mode];const pct=Math.max(4,(v/max)*100).toFixed(1);
+    return `<div class="bench-row"><div class="bench-label">${d.name}<small>${d.sub}</small></div><div class="bench-track"><div class="bench-fill ${d.muted?'is-muted':''}" style="width:${pct}%"></div></div><div class="bench-val">${v.toFixed(2)}</div></div>`;
+  }).join('');
+}
+renderMx('cap');
+document.querySelectorAll('.lang-tab').forEach(t=>t.addEventListener('click',()=>{
+  document.querySelectorAll('.lang-tab').forEach(x=>x.classList.remove('is-active'));
+  t.classList.add('is-active');renderMx(t.dataset.mode);
+}));""",
     ),
     page_shell(
         slug="gi-vision-xai",
@@ -195,6 +223,17 @@ PAGES = [
             ("macro-f1.png", "Validation Macro F1 progression"),
             ("logo.png", "GI-Vision XAI standalone application identity"),
         ],
+        extra_section="""<section class="band" style="border-bottom:1px solid var(--line)">
+          <p class="band-eyebrow">Interactive Explorer</p>
+          <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">Evaluation <em>Plots.</em></h2>
+          <div class="lang-tabs" style="margin-top:1.1rem">
+            <button type="button" class="lang-tab is-active" data-img="../assets/projects/gi-vision-xai/confusion-matrix.png">Confusion Matrix</button>
+            <button type="button" class="lang-tab" data-img="../assets/projects/gi-vision-xai/roc-pr.png">ROC / PR Curves</button>
+            <button type="button" class="lang-tab" data-img="../assets/projects/gi-vision-xai/macro-f1.png">Validation Macro F1</button>
+          </div>
+          <div class="case-cover" style="background:#fff;padding:12px;margin-top:0.5rem"><img id="gi-preview" src="../assets/projects/gi-vision-xai/confusion-matrix.png" alt="GI-Vision XAI evaluation plot" style="max-height:540px;object-fit:contain;margin:auto" /></div>
+        </section>""",
+        extra_js="""document.querySelectorAll('.lang-tab').forEach(t=>t.addEventListener('click',()=>{document.querySelectorAll('.lang-tab').forEach(x=>x.classList.remove('is-active'));t.classList.add('is-active');document.getElementById('gi-preview').src=t.dataset.img;}));""",
     ),
     page_shell(
         slug="verinexxa-ai",
@@ -231,6 +270,17 @@ PAGES = [
             ("architecture.png", "Deterministic-first system architecture diagram"),
             ("cover-raw.png", "VeriNexxa AI product demo thumbnail"),
         ],
+        extra_section="""<section class="band" style="border-bottom:1px solid var(--line)">
+          <p class="band-eyebrow">Interactive Preview</p>
+          <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">Workspace &amp; <em>Architecture.</em></h2>
+          <div class="lang-tabs" style="margin-top:1.1rem">
+            <button type="button" class="lang-tab is-active" data-img="../assets/projects/verinexxa-ai/workspace-dark.png">Dark Workspace</button>
+            <button type="button" class="lang-tab" data-img="../assets/projects/verinexxa-ai/workspace-overview.png">Overview</button>
+            <button type="button" class="lang-tab" data-img="../assets/projects/verinexxa-ai/architecture.png">Architecture</button>
+          </div>
+          <div class="case-cover" style="margin-top:0.5rem"><img id="vn-preview" src="../assets/projects/verinexxa-ai/workspace-dark.png" alt="VeriNexxa AI view" /></div>
+        </section>""",
+        extra_js="""document.querySelectorAll('.lang-tab').forEach(t=>t.addEventListener('click',()=>{document.querySelectorAll('.lang-tab').forEach(x=>x.classList.remove('is-active'));t.classList.add('is-active');document.getElementById('vn-preview').src=t.dataset.img;}));""",
     ),
     page_shell(
         slug="ai-restoration-studio",
@@ -259,9 +309,26 @@ PAGES = [
         limitation="Research tool for microscopy and semiconductor inspection. Learned restoration models can suppress faint genuine features or synthesize plausible-looking artifacts; outputs must be interpreted cautiously.",
         tech=["Python", "PyTorch", "Restormer", "EDSR", "PyQt6", "CUDA"],
         gallery=[
+            ("sample-triplet.png", "Real Restormer test output: Input · Prediction · Ground Truth (HR)"),
             ("restormer-curves.png", "Restormer training loss and learning-rate curves"),
             ("edsr-curves.png", "EDSR 2× super-resolution training curves"),
         ],
+        extra_section="""<section class="band" style="border-bottom:1px solid var(--line)">
+          <p class="band-eyebrow">Authentic Comparison</p>
+          <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">Before &amp; After <em>Restoration Slider.</em></h2>
+          <p class="band-intro">Drag the handle to compare the real degraded SEM input against Restormer’s actual restored output cropped directly from <code>Outputs/Output_Imgs/Test_Outputs/Restormer_test_comparison.png</code>.</p>
+          <div class="ba-wrap" id="ba-wrap">
+            <img src="../assets/projects/ai-restoration-studio/sample-input.png" alt="Degraded SEM input image" />
+            <img id="ba-after" class="ba-after" src="../assets/projects/ai-restoration-studio/sample-restored.png" alt="Restormer restored SEM output" />
+            <div id="ba-divider" class="ba-divider"></div>
+            <span class="ba-tag ba-tag-left">DEGRADED INPUT</span>
+            <span class="ba-tag ba-tag-right">RESTORMER OUTPUT</span>
+          </div>
+          <label for="ba-range" class="sr-only">Slide to compare degraded input and Restormer restored output</label>
+          <input id="ba-range" class="ba-range" type="range" min="0" max="100" value="50" />
+        </section>""",
+        extra_js="""const rng=document.getElementById('ba-range'),aft=document.getElementById('ba-after'),div=document.getElementById('ba-divider');
+rng.addEventListener('input',()=>{const v=rng.value;aft.style.clipPath=`inset(0 0 0 ${v}%)`;div.style.left=`${v}%`;});""",
     ),
     page_shell(
         slug="fasalbima-sathi",
@@ -337,6 +404,17 @@ PAGES = [
             ("screen-2.png", "Additional desktop diagnostic screen capture"),
             ("screen-3.png", "Additional hyperspectral analysis view"),
         ],
+        extra_section="""<section class="band" style="border-bottom:1px solid var(--line)">
+          <p class="band-eyebrow">Interactive Preview</p>
+          <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">Desktop <em>Captures.</em></h2>
+          <div class="lang-tabs" style="margin-top:1.1rem">
+            <button type="button" class="lang-tab is-active" data-img="../assets/projects/hyperluma/screen-1.png">ROI + Grad-CAM + Spectrum</button>
+            <button type="button" class="lang-tab" data-img="../assets/projects/hyperluma/screen-2.png">Screen 2</button>
+            <button type="button" class="lang-tab" data-img="../assets/projects/hyperluma/screen-3.png">Screen 3</button>
+          </div>
+          <div class="case-cover" style="margin-top:0.5rem"><img id="hl-preview" src="../assets/projects/hyperluma/screen-1.png" alt="HYPERLUMA desktop capture" /></div>
+        </section>""",
+        extra_js="""document.querySelectorAll('.lang-tab').forEach(t=>t.addEventListener('click',()=>{document.querySelectorAll('.lang-tab').forEach(x=>x.classList.remove('is-active'));t.classList.add('is-active');document.getElementById('hl-preview').src=t.dataset.img;}));""",
     ),
 ]
 
