@@ -25,18 +25,10 @@ const el = (tag, attrs = {}, children = []) => {
   return node;
 };
 
-const FLAGSHIP_ORDER = [
-  "MaintenX-AI",
-  "GI-Vision-XAI",
-  "VeriNexxa-AI",
-  "AI-Restoration-Studio",
-  "FasalBima-Sathi",
-  "Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection",
-];
-
 function renderFlagships() {
   const byId = Object.fromEntries(state.catalog.projects.map((p) => [p.id, p]));
-  const items = FLAGSHIP_ORDER.map((id) => byId[id]).filter(Boolean);
+  const order = state.catalog.flagshipOrder || state.catalog.projects.filter((p) => p.tier === "flagship").map((p) => p.id);
+  const items = order.map((id) => byId[id]).filter(Boolean);
   const host = qs("#showcase-list");
   host.replaceChildren(
     ...items.map((p, idx) => {
@@ -48,19 +40,24 @@ function renderFlagships() {
         style: `--accent:${accent}`,
         "aria-label": `Open ${p.name} case study`,
       }, [
-        el("img", { src: p.imageUrl, alt: `${p.name} product visual`, loading: idx < 2 ? "eager" : "lazy" }),
+        el("img", { src: p.imageUrl, alt: `${p.name} application screenshot`, loading: idx < 2 ? "eager" : "lazy" }),
       ]);
 
-      const actions = [
-        el("a", { href: p.caseStudyUrl || p.url, class: "case-btn", text: "Read case study →" }),
-        el("a", { href: p.url, target: "_blank", rel: "noopener noreferrer", class: "btn-link", text: "Source code" }),
-      ];
-      if (p.liveUrl) actions.push(el("a", { href: p.liveUrl, target: "_blank", rel: "noopener noreferrer", class: "btn-link", text: "Live demo" }));
+      const actions = [];
+      if (p.liveUrl) actions.push(el("a", { href: p.liveUrl, target: "_blank", rel: "noopener noreferrer", class: "case-btn is-primary", text: "Live Application" }));
+      if (p.videoUrl) actions.push(el("a", { href: p.videoUrl, target: "_blank", rel: "noopener noreferrer", class: "case-btn", text: "Watch Demo" }));
+      actions.push(el("a", { href: p.url, target: "_blank", rel: "noopener noreferrer", class: "case-btn", text: "GitHub" }));
+      actions.push(el("a", { href: p.caseStudyUrl || p.url, class: "case-btn", text: "Case Study" }));
 
       const collab = p.isFork ? " · SMART Lab Collaboration" : "";
+      const head = el("div", { class: "showcase-head" }, [
+        p.logoUrl ? el("img", { src: p.logoUrl, alt: `${p.name} official logo`, class: "project-logo", loading: idx < 2 ? "eager" : "lazy" }) : null,
+        el("h3", { text: p.name }),
+      ]);
+
       const copy = el("div", { class: "showcase-copy", style: `--accent:${accent}` }, [
         el("div", { class: "showcase-index", text: `${num} — ${p.type.toUpperCase()}${collab}` }),
-        el("h3", { text: p.name }),
+        head,
         el("p", { text: p.description }),
         p.metricBadge ? el("div", { class: "showcase-metric", text: p.metricBadge }) : null,
         p.limitation ? el("p", { class: "showcase-note", text: p.limitation }) : null,

@@ -6,16 +6,9 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 
 
-def build_flagship_cards(projects: list[dict], portfolio_url: str) -> str:
-    order = [
-        "MaintenX-AI",
-        "GI-Vision-XAI",
-        "VeriNexxa-AI",
-        "AI-Restoration-Studio",
-        "FasalBima-Sathi",
-        "Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection",
-    ]
+def build_flagship_cards(projects: list[dict], flagship_order: list[str], portfolio_url: str) -> str:
     by_id = {p["id"]: p for p in projects}
+    order = flagship_order or [p["id"] for p in projects if p.get("tier") == "flagship"]
     ordered = [by_id[k] for k in order if k in by_id]
 
     rows = []
@@ -31,20 +24,27 @@ def build_flagship_cards(projects: list[dict], portfolio_url: str) -> str:
                 f"<img src=\"{img_src}\" alt=\"{p['name']} preview\" width=\"100%\"/>"
                 f"</a><br/>"
             )
-            links = [f"[Case Study]({case_url})", f"[Code]({p['url']})"]
+            links = []
             if p.get("liveUrl"):
-                links.append(f"[Live Demo]({p['liveUrl']})")
+                links.append(f"[Live Application]({p['liveUrl']})")
+            if p.get("videoUrl"):
+                links.append(f"[Watch Demo]({p['videoUrl']})")
+            links.append(f"[GitHub]({p['url']})")
+            links.append(f"[Case Study]({case_url})")
             collab = " · <em>SMART Lab collab</em>" if p.get("isFork") else ""
             metric = f"<sub><code>{p['metricBadge']}</code></sub><br/>" if p.get("metricBadge") else ""
+            logo_tag = f"<img src=\"{p['logoUrl']}\" alt=\"{p['name']} logo\" height=\"20\" align=\"absmiddle\"/> &nbsp;" if p.get("logoUrl") else ""
             cells.append(
                 f"<td width=\"50%\" valign=\"top\">\n"
                 f"{thumb}"
-                f"<strong><a href=\"{case_url}\">{p['name']}</a></strong>{collab}<br/>\n"
+                f"{logo_tag}<strong><a href=\"{case_url}\">{p['name']}</a></strong>{collab}<br/>\n"
                 f"{metric}"
                 f"{p['description']}<br/>\n"
                 f"<sub>{' · '.join(links)}</sub>\n"
                 f"</td>"
             )
+        if len(cells) == 1:
+            cells.append("<td width=\"50%\"></td>")
         rows.append("<tr>\n" + "\n".join(cells) + "\n</tr>")
     return "<table>\n" + "\n".join(rows) + "\n</table>"
 
@@ -100,7 +100,7 @@ def main():
     n_collab = catalog["collaborativeForkRepos"]
     n_domains = len(profile["domains"])
 
-    flagship_table = build_flagship_cards(catalog["projects"], portfolio)
+    flagship_table = build_flagship_cards(catalog["projects"], catalog.get("flagshipOrder", []), portfolio)
     atlas_tables = build_atlas_tables(profile["domains"], catalog["projects"], portfolio)
 
     sec_rows = [

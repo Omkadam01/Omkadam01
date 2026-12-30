@@ -33,7 +33,7 @@
       ],
       "tier": "flagship",
       "type": "Live Web Application",
-      "description": "Source-grounded PMFBY crop insurance assistant in English, Marathi, and Hindi with deterministic Decimal estimates and offline claim checklists.",
+      "description": "A multilingual, source-grounded AI assistant that simplifies crop insurance for Indian farmers through intelligent PMFBY policy guidance, premium estimation, voice assistance and personalized claim preparation in English, Hindi and Marathi.",
       "highlights": [
         "LangGraph agent with Chroma top-5 retrieval, PDF page citations, human-in-the-loop approval via native interrupts, and Groq/Gemini fallback.",
         "Pure-Python Decimal premium estimator enforcing statutory caps (Kharif 2%, Rabi 1.5%, commercial 5%) and unit isolation (ha/acre).",
@@ -57,7 +57,7 @@
       "pushedAt": "2026-12-30",
       "createdAt": "2026-12-30",
       "liveUrl": "https://fasalbima-sathi.onrender.com/",
-      "videoUrl": "https://github.com/Omkadam01/FasalBima-Sathi/blob/main/docs/demo.mp4",
+      "videoUrl": "https://drive.google.com/file/d/1vNWJ1aUgT-T9yF5BkM_MHyvMGO0--0x7/view",
       "reportUrl": "https://github.com/Omkadam01/FasalBima-Sathi/blob/main/docs/TECHNICAL_REPORT.md",
       "release": "v1.0.0",
       "imageUrl": "./assets/projects/fasalbima-sathi/cover.png",
@@ -70,7 +70,8 @@
       "slug": "fasalbima-sathi",
       "accent": "#9CC27E",
       "caseStudyUrl": "./projects/fasalbima-sathi.html",
-      "readmeImageUrl": "./assets/projects/fasalbima-sathi/cover.png"
+      "readmeImageUrl": "./assets/projects/fasalbima-sathi/cover.png",
+      "logoUrl": "./assets/projects/fasalbima-sathi/logo.svg"
     },
     {
       "id": "MaintenX-AI",
@@ -84,7 +85,7 @@
       ],
       "tier": "flagship",
       "type": "Platform & MLOps",
-      "description": "Industrial predictive maintenance & RUL forecasting platform with conformal uncertainty, drift monitoring, SHAP explainability, and MLflow/DVC pipelines.",
+      "description": "An end-to-end industrial AI platform that predicts equipment remaining useful life, detects failure risks, monitors model drift and supports predictive maintenance through explainable machine learning and automated MLOps workflows.",
       "highlights": [
         "Historical capped FD001 test RMSE of 15.83 (17.07 uncapped) for served XGBoost champion; offline GRU research leader at 14.08 (cap 125).",
         "18.52× local vectorized NumPy pipeline speedup (272.56 ms → 14.71 ms); 31.70 ms median HTTP inference latency.",
@@ -109,7 +110,7 @@
       "pushedAt": "2026-12-29",
       "createdAt": "2026-12-28",
       "liveUrl": "https://maintenx-ai.onrender.com/",
-      "videoUrl": "https://github.com/Omkadam01/MaintenX-AI/releases/download/v2.1.0/MaintenX-AI-Cinematic-Demo.mp4",
+      "videoUrl": "https://drive.google.com/file/d/1tL-c51d3oU3cQYjIGvxCTMBoGKHMHoK4/view",
       "reportUrl": "https://github.com/Omkadam01/MaintenX-AI/blob/main/docs/MaintenX-AI-Technical-Report.pdf",
       "release": "v2.1.0",
       "imageUrl": "./assets/projects/maintenx-ai/cover.png",
@@ -122,7 +123,8 @@
       "slug": "maintenx-ai",
       "accent": "#E0A85C",
       "caseStudyUrl": "./projects/maintenx-ai.html",
-      "readmeImageUrl": "./assets/projects/maintenx-ai/cover.png"
+      "readmeImageUrl": "./assets/projects/maintenx-ai/cover.png",
+      "logoUrl": "./assets/projects/maintenx-ai/logo.svg"
     },
     {
       "id": "VeriNexxa-AI",
@@ -136,7 +138,7 @@
       ],
       "tier": "flagship",
       "type": "Enterprise Platform",
-      "description": "Explainable, human-in-the-loop healthcare payment integrity workspace for claims edits, cross-claim pattern detection, and temporal policy intelligence.",
+      "description": "An AI-powered healthcare claims intelligence platform that identifies suspicious billing patterns, retrieves policy-grounded evidence and streamlines audit workflows through explainable analytics and human-supervised decision support.",
       "highlights": [
         "71 tests passed with 84% statement coverage, 28.4 ms audit queue P95 latency, and 191.4 MiB peak memory in a 512 MiB Docker container.",
         "Quarter-aware PTP/MUE rule evaluation, hybrid BM25/code policy retrieval with source citation checks, and MS-DRG peer benchmarking.",
@@ -159,7 +161,7 @@
       "pushedAt": "2026-12-29",
       "createdAt": "2026-12-29",
       "liveUrl": "https://verinexxa-ai.onrender.com/",
-      "videoUrl": "https://github.com/Omkadam01/VeriNexxa-AI/releases/download/v1.0.0/VeriNexxa-AI-v1.0.0-Demo.mp4",
+      "videoUrl": "https://drive.google.com/file/d/1NH58ZPCHmzI2MRgOzS0lK6xeFw8hxmdu/view",
       "reportUrl": "https://github.com/Omkadam01/VeriNexxa-AI/blob/main/docs/ARCHITECTURE.md",
       "release": "v1.0.0",
       "imageUrl": "./assets/projects/verinexxa-ai/cover.png",
@@ -172,7 +174,8 @@
       "slug": "verinexxa-ai",
       "accent": "#63B0C4",
       "caseStudyUrl": "./projects/verinexxa-ai.html",
-      "readmeImageUrl": "./assets/projects/verinexxa-ai/cover.png"
+      "readmeImageUrl": "./assets/projects/verinexxa-ai/cover.png",
+      "logoUrl": "./assets/projects/verinexxa-ai/logo.svg"
     },
     {
       "id": "Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection",
@@ -270,7 +273,8 @@
       "slug": "ai-restoration-studio",
       "accent": "#B8C4D0",
       "caseStudyUrl": "./projects/ai-restoration-studio.html",
-      "readmeImageUrl": "./assets/projects/ai-restoration-studio/cover.png"
+      "readmeImageUrl": "./assets/projects/ai-restoration-studio/cover.png",
+      "logoUrl": "./assets/projects/ai-restoration-studio/logo.png"
     },
     {
       "id": "GI-Vision-XAI",
@@ -283,7 +287,7 @@
       ],
       "tier": "flagship",
       "type": "Research Prototype",
-      "description": "Explainable four-class gastrointestinal endoscopy image classification using ResNet-18, Grad-CAM influence maps, and a standalone PySide6 desktop app.",
+      "description": "A deep learning-powered medical imaging research platform for gastrointestinal endoscopy image classification, featuring explainable AI, uncertainty estimation, image-quality assessment and privacy-preserving browser-based inference.",
       "highlights": [
         "97.06% accuracy, 96.98% macro F1, 99.03% macro specificity, and 99.87% macro OVR AUC on a 1,805-image duplicate-grouped test split.",
         "Leakage-aware grouped split across 6,000 balanced images (2,391 train / 1,804 val / 1,805 test).",
@@ -294,6 +298,8 @@
       "tech": [
         "Python",
         "PyTorch",
+        "ONNX Runtime Web",
+        "WebAssembly",
         "ResNet-18",
         "Grad-CAM",
         "PySide6"
@@ -303,21 +309,22 @@
       "isFork": false,
       "pushedAt": "2026-08-20",
       "createdAt": "2026-08-20",
-      "liveUrl": null,
-      "videoUrl": null,
+      "liveUrl": "https://omkadam01.github.io/GI-Vision-XAI/",
+      "videoUrl": "https://drive.google.com/file/d/1dEJDnOVMRqTr33pAJPAbi3giaLNGrphu/view",
       "reportUrl": null,
-      "release": null,
+      "release": "v2.0.0",
       "imageUrl": "./assets/projects/gi-vision-xai/cover.png",
-      "metricBadge": "97.06% Acc · 96.98% Macro F1",
+      "metricBadge": "v2.0 WASM · 97.06% Acc · 96.98% F1",
       "related": [
         "Gastro-vision",
         "Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection",
         "LeafLens-XAI-Portable-Plant-Disease-Detector"
       ],
       "slug": "gi-vision-xai",
-      "accent": "#68B5A2",
+      "accent": "#4FB5A8",
       "caseStudyUrl": "./projects/gi-vision-xai.html",
-      "readmeImageUrl": "./assets/projects/gi-vision-xai/cover.png"
+      "readmeImageUrl": "./assets/projects/gi-vision-xai/cover.png",
+      "logoUrl": "./assets/projects/gi-vision-xai/logo.png"
     },
     {
       "id": "Axovrim-Toolkit-Inspector",
@@ -452,9 +459,9 @@
       "secondaryDomains": [
         "applied-ml"
       ],
-      "tier": "featured",
+      "tier": "flagship",
       "type": "Full-Stack AI App",
-      "description": "Multi-document RAG platform for conversational PDF Q&A with exact page-level citations, FAISS vector search, and Groq LLaMA 3.3 70B.",
+      "description": "A generative AI-powered document intelligence platform that enables conversational question answering across multiple PDF documents, with context-aware responses, page-level citations, semantic retrieval and persistent conversation history.",
       "highlights": [
         "Balanced FAISS retrieval across multiple uploaded PDFs using MiniLM-L6-v2 (384-d) embeddings.",
         "6-turn conversational memory persisted in SQLite with optional DuckDuckGo web search augmentation.",
@@ -476,16 +483,21 @@
       "isFork": false,
       "pushedAt": "2026-06-25",
       "createdAt": "2026-06-25",
-      "liveUrl": "https://documind-ai-beige.vercel.app",
-      "videoUrl": null,
+      "liveUrl": "https://documind-ai-beige.vercel.app/",
+      "videoUrl": "https://drive.google.com/file/d/1BVhkdhrlCVOmGRUUUyOOHXGTVyvonMZ6/view",
       "reportUrl": null,
       "release": null,
-      "imageUrl": null,
+      "imageUrl": "./assets/projects/documind-ai/cover.png",
       "metricBadge": "RAG · FAISS · LLaMA 3.3 70B",
       "related": [
         "FasalBima-Sathi",
         "VeriNexxa-AI"
-      ]
+      ],
+      "slug": "documind-ai",
+      "accent": "#8B7BFF",
+      "logoUrl": "./assets/projects/documind-ai/logo.png",
+      "readmeImageUrl": "./assets/projects/documind-ai/cover.png",
+      "caseStudyUrl": "./projects/documind-ai.html"
     },
     {
       "id": "uplift-modeling-marketing-campaign",
@@ -1095,5 +1107,14 @@
         "cnn-adversarial-robustness-analysis"
       ]
     }
+  ],
+  "flagshipOrder": [
+    "MaintenX-AI",
+    "DocuMind-AI",
+    "VeriNexxa-AI",
+    "GI-Vision-XAI",
+    "FasalBima-Sathi",
+    "AI-Restoration-Studio",
+    "Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection"
   ]
 }

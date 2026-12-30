@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 64" width="360" height="64" role="img" aria-label="MaintenX AI Logo Dark">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+  <path d="M14 45V21L26 35L32 28L38 35L50 21V45" fill="none" stroke="#f1f5f9" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 45H25L29 38L33 48L37 41L40 45H46" fill="none" stroke="#14b8a6" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="78" y="34" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="25" font-weight="700" fill="#f8fafc" letter-spacing="-0.5">Mainten<tspan fill="#14b8a6">X</tspan> AI</text>
+  <text x="78" y="50" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="10.5" font-weight="500" fill="#94a3b8" letter-spacing="1.4">INDUSTRIAL ASSET INTELLIGENCE</text>
+</svg>

@@ -77,6 +77,11 @@ def sync_repos():
             "reportUrl": cur.get("reportUrl"),
             "release": cur.get("release"),
             "imageUrl": cur.get("imageUrl"),
+            "readmeImageUrl": cur.get("readmeImageUrl"),
+            "logoUrl": cur.get("logoUrl"),
+            "slug": cur.get("slug"),
+            "accent": cur.get("accent"),
+            "caseStudyUrl": cur.get("caseStudyUrl"),
             "metricBadge": cur.get("metricBadge"),
             "related": cur.get("related", []),
         })
@@ -87,6 +92,7 @@ def sync_repos():
     new_catalog = {
         "schemaVersion": "3.0.0",
         "owner": OWNER,
+        "flagshipOrder": catalog.get("flagshipOrder", []),
         "totalPublicReposIncludingProfile": len(all_repos),
         "totalProjectRepos": len(updated),
         "originalRepos": sum(1 for p in updated if not p["isFork"]),

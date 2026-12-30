@@ -29,39 +29,47 @@ My work spans **AI, scientific research, and intelligent systems**—from indust
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://omkadam01.github.io/Omkadam01/projects/maintenx-ai.html"><img src="./assets/projects/maintenx-ai/cover.png" alt="MaintenX AI preview" width="100%"/></a><br/><strong><a href="https://omkadam01.github.io/Omkadam01/projects/maintenx-ai.html">MaintenX AI</a></strong><br/>
-<sub><code>FD001 RMSE 15.83 · 18.52× speedup</code></sub><br/>Industrial predictive maintenance & RUL forecasting platform with conformal uncertainty, drift monitoring, SHAP explainability, and MLflow/DVC pipelines.<br/>
-<sub>[Case Study](https://omkadam01.github.io/Omkadam01/projects/maintenx-ai.html) · [Code](https://github.com/Omkadam01/MaintenX-AI) · [Live Demo](https://maintenx-ai.onrender.com/)</sub>
+<a href="https://omkadam01.github.io/Omkadam01/projects/maintenx-ai.html"><img src="./assets/projects/maintenx-ai/cover.png" alt="MaintenX AI preview" width="100%"/></a><br/><img src="./assets/projects/maintenx-ai/logo.svg" alt="MaintenX AI logo" height="20" align="absmiddle"/> &nbsp;<strong><a href="https://omkadam01.github.io/Omkadam01/projects/maintenx-ai.html">MaintenX AI</a></strong><br/>
+<sub><code>FD001 RMSE 15.83 · 18.52× speedup</code></sub><br/>An end-to-end industrial AI platform that predicts equipment remaining useful life, detects failure risks, monitors model drift and supports predictive maintenance through explainable machine learning and automated MLOps workflows.<br/>
+<sub>[Live Application](https://maintenx-ai.onrender.com/) · [Watch Demo](https://drive.google.com/file/d/1tL-c51d3oU3cQYjIGvxCTMBoGKHMHoK4/view) · [GitHub](https://github.com/Omkadam01/MaintenX-AI) · [Case Study](https://omkadam01.github.io/Omkadam01/projects/maintenx-ai.html)</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://omkadam01.github.io/Omkadam01/projects/gi-vision-xai.html"><img src="./assets/projects/gi-vision-xai/cover.png" alt="GI-Vision XAI preview" width="100%"/></a><br/><strong><a href="https://omkadam01.github.io/Omkadam01/projects/gi-vision-xai.html">GI-Vision XAI</a></strong><br/>
-<sub><code>97.06% Acc · 96.98% Macro F1</code></sub><br/>Explainable four-class gastrointestinal endoscopy image classification using ResNet-18, Grad-CAM influence maps, and a standalone PySide6 desktop app.<br/>
-<sub>[Case Study](https://omkadam01.github.io/Omkadam01/projects/gi-vision-xai.html) · [Code](https://github.com/Omkadam01/GI-Vision-XAI)</sub>
+<a href="https://omkadam01.github.io/Omkadam01/projects/documind-ai.html"><img src="./assets/projects/documind-ai/cover.png" alt="DocuMind AI preview" width="100%"/></a><br/><img src="./assets/projects/documind-ai/logo.png" alt="DocuMind AI logo" height="20" align="absmiddle"/> &nbsp;<strong><a href="https://omkadam01.github.io/Omkadam01/projects/documind-ai.html">DocuMind AI</a></strong><br/>
+<sub><code>RAG · FAISS · LLaMA 3.3 70B</code></sub><br/>A generative AI-powered document intelligence platform that enables conversational question answering across multiple PDF documents, with context-aware responses, page-level citations, semantic retrieval and persistent conversation history.<br/>
+<sub>[Live Application](https://documind-ai-beige.vercel.app/) · [Watch Demo](https://drive.google.com/file/d/1BVhkdhrlCVOmGRUUUyOOHXGTVyvonMZ6/view) · [GitHub](https://github.com/Omkadam01/DocuMind-AI) · [Case Study](https://omkadam01.github.io/Omkadam01/projects/documind-ai.html)</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://omkadam01.github.io/Omkadam01/projects/verinexxa-ai.html"><img src="./assets/projects/verinexxa-ai/cover.png" alt="VeriNexxa AI preview" width="100%"/></a><br/><strong><a href="https://omkadam01.github.io/Omkadam01/projects/verinexxa-ai.html">VeriNexxa AI</a></strong><br/>
-<sub><code>71 tests · 28.4 ms P95 · 4 langs</code></sub><br/>Explainable, human-in-the-loop healthcare payment integrity workspace for claims edits, cross-claim pattern detection, and temporal policy intelligence.<br/>
-<sub>[Case Study](https://omkadam01.github.io/Omkadam01/projects/verinexxa-ai.html) · [Code](https://github.com/Omkadam01/VeriNexxa-AI) · [Live Demo](https://verinexxa-ai.onrender.com/)</sub>
+<a href="https://omkadam01.github.io/Omkadam01/projects/verinexxa-ai.html"><img src="./assets/projects/verinexxa-ai/cover.png" alt="VeriNexxa AI preview" width="100%"/></a><br/><img src="./assets/projects/verinexxa-ai/logo.svg" alt="VeriNexxa AI logo" height="20" align="absmiddle"/> &nbsp;<strong><a href="https://omkadam01.github.io/Omkadam01/projects/verinexxa-ai.html">VeriNexxa AI</a></strong><br/>
+<sub><code>71 tests · 28.4 ms P95 · 4 langs</code></sub><br/>An AI-powered healthcare claims intelligence platform that identifies suspicious billing patterns, retrieves policy-grounded evidence and streamlines audit workflows through explainable analytics and human-supervised decision support.<br/>
+<sub>[Live Application](https://verinexxa-ai.onrender.com/) · [Watch Demo](https://drive.google.com/file/d/1NH58ZPCHmzI2MRgOzS0lK6xeFw8hxmdu/view) · [GitHub](https://github.com/Omkadam01/VeriNexxa-AI) · [Case Study](https://omkadam01.github.io/Omkadam01/projects/verinexxa-ai.html)</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://omkadam01.github.io/Omkadam01/projects/ai-restoration-studio.html"><img src="./assets/projects/ai-restoration-studio/cover.png" alt="AI Restoration Studio preview" width="100%"/></a><br/><strong><a href="https://omkadam01.github.io/Omkadam01/projects/ai-restoration-studio.html">AI Restoration Studio</a></strong><br/>
+<a href="https://omkadam01.github.io/Omkadam01/projects/gi-vision-xai.html"><img src="./assets/projects/gi-vision-xai/cover.png" alt="GI-Vision XAI preview" width="100%"/></a><br/><img src="./assets/projects/gi-vision-xai/logo.png" alt="GI-Vision XAI logo" height="20" align="absmiddle"/> &nbsp;<strong><a href="https://omkadam01.github.io/Omkadam01/projects/gi-vision-xai.html">GI-Vision XAI</a></strong><br/>
+<sub><code>v2.0 WASM · 97.06% Acc · 96.98% F1</code></sub><br/>A deep learning-powered medical imaging research platform for gastrointestinal endoscopy image classification, featuring explainable AI, uncertainty estimation, image-quality assessment and privacy-preserving browser-based inference.<br/>
+<sub>[Live Application](https://omkadam01.github.io/GI-Vision-XAI/) · [Watch Demo](https://drive.google.com/file/d/1dEJDnOVMRqTr33pAJPAbi3giaLNGrphu/view) · [GitHub](https://github.com/Omkadam01/GI-Vision-XAI) · [Case Study](https://omkadam01.github.io/Omkadam01/projects/gi-vision-xai.html)</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://omkadam01.github.io/Omkadam01/projects/fasalbima-sathi.html"><img src="./assets/projects/fasalbima-sathi/cover.png" alt="FasalBima Sathi preview" width="100%"/></a><br/><img src="./assets/projects/fasalbima-sathi/logo.svg" alt="FasalBima Sathi logo" height="20" align="absmiddle"/> &nbsp;<strong><a href="https://omkadam01.github.io/Omkadam01/projects/fasalbima-sathi.html">FasalBima Sathi</a></strong><br/>
+<sub><code>EN/MR/HI · RAG + Decimal HITL</code></sub><br/>A multilingual, source-grounded AI assistant that simplifies crop insurance for Indian farmers through intelligent PMFBY policy guidance, premium estimation, voice assistance and personalized claim preparation in English, Hindi and Marathi.<br/>
+<sub>[Live Application](https://fasalbima-sathi.onrender.com/) · [Watch Demo](https://drive.google.com/file/d/1vNWJ1aUgT-T9yF5BkM_MHyvMGO0--0x7/view) · [GitHub](https://github.com/Omkadam01/FasalBima-Sathi) · [Case Study](https://omkadam01.github.io/Omkadam01/projects/fasalbima-sathi.html)</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://omkadam01.github.io/Omkadam01/projects/ai-restoration-studio.html"><img src="./assets/projects/ai-restoration-studio/cover.png" alt="AI Restoration Studio preview" width="100%"/></a><br/><img src="./assets/projects/ai-restoration-studio/logo.png" alt="AI Restoration Studio logo" height="20" align="absmiddle"/> &nbsp;<strong><a href="https://omkadam01.github.io/Omkadam01/projects/ai-restoration-studio.html">AI Restoration Studio</a></strong><br/>
 <sub><code>9 models · 4,158 paired SEM imgs</code></sub><br/>Two-stage grayscale microscopy and semiconductor image restoration pipeline (Restormer → EDSR ×2) with 9 model benchmarks and a PyQt6 desktop app.<br/>
-<sub>[Case Study](https://omkadam01.github.io/Omkadam01/projects/ai-restoration-studio.html) · [Code](https://github.com/Omkadam01/AI-Restoration-Studio)</sub>
+<sub>[GitHub](https://github.com/Omkadam01/AI-Restoration-Studio) · [Case Study](https://omkadam01.github.io/Omkadam01/projects/ai-restoration-studio.html)</sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://omkadam01.github.io/Omkadam01/projects/fasalbima-sathi.html"><img src="./assets/projects/fasalbima-sathi/cover.png" alt="FasalBima Sathi preview" width="100%"/></a><br/><strong><a href="https://omkadam01.github.io/Omkadam01/projects/fasalbima-sathi.html">FasalBima Sathi</a></strong><br/>
-<sub><code>EN/MR/HI · RAG + Decimal HITL</code></sub><br/>Source-grounded PMFBY crop insurance assistant in English, Marathi, and Hindi with deterministic Decimal estimates and offline claim checklists.<br/>
-<sub>[Case Study](https://omkadam01.github.io/Omkadam01/projects/fasalbima-sathi.html) · [Code](https://github.com/Omkadam01/FasalBima-Sathi) · [Live Demo](https://fasalbima-sathi.onrender.com/)</sub>
-</td>
 <td width="50%" valign="top">
 <a href="https://omkadam01.github.io/Omkadam01/projects/hyperluma.html"><img src="./assets/projects/hyperluma/cover.png" alt="HYPERLUMA preview" width="100%"/></a><br/><strong><a href="https://omkadam01.github.io/Omkadam01/projects/hyperluma.html">HYPERLUMA</a></strong> · <em>SMART Lab collab</em><br/>
 <sub><code>6 classes · HSI + XAI · Win/Pi</code></sub><br/>SMART Lab collaborative prototype combining hyperspectral imaging, soft-voting vision ensembles, and Grad-CAM for retinal fundus research.<br/>
-<sub>[Case Study](https://omkadam01.github.io/Omkadam01/projects/hyperluma.html) · [Code](https://github.com/Omkadam01/Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection)</sub>
+<sub>[GitHub](https://github.com/Omkadam01/Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection) · [Case Study](https://omkadam01.github.io/Omkadam01/projects/hyperluma.html)</sub>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -82,7 +90,7 @@ My work spans **AI, scientific research, and intelligent systems**—from indust
 
 | Project | Specialization | Technologies | Type | Links |
 | :--- | :--- | :--- | :--- | :--- |
-| **[MaintenX AI](https://github.com/Omkadam01/MaintenX-AI)** | Industrial predictive maintenance & RUL forecasting platform with… | `Python · XGBoost · FastAPI` | Original | [Case](https://omkadam01.github.io/Omkadam01/projects/maintenx-ai.html) · [Repo](https://github.com/Omkadam01/MaintenX-AI) · [Live](https://maintenx-ai.onrender.com/) |
+| **[MaintenX AI](https://github.com/Omkadam01/MaintenX-AI)** | An end-to-end industrial AI platform that predicts equipment rema… | `Python · XGBoost · FastAPI` | Original | [Case](https://omkadam01.github.io/Omkadam01/projects/maintenx-ai.html) · [Repo](https://github.com/Omkadam01/MaintenX-AI) · [Live](https://maintenx-ai.onrender.com/) |
 | **[AXOVRIM Toolkit Inspector](https://github.com/Omkadam01/Axovrim-Toolkit-Inspector)** | Desktop and Raspberry Pi 5 industrial toolkit inspection combinin… | `Python · YOLO · RealSense RGB-D` | Collab | [Repo](https://github.com/Omkadam01/Axovrim-Toolkit-Inspector) |
 
 </details>
@@ -93,7 +101,7 @@ My work spans **AI, scientific research, and intelligent systems**—from indust
 | Project | Specialization | Technologies | Type | Links |
 | :--- | :--- | :--- | :--- | :--- |
 | **[AI Restoration Studio](https://github.com/Omkadam01/AI-Restoration-Studio)** | Two-stage grayscale microscopy and semiconductor image restoratio… | `Python · PyTorch · Restormer` | Original | [Case](https://omkadam01.github.io/Omkadam01/projects/ai-restoration-studio.html) · [Repo](https://github.com/Omkadam01/AI-Restoration-Studio) |
-| **[GI-Vision XAI](https://github.com/Omkadam01/GI-Vision-XAI)** | Explainable four-class gastrointestinal endoscopy image classific… | `Python · PyTorch · ResNet-18` | Original | [Case](https://omkadam01.github.io/Omkadam01/projects/gi-vision-xai.html) · [Repo](https://github.com/Omkadam01/GI-Vision-XAI) |
+| **[GI-Vision XAI](https://github.com/Omkadam01/GI-Vision-XAI)** | A deep learning-powered medical imaging research platform for gas… | `Python · PyTorch · ONNX Runtime Web` | Original | [Case](https://omkadam01.github.io/Omkadam01/projects/gi-vision-xai.html) · [Repo](https://github.com/Omkadam01/GI-Vision-XAI) · [Live](https://omkadam01.github.io/GI-Vision-XAI/) |
 | **[LeafLens XAI](https://github.com/Omkadam01/LeafLens-XAI-Portable-Plant-Disease-Detector)** | Explainable grape & tomato leaf disease screening with EfficientN… | `Python · EfficientNet-B0 · Grad-CAM` | Collab | [Repo](https://github.com/Omkadam01/LeafLens-XAI-Portable-Plant-Disease-Detector) |
 | **[CepaMetric](https://github.com/Omkadam01/CepaMetric-Onion-Quality-Assessment)** | Computer vision onion quality inspection system developed as a co… | `Python · Computer Vision` | Collab | [Repo](https://github.com/Omkadam01/CepaMetric-Onion-Quality-Assessment) |
 | **[Gastro-Vision](https://github.com/Omkadam01/Gastro-vision)** | Collaborative research prototype for gastrointestinal endoscopy i… | `Python · Computer Vision` | Collab | [Repo](https://github.com/Omkadam01/Gastro-vision) |
@@ -130,8 +138,8 @@ My work spans **AI, scientific research, and intelligent systems**—from indust
 
 | Project | Specialization | Technologies | Type | Links |
 | :--- | :--- | :--- | :--- | :--- |
-| **[FasalBima Sathi](https://github.com/Omkadam01/FasalBima-Sathi)** | Source-grounded PMFBY crop insurance assistant in English, Marath… | `Python · FastAPI · LangGraph` | Original | [Case](https://omkadam01.github.io/Omkadam01/projects/fasalbima-sathi.html) · [Repo](https://github.com/Omkadam01/FasalBima-Sathi) · [Live](https://fasalbima-sathi.onrender.com/) |
-| **[DocuMind AI](https://github.com/Omkadam01/DocuMind-AI)** | Multi-document RAG platform for conversational PDF Q&A with exact… | `React · FastAPI · LangChain` | Original | [Repo](https://github.com/Omkadam01/DocuMind-AI) · [Live](https://documind-ai-beige.vercel.app) |
+| **[FasalBima Sathi](https://github.com/Omkadam01/FasalBima-Sathi)** | A multilingual, source-grounded AI assistant that simplifies crop… | `Python · FastAPI · LangGraph` | Original | [Case](https://omkadam01.github.io/Omkadam01/projects/fasalbima-sathi.html) · [Repo](https://github.com/Omkadam01/FasalBima-Sathi) · [Live](https://fasalbima-sathi.onrender.com/) |
+| **[DocuMind AI](https://github.com/Omkadam01/DocuMind-AI)** | A generative AI-powered document intelligence platform that enabl… | `React · FastAPI · LangChain` | Original | [Case](https://omkadam01.github.io/Omkadam01/projects/documind-ai.html) · [Repo](https://github.com/Omkadam01/DocuMind-AI) · [Live](https://documind-ai-beige.vercel.app/) |
 
 </details>
 
@@ -140,7 +148,7 @@ My work spans **AI, scientific research, and intelligent systems**—from indust
 
 | Project | Specialization | Technologies | Type | Links |
 | :--- | :--- | :--- | :--- | :--- |
-| **[VeriNexxa AI](https://github.com/Omkadam01/VeriNexxa-AI)** | Explainable, human-in-the-loop healthcare payment integrity works… | `Python · pandas · NumPy` | Original | [Case](https://omkadam01.github.io/Omkadam01/projects/verinexxa-ai.html) · [Repo](https://github.com/Omkadam01/VeriNexxa-AI) · [Live](https://verinexxa-ai.onrender.com/) |
+| **[VeriNexxa AI](https://github.com/Omkadam01/VeriNexxa-AI)** | An AI-powered healthcare claims intelligence platform that identi… | `Python · pandas · NumPy` | Original | [Case](https://omkadam01.github.io/Omkadam01/projects/verinexxa-ai.html) · [Repo](https://github.com/Omkadam01/VeriNexxa-AI) · [Live](https://verinexxa-ai.onrender.com/) |
 | **[Uplift Modeling](https://github.com/Omkadam01/uplift-modeling-marketing-campaign)** | Causal machine learning project comparing T-Learner and S-Learner… | `Python · Scikit-learn · Causal ML` | Original | [Repo](https://github.com/Omkadam01/uplift-modeling-marketing-campaign) |
 | **[Credit Risk Prediction](https://github.com/Omkadam01/credit-risk-prediction)** | End-to-end loan default risk modeling using XGBoost and SHAP inte… | `Python · XGBoost · SHAP` | Original | [Repo](https://github.com/Omkadam01/credit-risk-prediction) |
 | **[Customer Churn Prediction](https://github.com/Omkadam01/customer-churn-prediction)** | End-to-end telecom churn prediction using XGBoost with SHAP-based… | `Python · XGBoost · SHAP` | Original | [Repo](https://github.com/Omkadam01/customer-churn-prediction) |

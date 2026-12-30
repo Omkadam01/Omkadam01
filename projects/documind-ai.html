@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="DocuMind AI — Case study by Om Kadam." />
+  <title>DocuMind AI — Case Study | Om Kadam</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/branding/ok-monogram.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../src/styles.css" />
+  <style>:root { --gold: #8B7BFF; }</style>
+  <script>(function(){try{var t=localStorage.getItem('om_theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+</head>
+<body>
+  <header class="site-nav is-scrolled">
+    <div class="wrap nav-inner">
+      <a class="nav-brand" href="../index.html">Om <em>Kadam</em></a>
+      <nav class="nav-links" aria-label="Case study navigation">
+        <a href="../index.html#work">All Work</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#archive">Archive</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" id="btn-theme" class="nav-btn">Light</button>
+        <a href="https://github.com/Omkadam01/DocuMind-AI" class="nav-btn" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="case-hero">
+      <a href="../index.html#work" class="case-back">← Back to Selected Work</a>
+      <p class="band-eyebrow">Generative AI · Multi-Document RAG</p>
+      <h1>DocuMind AI</h1>
+      <p class="lead">Production-oriented document intelligence platform for conversational Q&A across multiple PDFs with page-level citations, balanced FAISS retrieval, and persistent SQLite conversation history.</p>
+      <div class="hero-actions"><a href="https://github.com/Omkadam01/DocuMind-AI" class="btn-primary" target="_blank" rel="noopener noreferrer">Source Code ↗</a> <a href="https://documind-ai-beige.vercel.app/" class="btn-link" target="_blank" rel="noopener noreferrer">Live Demo</a> <a href="https://drive.google.com/file/d/1BVhkdhrlCVOmGRUUUyOOHXGTVyvonMZ6/view" class="btn-link" target="_blank" rel="noopener noreferrer">Watch Demo</a></div>
+      <div class="case-meta-strip">
+        <div><span>ROLE</span>Creator & Sole Developer</div>
+        <div><span>STATUS</span>Live Application (Vercel)</div>
+        <div><span>STACK</span>React 18 · FastAPI · LangChain · FAISS · Groq LLaMA 3.3 · SQLite · Tailwind</div>
+      </div>
+      <div class="case-cover">
+        <img src="../assets/projects/documind-ai/cover.png" alt="DocuMind AI cover" />
+      </div>
+    </section>
+
+    <section class="case-grid">
+      <div>
+        <h2>Overview</h2>
+        <p>DocuMind AI lets users upload multiple PDF documents and ask grounded natural-language questions through a modern React + FastAPI conversational workspace powered by Groq LLaMA 3.3 70B.</p>
+      </div>
+      <div>
+        <h2>Problem &amp; Motivation</h2>
+        <p>Single-document chat tools lose context across related PDFs and omit page provenance. DocuMind AI uses balanced FAISS retrieval across every uploaded document, citing exact page numbers and maintaining 6-turn conversational memory.</p>
+      </div>
+    </section>
+
+    <section class="case-grid">
+      <div>
+        <h2>Architecture &amp; Engineering</h2>
+        <ul><li>Decoupled React 18 + Vite + Tailwind + Framer Motion frontend paired with an async FastAPI REST backend.</li><li>PyPDF extraction → LangChain recursive chunking (350 tokens, 15% overlap) → MiniLM-L6-v2 (384-d) embeddings.</li><li>Balanced per-document FAISS cosine similarity retrieval + Groq LLaMA 3.3 70B inference with optional DuckDuckGo web augmentation.</li><li>SQLite session and message persistence so multi-turn conversations survive restarts.</li></ul>
+      </div>
+      <div>
+        <h2>Verified Results</h2>
+        <ul>
+          <li><strong>Live deployment:</strong> Verified HTTP 200 on Vercel (<code>documind-ai-beige.vercel.app</code>)</li>
+          <li><strong>Grounded answers:</strong> Page-level citations across simultaneous multi-PDF uploads</li>
+          <li><strong>Memory:</strong> Persistent SQLite sessions with 6-turn conversational context</li>
+        </ul>
+      </div>
+    </section>
+
+    
+
+    <section class="band" style="border-bottom:1px solid var(--line)">
+      <p class="band-eyebrow">Authentic Artifacts</p>
+      <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">Evidence &amp; <em>Visuals.</em></h2>
+      <div class="case-gallery"><figure><img src="../assets/projects/documind-ai/live-ui.png" alt="Live DocuMind AI workspace captured from documind-ai-beige.vercel.app" loading="lazy"/><figcaption>Live DocuMind AI workspace captured from documind-ai-beige.vercel.app</figcaption></figure></div>
+      <div class="case-limit">
+        <strong>Scientific Scope &amp; Limitations:</strong> Response accuracy depends on retrieved chunk coverage and external Groq LLM / web search availability. Not intended for confidential regulated records without private hosting.
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-meta" style="margin-top:0;border-top:0">
+      <a href="../index.html#work" class="btn-link">← Return to Portfolio</a>
+      <span>Om Kadam · Sanjivani University · SMART Lab</span>
+    </div>
+  </footer>
+
+  <script>
+    const btn=document.getElementById('btn-theme');
+    btn.textContent=document.documentElement.getAttribute('data-theme')==='dark'?'Light':'Dark';
+    btn.addEventListener('click',()=>{
+      const n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
+      document.documentElement.setAttribute('data-theme',n);
+      try{localStorage.setItem('om_theme',n);}catch(e){}
+      btn.textContent=n==='dark'?'Light':'Dark';
+    });
+    
+  </script>
+</body>
+</html>

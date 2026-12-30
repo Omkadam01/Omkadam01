@@ -193,45 +193,81 @@ document.querySelectorAll('.lang-tab').forEach(t=>t.addEventListener('click',()=
 }));""",
     ),
     page_shell(
-        slug="gi-vision-xai",
-        title="GI-Vision XAI",
-        accent="#68B5A2",
-        category="Medical Computer Vision · Explainable AI",
-        lead="Research and AI decision-support prototype for four-class gastrointestinal endoscopy image classification using ResNet-18, Grad-CAM influence maps, and a standalone PySide6 desktop application.",
-        role="Researcher & Developer",
-        status="Complete Prototype",
-        repo_url="https://github.com/Omkadam01/GI-Vision-XAI",
-        live_url=None,
-        extra_links=[],
-        overview="GI-Vision XAI classifies Normal, Ulcerative Colitis, Polyps, and Esophagitis endoscopy frames while exposing Grad-CAM model-influence regions inside an install-free Windows desktop interface.",
-        problem="Medical imaging benchmarks often suffer from duplicate leakage between train and test splits and report only raw accuracy. This project enforces duplicate-aware grouped splitting and reports sensitivity, specificity, macro F1, and OVR AUC.",
+        slug="documind-ai",
+        title="DocuMind AI",
+        accent="#8B7BFF",
+        category="Generative AI · Multi-Document RAG",
+        lead="Production-oriented document intelligence platform for conversational Q&A across multiple PDFs with page-level citations, balanced FAISS retrieval, and persistent SQLite conversation history.",
+        role="Creator & Sole Developer",
+        status="Live Application (Vercel)",
+        repo_url="https://github.com/Omkadam01/DocuMind-AI",
+        live_url="https://documind-ai-beige.vercel.app/",
+        extra_links=[
+            ("Watch Demo", "https://drive.google.com/file/d/1BVhkdhrlCVOmGRUUUyOOHXGTVyvonMZ6/view"),
+        ],
+        overview="DocuMind AI lets users upload multiple PDF documents and ask grounded natural-language questions through a modern React + FastAPI conversational workspace powered by Groq LLaMA 3.3 70B.",
+        problem="Single-document chat tools lose context across related PDFs and omit page provenance. DocuMind AI uses balanced FAISS retrieval across every uploaded document, citing exact page numbers and maintaining 6-turn conversational memory.",
         architecture=[
-            "Balanced 6,000-image collection (1,500 per class) split with duplicate/near-duplicate grouping: 2,391 train / 1,804 val / 1,805 test.",
-            "Frozen ResNet-18 inference checkpoint targeting layer4[-1].conv2 for Grad-CAM visualization.",
-            "Standalone Windows PySide6 application with fixed viewport, four probability bars, XAI overlay, and PDF/JSON export.",
+            "Decoupled React 18 + Vite + Tailwind + Framer Motion frontend paired with an async FastAPI REST backend.",
+            "PyPDF extraction → LangChain recursive chunking (350 tokens, 15% overlap) → MiniLM-L6-v2 (384-d) embeddings.",
+            "Balanced per-document FAISS cosine similarity retrieval + Groq LLaMA 3.3 70B inference with optional DuckDuckGo web augmentation.",
+            "SQLite session and message persistence so multi-turn conversations survive restarts.",
         ],
         results_html="""<ul>
-          <li><strong>Accuracy:</strong> 97.06% (duplicate-grouped image-level test split, n=1,805)</li>
+          <li><strong>Live deployment:</strong> Verified HTTP 200 on Vercel (<code>documind-ai-beige.vercel.app</code>)</li>
+          <li><strong>Grounded answers:</strong> Page-level citations across simultaneous multi-PDF uploads</li>
+          <li><strong>Memory:</strong> Persistent SQLite sessions with 6-turn conversational context</li>
+        </ul>""",
+        limitation="Response accuracy depends on retrieved chunk coverage and external Groq LLM / web search availability. Not intended for confidential regulated records without private hosting.",
+        tech=["React 18", "FastAPI", "LangChain", "FAISS", "Groq LLaMA 3.3", "SQLite", "Tailwind"],
+        gallery=[
+            ("live-ui.png", "Live DocuMind AI workspace captured from documind-ai-beige.vercel.app"),
+        ],
+    ),
+    page_shell(
+        slug="gi-vision-xai",
+        title="GI-Vision XAI",
+        accent="#4FB5A8",
+        category="Medical Computer Vision · v2.0 Browser Inference",
+        lead="Uncertainty-aware, quality-gated gastrointestinal endoscopy research platform featuring ResNet-18 classification, Grad-CAM / occlusion explainability, entropy-based abstention, and 100% browser-side ONNX Runtime Web inference.",
+        role="Researcher & Developer",
+        status="Release v2.0.0 · Live Web Studio",
+        repo_url="https://github.com/Omkadam01/GI-Vision-XAI",
+        live_url="https://omkadam01.github.io/GI-Vision-XAI/",
+        extra_links=[
+            ("Watch Demo", "https://drive.google.com/file/d/1dEJDnOVMRqTr33pAJPAbi3giaLNGrphu/view"),
+        ],
+        overview="GI-Vision XAI v2.0 brings privacy-preserving gastrointestinal endoscopy assessment directly into the browser via WebAssembly (with WebGPU fallback probing), ensuring images never leave the user’s device. It pairs v1.0 baseline metrics with image-quality gating and uncertainty flags.",
+        problem="Medical imaging benchmarks often suffer from duplicate leakage between train and test splits and report only raw accuracy. This project enforces duplicate-aware grouped splitting, reports sensitivity/specificity/macro F1/AUC, and exposes uncertainty diagnostics.",
+        architecture=[
+            "Balanced 6,000-image collection (1,500 per class) split with duplicate/near-duplicate grouping: 2,391 train / 1,804 val / 1,805 test.",
+            "v2.0 Web Studio runs ResNet-18 ONNX inference client-side via ONNX Runtime Web (FP32 42.63 MB default + experimental INT8 10.71 MB option).",
+            "Heuristic image-quality gating, entropy-based abstention flags, and gradient-free occlusion explainability alongside Grad-CAM desktop app.",
+        ],
+        results_html="""<ul>
+          <li><strong>v1.0 Test Accuracy:</strong> 97.06% (duplicate-grouped image-level test split, n=1,805)</li>
           <li><strong>Macro F1:</strong> 96.98% · <strong>Macro Sensitivity:</strong> 96.98%</li>
           <li><strong>Macro Specificity:</strong> 99.03% · <strong>Macro OVR AUC:</strong> 99.87%</li>
+          <li><strong>Live Web Studio:</strong> Verified HTTP 200 at <code>omkadam01.github.io/GI-Vision-XAI/</code></li>
         </ul>""",
-        limitation="Image-level duplicate-grouped research evaluation only — not patient-level, external, prospective, or clinical validation. Grad-CAM visualizes regions influencing the model score, not lesion localization or diagnostic proof. Raw dataset access is restricted.",
-        tech=["Python", "PyTorch", "ResNet-18", "Grad-CAM", "PySide6"],
+        limitation="Image-level duplicate-grouped research evaluation only — not patient-level, external, prospective, or clinical validation. Softmax confidence is uncalibrated. Explainability maps highlight model-influence regions, not clinical lesion localization.",
+        tech=["Python", "PyTorch", "ONNX Runtime Web", "WebAssembly", "ResNet-18", "Grad-CAM", "PySide6"],
         gallery=[
+            ("live-v2.png", "Live GI-Vision XAI v2.0 Web Studio (local ONNX WASM inference)"),
             ("confusion-matrix.png", "Normalized four-class confusion matrix (n=1,805)"),
             ("roc-pr.png", "ROC and Precision-Recall curves across all classes"),
             ("macro-f1.png", "Validation Macro F1 progression"),
-            ("logo.png", "GI-Vision XAI standalone application identity"),
         ],
         extra_section="""<section class="band" style="border-bottom:1px solid var(--line)">
           <p class="band-eyebrow">Interactive Explorer</p>
-          <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">Evaluation <em>Plots.</em></h2>
+          <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">Evaluation <em>Plots &amp; Live UI.</em></h2>
           <div class="lang-tabs" style="margin-top:1.1rem">
-            <button type="button" class="lang-tab is-active" data-img="../assets/projects/gi-vision-xai/confusion-matrix.png">Confusion Matrix</button>
+            <button type="button" class="lang-tab is-active" data-img="../assets/projects/gi-vision-xai/live-v2.png">Live v2.0 Studio</button>
+            <button type="button" class="lang-tab" data-img="../assets/projects/gi-vision-xai/confusion-matrix.png">Confusion Matrix</button>
             <button type="button" class="lang-tab" data-img="../assets/projects/gi-vision-xai/roc-pr.png">ROC / PR Curves</button>
             <button type="button" class="lang-tab" data-img="../assets/projects/gi-vision-xai/macro-f1.png">Validation Macro F1</button>
           </div>
-          <div class="case-cover" style="background:#fff;padding:12px;margin-top:0.5rem"><img id="gi-preview" src="../assets/projects/gi-vision-xai/confusion-matrix.png" alt="GI-Vision XAI evaluation plot" style="max-height:540px;object-fit:contain;margin:auto" /></div>
+          <div class="case-cover" style="background:#fff;padding:12px;margin-top:0.5rem"><img id="gi-preview" src="../assets/projects/gi-vision-xai/live-v2.png" alt="GI-Vision XAI preview" style="max-height:540px;object-fit:contain;margin:auto" /></div>
         </section>""",
         extra_js="""document.querySelectorAll('.lang-tab').forEach(t=>t.addEventListener('click',()=>{document.querySelectorAll('.lang-tab').forEach(x=>x.classList.remove('is-active'));t.classList.add('is-active');document.getElementById('gi-preview').src=t.dataset.img;}));""",
     ),
@@ -422,7 +458,7 @@ for p_html in PAGES:
     # extract slug from meta title quickly via mapping
     pass
 
-slugs = ["maintenx-ai", "gi-vision-xai", "verinexxa-ai", "ai-restoration-studio", "fasalbima-sathi", "hyperluma"]
+slugs = ["maintenx-ai", "documind-ai", "gi-vision-xai", "verinexxa-ai", "ai-restoration-studio", "fasalbima-sathi", "hyperluma"]
 for slug, content in zip(slugs, PAGES):
     path = OUT / f"{slug}.html"
     path.write_text(content, encoding="utf-8")
