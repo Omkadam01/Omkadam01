@@ -1,160 +1,72 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Om Kadam — Beyond Human Perception. AI, Scientific Research, and Intelligent Systems." />
-  <title>Om Kadam — Beyond Human Perception</title>
-  <link rel="icon" type="image/svg+xml" href="./assets/branding/ok-monogram.svg" />
+  <meta name="description" content="Selected software, AI, engineering, and scientific research projects with interactive video previews and technical case studies." />
+  <title>Project Showcase — Selected Projects</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111318'/%3E%3Crect x='7' y='7' width='8' height='8' rx='1.5' fill='%23fff'/%3E%3Crect x='17' y='7' width='8' height='8' rx='1.5' fill='%2394a3b8'/%3E%3Crect x='7' y='17' width='18' height='8' rx='1.5' fill='%2338bdf8'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./src/styles.css" />
   <script>
     (function(){
+      if (location.hash === '#archive') { location.replace('./archive.html'); return; }
       try {
-        var t = localStorage.getItem('om_theme');
+        var t = localStorage.getItem('showcase_theme');
         if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
       } catch(e){}
     })();
   </script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
+  <a class="skip-link" href="#work">Skip to projects</a>
 
-  <header class="site-nav" id="site-nav">
+  <header class="site-header">
     <div class="wrap nav-inner">
-      <a class="nav-brand" href="#top">Om <em>Kadam</em></a>
+      <a class="nav-brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">PS</span>
+        <span>Project Showcase</span>
+      </a>
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#work">Selected Work</a>
-        <a href="#about">About</a>
-        <a href="#beyond">Curiosity</a>
-        <a href="#archive">Archive</a>
+        <a href="#work" class="is-active">Selected Projects</a>
+        <a href="./archive.html">All Projects</a>
+        <a href="https://github.com/Omkadam01?tab=repositories" class="hide-sm" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </nav>
       <div class="nav-actions">
-        <button type="button" id="btn-theme" class="nav-btn" aria-label="Toggle light and dark theme">Light</button>
-        <a href="https://github.com/Omkadam01" class="nav-btn" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <button type="button" id="btn-theme" class="icon-btn" aria-label="Toggle light and dark theme">Dark</button>
       </div>
     </div>
   </header>
 
-  <main id="main">
-    <!-- Full-Viewport Cinematic Hero (ZERO statistic cards above the fold) -->
-    <section id="top" class="hero">
-      <div class="hero-art" aria-hidden="true"></div>
-      <div class="hero-scrim" aria-hidden="true"></div>
-      <div class="wrap hero-content">
-        <p class="hero-kicker">Beyond Human Perception</p>
-        <h1>OM <em>KADAM</em></h1>
-        <p class="hero-statement">
-          AI · Scientific Research · Intelligent Systems — exploring computer vision, predictive engineering, scientific imaging, and grounded human-centered software.
-        </p>
-        <div class="hero-actions">
-          <a href="#work" class="btn-primary">Explore selected work →</a>
-          <a href="https://github.com/Omkadam01" class="btn-link" target="_blank" rel="noopener noreferrer">View GitHub profile</a>
-        </div>
+  <main id="work" class="wrap">
+    <div class="exhibition-head">
+      <div>
+        <h1>Selected Projects</h1>
+        <p class="exhibition-sub">Interactive software, AI, and research product showcases. Hover or tap previews with video.</p>
       </div>
-      <div class="hero-scroll" aria-hidden="true">SCROLL ↓</div>
-    </section>
+      <div class="filter-pills" id="category-filters" role="group" aria-label="Filter projects by category"></div>
+    </div>
 
-    <!-- Flagship Product Showcases (Alternating Editorial Rows) -->
-    <section id="work" class="band">
-      <div class="wrap">
-        <div class="band-head">
-          <div>
-            <p class="band-eyebrow">Selected Work · 01–06</p>
-            <h2 class="band-title">Built with rigor.<br/><em>Shown with evidence.</em></h2>
-          </div>
-          <p class="band-intro">Each flagship project includes its own dedicated case study, authentic application captures or evaluation plots, architecture notes, and honest scientific boundaries.</p>
-        </div>
-        <div class="showcase-list" id="showcase-list"></div>
+    <section class="showcase-wrap" id="showcase-list" aria-label="Featured projects"></section>
+
+    <section class="archive-cta-band" aria-label="Complete repository archive">
+      <div>
+        <h3>Complete Repository Archive</h3>
+        <p>Search and filter all public software, ML, spectral imaging, and analytics repositories.</p>
       </div>
-    </section>
-
-    <!-- The Person Behind the Work -->
-    <section id="about" class="band">
-      <div class="wrap">
-        <div class="band-head">
-          <div>
-            <p class="band-eyebrow">The Person Behind the Work</p>
-            <h2 class="band-title">From machines to <em>intelligence.</em></h2>
-          </div>
-        </div>
-        <div class="about-grid">
-          <div class="about-prose">
-            <p>
-              My path began with a <strong>Diploma in Mechatronics</strong> — learning how sensors, actuators, and control loops meet physical reality. Today I am pursuing a <strong>B.Tech in Artificial Intelligence &amp; Data Science</strong> at Sanjivani University (expected June 2027), asking how machine intelligence can stay explainable, grounded, and genuinely useful.
-            </p>
-            <p>
-              Since <strong>April 2026</strong>, I have contributed to interdisciplinary computer vision and spectral imaging research at <strong>SMART Lab</strong>, alongside building independent platforms for industrial reliability, healthcare claims integrity, and multilingual public guidance.
-            </p>
-            <p>
-              Outside engineering, I follow quantum computing, aerospace, economics, world affairs, nature, and cinema — disciplines that keep reminding me that technology matters only in proportion to the human lives it serves.
-            </p>
-          </div>
-          <div class="arc-list" id="milestones-list" aria-label="Verified achievements and milestones"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Broader Curiosity -->
-    <section id="beyond" class="band">
-      <div class="wrap">
-        <div class="band-head">
-          <div>
-            <p class="band-eyebrow">Beyond Code</p>
-            <h2 class="band-title">A wider <em>horizon.</em></h2>
-          </div>
-        </div>
-        <div class="beyond-strip" id="beyond-strip"></div>
-      </div>
-    </section>
-
-    <!-- Complete Repository Archive (Quiet, clean, searchable + optional Constellation) -->
-    <section id="archive" class="band">
-      <div class="wrap">
-        <div class="band-head">
-          <div>
-            <p class="band-eyebrow">Complete Index</p>
-            <h2 class="band-title">Repository <em>Archive.</em></h2>
-          </div>
-          <button type="button" id="toggle-constellation" class="nav-btn">Open Constellation Map</button>
-        </div>
-
-        <div class="archive-controls">
-          <label for="archive-search" class="sr-only">Search repositories</label>
-          <input id="archive-search" class="archive-search" type="search" placeholder="Search repositories, domains, or methods…" autocomplete="off" />
-          <label for="archive-lang" class="sr-only">Filter by language</label>
-          <select id="archive-lang" class="archive-select"><option value="all">All languages</option></select>
-          <button type="button" id="archive-reset" class="nav-btn">Reset</button>
-        </div>
-
-        <div class="chip-row" id="domain-chips" role="group" aria-label="Filter by domain"></div>
-        <p class="archive-status" id="archive-status" role="status"></p>
-
-        <div id="constellation-box" class="constellation-box" hidden>
-          <canvas id="constellation-canvas"></canvas>
-          <div id="constellation-tip" class="constellation-tip" hidden></div>
-        </div>
-
-        <div class="archive-list" id="archive-list"></div>
-      </div>
+      <a href="./archive.html" class="act-btn is-primary" style="--accent:var(--primary);color:var(--primary-ink)">Browse All Projects →</a>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
-      <div class="footer-top">
-        <div class="footer-sign">Om <em>Kadam</em></div>
-        <div class="footer-links">
-          <a href="https://github.com/Omkadam01" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="https://github.com/Omkadam01?tab=repositories" target="_blank" rel="noopener noreferrer">All Repositories</a>
-          <a href="https://github.com/omkadam78" target="_blank" rel="noopener noreferrer">Secondary Archive</a>
-        </div>
-      </div>
-      <div class="footer-meta">
-        <span>Kopargaon, Maharashtra, India · Sanjivani University · SMART Lab</span>
-        <span id="footer-telemetry">26 public project repos · 134 contributions · 56 stars</span>
+    <div class="wrap footer-inner">
+      <span>Project Showcase</span>
+      <div class="footer-links">
+        <a href="#work">Selected Projects</a>
+        <a href="./archive.html">All Projects</a>
+        <a href="https://github.com/Omkadam01" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </div>
   </footer>

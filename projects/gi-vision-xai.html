@@ -1,115 +1,87 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="GI-Vision XAI — Case study by Om Kadam." />
-  <title>GI-Vision XAI — Case Study | Om Kadam</title>
-  <link rel="icon" type="image/svg+xml" href="../assets/branding/ok-monogram.svg" />
+  <meta name="description" content="GI-Vision XAI — Explainable AI for Gastrointestinal Imaging." />
+  <title>GI-Vision XAI — Case Study | Project Showcase</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111318'/%3E%3Crect x='7' y='7' width='18' height='18' rx='3' fill='%234FB5A8'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../src/styles.css" />
-  <style>:root { --gold: #4FB5A8; }</style>
-  <script>(function(){try{var t=localStorage.getItem('om_theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('showcase_theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 </head>
-<body>
-  <header class="site-nav is-scrolled">
+<body style="--accent:#4FB5A8">
+  <header class="site-header">
     <div class="wrap nav-inner">
-      <a class="nav-brand" href="../index.html">Om <em>Kadam</em></a>
-      <nav class="nav-links" aria-label="Case study navigation">
-        <a href="../index.html#work">All Work</a>
-        <a href="../index.html#about">About</a>
-        <a href="../index.html#archive">Archive</a>
+      <a class="nav-brand" href="../index.html"><span class="brand-mark" aria-hidden="true">PS</span><span>Project Showcase</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html#work">Selected Projects</a>
+        <a href="../archive.html">All Projects</a>
+        <a href="https://github.com/Omkadam01/GI-Vision-XAI" class="hide-sm" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </nav>
       <div class="nav-actions">
-        <button type="button" id="btn-theme" class="nav-btn">Light</button>
-        <a href="https://github.com/Omkadam01/GI-Vision-XAI" class="nav-btn" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+        <button type="button" id="btn-theme" class="icon-btn">Dark</button>
       </div>
     </div>
   </header>
 
+  <section class="cs-hero">
+    <img src="../assets/projects/gi-vision-xai/logo.png" alt="" class="cs-watermark" aria-hidden="true" />
+    <div class="wrap" style="position:relative;z-index:2">
+      <a href="../index.html#work" class="cs-back">← Selected Projects</a>
+      <div class="cs-title-row">
+        <img src="../assets/projects/gi-vision-xai/logo.png" alt="GI-Vision XAI logo" class="cs-logo" />
+        <div>
+          <h1>GI-Vision XAI</h1>
+          <div class="cs-spec">Explainable AI for Gastrointestinal Imaging · v2.0.0</div>
+        </div>
+      </div>
+      <p class="cs-lead">A medical imaging research platform featuring gastrointestinal endoscopy classification, explainable AI model-influence maps, quality gating, entropy-based uncertainty flags, and privacy-preserving browser-based ONNX inference.</p>
+      <div class="action-row" style="margin-top:1.15rem"><a href="https://omkadam01.github.io/GI-Vision-XAI/" class="act-btn is-primary" target="_blank" rel="noopener noreferrer">Live Application</a><a href="https://drive.google.com/file/d/1dEJDnOVMRqTr33pAJPAbi3giaLNGrphu/view" class="act-btn" target="_blank" rel="noopener noreferrer">Full Demo</a><a href="https://github.com/Omkadam01/GI-Vision-XAI" class="act-btn" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+      <div class="tech-row" style="margin-top:1rem"><span class="tech-tag">Python</span><span class="tech-tag">PyTorch</span><span class="tech-tag">ONNX Runtime Web</span><span class="tech-tag">WebAssembly</span><span class="tech-tag">ResNet-18</span><span class="tech-tag">Grad-CAM</span><span class="tech-tag">PySide6</span></div>
+    </div>
+  </section>
+
   <main class="wrap">
-    <section class="case-hero">
-      <a href="../index.html#work" class="case-back">← Back to Selected Work</a>
-      <p class="band-eyebrow">Medical Computer Vision · v2.0 Browser Inference</p>
-      <h1>GI-Vision XAI</h1>
-      <p class="lead">Uncertainty-aware, quality-gated gastrointestinal endoscopy research platform featuring ResNet-18 classification, Grad-CAM / occlusion explainability, entropy-based abstention, and 100% browser-side ONNX Runtime Web inference.</p>
-      <div class="hero-actions"><a href="https://github.com/Omkadam01/GI-Vision-XAI" class="btn-primary" target="_blank" rel="noopener noreferrer">Source Code ↗</a> <a href="https://omkadam01.github.io/GI-Vision-XAI/" class="btn-link" target="_blank" rel="noopener noreferrer">Live Demo</a> <a href="https://drive.google.com/file/d/1dEJDnOVMRqTr33pAJPAbi3giaLNGrphu/view" class="btn-link" target="_blank" rel="noopener noreferrer">Watch Demo</a></div>
-      <div class="case-meta-strip">
-        <div><span>ROLE</span>Researcher & Developer</div>
-        <div><span>STATUS</span>Release v2.0.0 · Live Web Studio</div>
-        <div><span>STACK</span>Python · PyTorch · ONNX Runtime Web · WebAssembly · ResNet-18 · Grad-CAM · PySide6</div>
-      </div>
-      <div class="case-cover">
-        <img src="../assets/projects/gi-vision-xai/cover.png" alt="GI-Vision XAI cover" />
-      </div>
+    <section class="cs-section cs-two">
+      <div><h2>Product Overview</h2><p>GI-Vision XAI v2.0 runs ResNet-18 ONNX inference client-side via WebAssembly (with WebGPU fallback probing) so images never leave the user’s device, complementing its standalone PySide6 desktop research application.</p></div>
+      <div><h2>Problem &amp; Motivation</h2><p>Endoscopy datasets often leak near-duplicates across splits and report raw accuracy alone. This research platform enforces duplicate-grouped splitting across 6,000 images and reports sensitivity, specificity, macro F1, AUC, and uncertainty diagnostics.</p></div>
     </section>
 
-    <section class="case-grid">
-      <div>
-        <h2>Overview</h2>
-        <p>GI-Vision XAI v2.0 brings privacy-preserving gastrointestinal endoscopy assessment directly into the browser via WebAssembly (with WebGPU fallback probing), ensuring images never leave the user’s device. It pairs v1.0 baseline metrics with image-quality gating and uncertainty flags.</p>
-      </div>
-      <div>
-        <h2>Problem &amp; Motivation</h2>
-        <p>Medical imaging benchmarks often suffer from duplicate leakage between train and test splits and report only raw accuracy. This project enforces duplicate-aware grouped splitting, reports sensitivity/specificity/macro F1/AUC, and exposes uncertainty diagnostics.</p>
-      </div>
+    <section class="cs-section cs-two">
+      <div><h2>Architecture &amp; Implementation</h2><ul><li>6,000 balanced images (1,500 per class) split via duplicate-aware grouping: 2,391 train / 1,804 val / 1,805 test.</li><li>v2.0 Web Studio: ONNX Runtime Web client-side inference (FP32 42.63 MB default, INT8 10.71 MB option).</li><li>Heuristic image-quality gating, entropy abstention flags, and gradient-free occlusion / Grad-CAM model-influence maps.</li></ul></div>
+      <div><h2>Verified Results</h2><ul><li><strong>Research evaluation (image-level duplicate-grouped split, n=1,805):</strong> 97.06% Accuracy · 96.98% Macro F1.</li><li><strong>Macro Sensitivity:</strong> 96.98% · <strong>Macro Specificity:</strong> 99.03% · <strong>Macro OVR AUC:</strong> 99.87%.</li><li><strong>Status:</strong> Medical imaging research prototype (not clinically validated diagnostic software; heatmaps indicate model influence, not lesion localization).</li></ul></div>
     </section>
 
-    <section class="case-grid">
-      <div>
-        <h2>Architecture &amp; Engineering</h2>
-        <ul><li>Balanced 6,000-image collection (1,500 per class) split with duplicate/near-duplicate grouping: 2,391 train / 1,804 val / 1,805 test.</li><li>v2.0 Web Studio runs ResNet-18 ONNX inference client-side via ONNX Runtime Web (FP32 42.63 MB default + experimental INT8 10.71 MB option).</li><li>Heuristic image-quality gating, entropy-based abstention flags, and gradient-free occlusion explainability alongside Grad-CAM desktop app.</li></ul>
-      </div>
-      <div>
-        <h2>Verified Results</h2>
-        <ul>
-          <li><strong>v1.0 Test Accuracy:</strong> 97.06% (duplicate-grouped image-level test split, n=1,805)</li>
-          <li><strong>Macro F1:</strong> 96.98% · <strong>Macro Sensitivity:</strong> 96.98%</li>
-          <li><strong>Macro Specificity:</strong> 99.03% · <strong>Macro OVR AUC:</strong> 99.87%</li>
-          <li><strong>Live Web Studio:</strong> Verified HTTP 200 at <code>omkadam01.github.io/GI-Vision-XAI/</code></li>
-        </ul>
-      </div>
-    </section>
+    <section class="cs-section"><h2>Interactive Evaluation Explorer</h2><div class="lang-tabs"><button type="button" class="lang-tab is-active" data-img="../assets/projects/gi-vision-xai/live-v2.png">Live v2.0 Studio</button><button type="button" class="lang-tab" data-img="../assets/projects/gi-vision-xai/confusion-matrix.png">Confusion Matrix</button><button type="button" class="lang-tab" data-img="../assets/projects/gi-vision-xai/roc-pr.png">ROC / PR Curves</button><button type="button" class="lang-tab" data-img="../assets/projects/gi-vision-xai/macro-f1.png">Macro F1</button></div><div class="cs-preview-frame" style="background:#fff;padding:10px"><img id="gi-preview" src="../assets/projects/gi-vision-xai/live-v2.png" alt="GI-Vision XAI view" style="max-height:520px;object-fit:contain;margin:auto" /></div></section>
 
-    <section class="band" style="border-bottom:1px solid var(--line)">
-          <p class="band-eyebrow">Interactive Explorer</p>
-          <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">Evaluation <em>Plots &amp; Live UI.</em></h2>
-          <div class="lang-tabs" style="margin-top:1.1rem">
-            <button type="button" class="lang-tab is-active" data-img="../assets/projects/gi-vision-xai/live-v2.png">Live v2.0 Studio</button>
-            <button type="button" class="lang-tab" data-img="../assets/projects/gi-vision-xai/confusion-matrix.png">Confusion Matrix</button>
-            <button type="button" class="lang-tab" data-img="../assets/projects/gi-vision-xai/roc-pr.png">ROC / PR Curves</button>
-            <button type="button" class="lang-tab" data-img="../assets/projects/gi-vision-xai/macro-f1.png">Validation Macro F1</button>
-          </div>
-          <div class="case-cover" style="background:#fff;padding:12px;margin-top:0.5rem"><img id="gi-preview" src="../assets/projects/gi-vision-xai/live-v2.png" alt="GI-Vision XAI preview" style="max-height:540px;object-fit:contain;margin:auto" /></div>
-        </section>
-
-    <section class="band" style="border-bottom:1px solid var(--line)">
-      <p class="band-eyebrow">Authentic Artifacts</p>
-      <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">Evidence &amp; <em>Visuals.</em></h2>
-      <div class="case-gallery"><figure><img src="../assets/projects/gi-vision-xai/live-v2.png" alt="Live GI-Vision XAI v2.0 Web Studio (local ONNX WASM inference)" loading="lazy"/><figcaption>Live GI-Vision XAI v2.0 Web Studio (local ONNX WASM inference)</figcaption></figure><figure><img src="../assets/projects/gi-vision-xai/confusion-matrix.png" alt="Normalized four-class confusion matrix (n=1,805)" loading="lazy"/><figcaption>Normalized four-class confusion matrix (n=1,805)</figcaption></figure><figure><img src="../assets/projects/gi-vision-xai/roc-pr.png" alt="ROC and Precision-Recall curves across all classes" loading="lazy"/><figcaption>ROC and Precision-Recall curves across all classes</figcaption></figure><figure><img src="../assets/projects/gi-vision-xai/macro-f1.png" alt="Validation Macro F1 progression" loading="lazy"/><figcaption>Validation Macro F1 progression</figcaption></figure></div>
-      <div class="case-limit">
-        <strong>Scientific Scope &amp; Limitations:</strong> Image-level duplicate-grouped research evaluation only — not patient-level, external, prospective, or clinical validation. Softmax confidence is uncalibrated. Explainability maps highlight model-influence regions, not clinical lesion localization.
-      </div>
+    <section class="cs-section" style="border-bottom:0">
+      <h2>Application Visuals &amp; Evidence</h2>
+      <div class="cs-gallery"><figure><img src="../assets/projects/gi-vision-xai/live-v2.png" alt="Live GI-Vision XAI v2.0 Web Studio" loading="lazy"/><figcaption>Live GI-Vision XAI v2.0 Web Studio</figcaption></figure><figure><img src="../assets/projects/gi-vision-xai/confusion-matrix.png" alt="Normalized confusion matrix (n=1,805)" loading="lazy"/><figcaption>Normalized confusion matrix (n=1,805)</figcaption></figure><figure><img src="../assets/projects/gi-vision-xai/roc-pr.png" alt="ROC and Precision-Recall curves" loading="lazy"/><figcaption>ROC and Precision-Recall curves</figcaption></figure><figure><img src="../assets/projects/gi-vision-xai/macro-f1.png" alt="Validation Macro F1 progression" loading="lazy"/><figcaption>Validation Macro F1 progression</figcaption></figure></div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-meta" style="margin-top:0;border-top:0">
-      <a href="../index.html#work" class="btn-link">← Return to Portfolio</a>
-      <span>Om Kadam · Sanjivani University · SMART Lab</span>
+    <div class="wrap footer-inner">
+      <a href="../index.html#work">← Back to Selected Projects</a>
+      <div class="footer-links">
+        <a href="../archive.html">All Projects</a>
+        <a href="https://github.com/Omkadam01/GI-Vision-XAI" target="_blank" rel="noopener noreferrer">Upstream Documentation &amp; Source</a>
+      </div>
     </div>
   </footer>
 
   <script>
     const btn=document.getElementById('btn-theme');
-    btn.textContent=document.documentElement.getAttribute('data-theme')==='dark'?'Light':'Dark';
+    const sync=()=>{btn.textContent=document.documentElement.getAttribute('data-theme')==='dark'?'Light':'Dark';};
+    sync();
     btn.addEventListener('click',()=>{
       const n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
       document.documentElement.setAttribute('data-theme',n);
-      try{localStorage.setItem('om_theme',n);}catch(e){}
-      btn.textContent=n==='dark'?'Light':'Dark';
+      try{localStorage.setItem('showcase_theme',n);}catch(e){}
+      sync();
     });
     document.querySelectorAll('.lang-tab').forEach(t=>t.addEventListener('click',()=>{document.querySelectorAll('.lang-tab').forEach(x=>x.classList.remove('is-active'));t.classList.add('is-active');document.getElementById('gi-preview').src=t.dataset.img;}));
   </script>

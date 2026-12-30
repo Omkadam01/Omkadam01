@@ -1,113 +1,87 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="HYPERLUMA — Case study by Om Kadam." />
-  <title>HYPERLUMA — Case Study | Om Kadam</title>
-  <link rel="icon" type="image/svg+xml" href="../assets/branding/ok-monogram.svg" />
+  <meta name="description" content="HYPERLUMA — Hyperspectral Retinal Imaging Prototype." />
+  <title>HYPERLUMA — Case Study | Project Showcase</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111318'/%3E%3Crect x='7' y='7' width='18' height='18' rx='3' fill='%23A799D4'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../src/styles.css" />
-  <style>:root { --gold: #A799D4; }</style>
-  <script>(function(){try{var t=localStorage.getItem('om_theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('showcase_theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 </head>
-<body>
-  <header class="site-nav is-scrolled">
+<body style="--accent:#A799D4">
+  <header class="site-header">
     <div class="wrap nav-inner">
-      <a class="nav-brand" href="../index.html">Om <em>Kadam</em></a>
-      <nav class="nav-links" aria-label="Case study navigation">
-        <a href="../index.html#work">All Work</a>
-        <a href="../index.html#about">About</a>
-        <a href="../index.html#archive">Archive</a>
+      <a class="nav-brand" href="../index.html"><span class="brand-mark" aria-hidden="true">PS</span><span>Project Showcase</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html#work">Selected Projects</a>
+        <a href="../archive.html">All Projects</a>
+        <a href="https://github.com/Omkadam01/Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection" class="hide-sm" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </nav>
       <div class="nav-actions">
-        <button type="button" id="btn-theme" class="nav-btn">Light</button>
-        <a href="https://github.com/Omkadam01/Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection" class="nav-btn" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+        <button type="button" id="btn-theme" class="icon-btn">Dark</button>
       </div>
     </div>
   </header>
 
+  <section class="cs-hero">
+    
+    <div class="wrap" style="position:relative;z-index:2">
+      <a href="../index.html#work" class="cs-back">← Selected Projects</a>
+      <div class="cs-title-row">
+        
+        <div>
+          <h1>HYPERLUMA</h1>
+          <div class="cs-spec">Hyperspectral Retinal Imaging Prototype · SMART Lab Collab</div>
+        </div>
+      </div>
+      <p class="cs-lead">Collaborative ophthalmic research prototype integrating hyperspectral datacube analysis, soft-voting vision ensembles, Grad-CAM explainability, and dual Windows/Raspberry Pi deployment.</p>
+      <div class="action-row" style="margin-top:1.15rem"><a href="https://github.com/Omkadam01/Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection" class="act-btn" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+      <div class="tech-row" style="margin-top:1rem"><span class="tech-tag">Python</span><span class="tech-tag">PyTorch</span><span class="tech-tag">Swin</span><span class="tech-tag">EfficientNetV2</span><span class="tech-tag">Grad-CAM</span><span class="tech-tag">PyQt</span><span class="tech-tag">Raspberry Pi</span></div>
+    </div>
+  </section>
+
   <main class="wrap">
-    <section class="case-hero">
-      <a href="../index.html#work" class="case-back">← Back to Selected Work</a>
-      <p class="band-eyebrow">Spectral Imaging · SMART Lab Collaboration</p>
-      <h1>HYPERLUMA</h1>
-      <p class="lead">Collaborative ophthalmic research prototype combining hyperspectral imaging, soft-voting vision ensembles, Grad-CAM explainability, and dual Windows/Raspberry Pi deployment.</p>
-      <div class="hero-actions"><a href="https://github.com/Omkadam01/Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection" class="btn-primary" target="_blank" rel="noopener noreferrer">Source Code ↗</a></div>
-      <div class="case-meta-strip">
-        <div><span>ROLE</span>SMART Lab Collaborator (Fork preserved with attribution)</div>
-        <div><span>STATUS</span>Collaborative Research Prototype</div>
-        <div><span>STACK</span>Python · PyTorch · Swin · EfficientNetV2 · Grad-CAM · PyQt · Raspberry Pi</div>
-      </div>
-      <div class="case-cover">
-        <img src="../assets/projects/hyperluma/cover.png" alt="HYPERLUMA cover" />
-      </div>
+    <section class="cs-section cs-two">
+      <div><h2>Product Overview</h2><p>HYPERLUMA combines retinal fundus classification across six categories with HSI cube ingestion, interactive ROI extraction, and wavelength reflectance curve plotting.</p></div>
+      <div><h2>Problem &amp; Motivation</h2><p>Single-modality RGB screening misses subtle spectral reflectance cues. This SMART Lab collaboration explores pairing vision ensembles with spectral signature analysis on portable hardware.</p></div>
     </section>
 
-    <section class="case-grid">
-      <div>
-        <h2>Overview</h2>
-        <p>HYPERLUMA integrates retinal fundus classification across six categories (AMD, Cataract, Dementia markers, Diabetic Retinopathy, Glaucoma, Normal) with HSI datacube ingestion, interactive ROI extraction, and wavelength reflectance plotting.</p>
-      </div>
-      <div>
-        <h2>Problem &amp; Motivation</h2>
-        <p>Single-modality RGB screening misses subtle spectral reflectance cues. HYPERLUMA explores pairing ensemble vision backbones with spectral signature curves on portable desktop and Raspberry Pi hardware.</p>
-      </div>
+    <section class="cs-section cs-two">
+      <div><h2>Architecture &amp; Implementation</h2><ul><li>Soft-voting ensembles across Swin, EfficientNetV2-S, ResNeXt-50, FNet, and Perceiver IO.</li><li>HSI cube ingestion (.mat, .npy, ENVI raw) with interactive rectangle/circle ROI plotting.</li><li>Grad-CAM overlay and dual Windows desktop / Raspberry Pi OS deployment launchers.</li></ul></div>
+      <div><h2>Verified Results</h2><ul><li><strong>Classes:</strong> 6 retinal fundus categories (AMD, Cataract, Dementia markers, Diabetic Retinopathy, Glaucoma, Normal).</li><li><strong>Attribution:</strong> Collaborative SMART Lab repository preserved as a fork; research prototype only.</li></ul></div>
     </section>
 
-    <section class="case-grid">
-      <div>
-        <h2>Architecture &amp; Engineering</h2>
-        <ul><li>Soft-voting ensembles across Swin Transformer, EfficientNetV2-S, ResNeXt-50, FNet, and Perceiver IO.</li><li>HSI cube ingestion (.mat, .npy, ENVI raw) with interactive rectangle/circle ROI spectral signature plotting.</li><li>Grad-CAM heatmap overlay plus Windows desktop and Raspberry Pi OS deployment launchers.</li></ul>
-      </div>
-      <div>
-        <h2>Verified Results</h2>
-        <ul>
-          <li><strong>Diagnostic categories:</strong> 6 retinal fundus classes</li>
-          <li><strong>Deployment targets:</strong> Windows desktop &amp; Raspberry Pi 4/5 portable edge setup</li>
-          <li><strong>Attribution:</strong> Collaborative SMART Lab repository preserved transparently as a fork.</li>
-        </ul>
-      </div>
-    </section>
+    <section class="cs-section"><h2>Interactive Desktop Capture Explorer</h2><div class="lang-tabs"><button type="button" class="lang-tab is-active" data-img="../assets/projects/hyperluma/screen-1.png">ROI + Grad-CAM + Spectrum</button><button type="button" class="lang-tab" data-img="../assets/projects/hyperluma/screen-2.png">Screen 2</button><button type="button" class="lang-tab" data-img="../assets/projects/hyperluma/screen-3.png">Screen 3</button></div><div class="cs-preview-frame"><img id="hl-preview" src="../assets/projects/hyperluma/screen-1.png" alt="HYPERLUMA screen"/></div></section>
 
-    <section class="band" style="border-bottom:1px solid var(--line)">
-          <p class="band-eyebrow">Interactive Preview</p>
-          <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">Desktop <em>Captures.</em></h2>
-          <div class="lang-tabs" style="margin-top:1.1rem">
-            <button type="button" class="lang-tab is-active" data-img="../assets/projects/hyperluma/screen-1.png">ROI + Grad-CAM + Spectrum</button>
-            <button type="button" class="lang-tab" data-img="../assets/projects/hyperluma/screen-2.png">Screen 2</button>
-            <button type="button" class="lang-tab" data-img="../assets/projects/hyperluma/screen-3.png">Screen 3</button>
-          </div>
-          <div class="case-cover" style="margin-top:0.5rem"><img id="hl-preview" src="../assets/projects/hyperluma/screen-1.png" alt="HYPERLUMA desktop capture" /></div>
-        </section>
-
-    <section class="band" style="border-bottom:1px solid var(--line)">
-      <p class="band-eyebrow">Authentic Artifacts</p>
-      <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">Evidence &amp; <em>Visuals.</em></h2>
-      <div class="case-gallery"><figure><img src="../assets/projects/hyperluma/screen-1.png" alt="HYPERLUMA desktop UI: fundus ROI, Grad-CAM overlay & spectral curve (400–750 nm)" loading="lazy"/><figcaption>HYPERLUMA desktop UI: fundus ROI, Grad-CAM overlay & spectral curve (400–750 nm)</figcaption></figure><figure><img src="../assets/projects/hyperluma/screen-2.png" alt="Additional desktop diagnostic screen capture" loading="lazy"/><figcaption>Additional desktop diagnostic screen capture</figcaption></figure><figure><img src="../assets/projects/hyperluma/screen-3.png" alt="Additional hyperspectral analysis view" loading="lazy"/><figcaption>Additional hyperspectral analysis view</figcaption></figure></div>
-      <div class="case-limit">
-        <strong>Scientific Scope &amp; Limitations:</strong> Research prototype developed within SMART Lab — not a clinically certified ophthalmic diagnostic device. Collaborative fork preserved with attribution.
-      </div>
+    <section class="cs-section" style="border-bottom:0">
+      <h2>Application Visuals &amp; Evidence</h2>
+      <div class="cs-gallery"><figure><img src="../assets/projects/hyperluma/screen-1.png" alt="Desktop UI: ROI, Grad-CAM & spectral curve (400–750 nm)" loading="lazy"/><figcaption>Desktop UI: ROI, Grad-CAM & spectral curve (400–750 nm)</figcaption></figure><figure><img src="../assets/projects/hyperluma/screen-2.png" alt="Diagnostic screen 2" loading="lazy"/><figcaption>Diagnostic screen 2</figcaption></figure><figure><img src="../assets/projects/hyperluma/screen-3.png" alt="Hyperspectral analysis screen 3" loading="lazy"/><figcaption>Hyperspectral analysis screen 3</figcaption></figure></div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-meta" style="margin-top:0;border-top:0">
-      <a href="../index.html#work" class="btn-link">← Return to Portfolio</a>
-      <span>Om Kadam · Sanjivani University · SMART Lab</span>
+    <div class="wrap footer-inner">
+      <a href="../index.html#work">← Back to Selected Projects</a>
+      <div class="footer-links">
+        <a href="../archive.html">All Projects</a>
+        <a href="https://github.com/Omkadam01/Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection" target="_blank" rel="noopener noreferrer">Upstream Documentation &amp; Source</a>
+      </div>
     </div>
   </footer>
 
   <script>
     const btn=document.getElementById('btn-theme');
-    btn.textContent=document.documentElement.getAttribute('data-theme')==='dark'?'Light':'Dark';
+    const sync=()=>{btn.textContent=document.documentElement.getAttribute('data-theme')==='dark'?'Light':'Dark';};
+    sync();
     btn.addEventListener('click',()=>{
       const n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
       document.documentElement.setAttribute('data-theme',n);
-      try{localStorage.setItem('om_theme',n);}catch(e){}
-      btn.textContent=n==='dark'?'Light':'Dark';
+      try{localStorage.setItem('showcase_theme',n);}catch(e){}
+      sync();
     });
     document.querySelectorAll('.lang-tab').forEach(t=>t.addEventListener('click',()=>{document.querySelectorAll('.lang-tab').forEach(x=>x.classList.remove('is-active'));t.classList.add('is-active');document.getElementById('hl-preview').src=t.dataset.img;}));
   </script>

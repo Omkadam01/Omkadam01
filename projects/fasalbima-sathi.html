@@ -1,114 +1,89 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="FasalBima Sathi — Case study by Om Kadam." />
-  <title>FasalBima Sathi — Case Study | Om Kadam</title>
-  <link rel="icon" type="image/svg+xml" href="../assets/branding/ok-monogram.svg" />
+  <meta name="description" content="FasalBima Sathi — Generative AI for Agricultural Insurance." />
+  <title>FasalBima Sathi — Case Study | Project Showcase</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111318'/%3E%3Crect x='7' y='7' width='18' height='18' rx='3' fill='%239CC27E'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../src/styles.css" />
-  <style>:root { --gold: #9CC27E; }</style>
-  <script>(function(){try{var t=localStorage.getItem('om_theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem('showcase_theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 </head>
-<body>
-  <header class="site-nav is-scrolled">
+<body style="--accent:#9CC27E">
+  <header class="site-header">
     <div class="wrap nav-inner">
-      <a class="nav-brand" href="../index.html">Om <em>Kadam</em></a>
-      <nav class="nav-links" aria-label="Case study navigation">
-        <a href="../index.html#work">All Work</a>
-        <a href="../index.html#about">About</a>
-        <a href="../index.html#archive">Archive</a>
+      <a class="nav-brand" href="../index.html"><span class="brand-mark" aria-hidden="true">PS</span><span>Project Showcase</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html#work">Selected Projects</a>
+        <a href="../archive.html">All Projects</a>
+        <a href="https://github.com/Omkadam01/FasalBima-Sathi" class="hide-sm" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </nav>
       <div class="nav-actions">
-        <button type="button" id="btn-theme" class="nav-btn">Light</button>
-        <a href="https://github.com/Omkadam01/FasalBima-Sathi" class="nav-btn" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+        <button type="button" id="btn-theme" class="icon-btn">Dark</button>
       </div>
     </div>
   </header>
 
+  <section class="cs-hero">
+    <img src="../assets/projects/fasalbima-sathi/logo.svg" alt="" class="cs-watermark" aria-hidden="true" />
+    <div class="wrap" style="position:relative;z-index:2">
+      <a href="../index.html#work" class="cs-back">← Selected Projects</a>
+      <div class="cs-title-row">
+        <img src="../assets/projects/fasalbima-sathi/logo.svg" alt="FasalBima Sathi logo" class="cs-logo" />
+        <div>
+          <h1>FasalBima Sathi</h1>
+          <div class="cs-spec">Generative AI for Agricultural Insurance · v1.0.0</div>
+        </div>
+      </div>
+      <p class="cs-lead">An independent, multilingual, source-grounded AI assistant simplifying PMFBY crop insurance guidance, deterministic premium estimation, voice assistance, and offline claim checklists in English, Hindi, and Marathi.</p>
+      <div class="action-row" style="margin-top:1.15rem"><a href="https://fasalbima-sathi.onrender.com/" class="act-btn is-primary" target="_blank" rel="noopener noreferrer">Live Application</a><a href="https://drive.google.com/file/d/1vNWJ1aUgT-T9yF5BkM_MHyvMGO0--0x7/view" class="act-btn" target="_blank" rel="noopener noreferrer">Full Demo</a><a href="https://github.com/Omkadam01/FasalBima-Sathi" class="act-btn" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+      <div class="tech-row" style="margin-top:1rem"><span class="tech-tag">Python</span><span class="tech-tag">FastAPI</span><span class="tech-tag">LangGraph</span><span class="tech-tag">Chroma</span><span class="tech-tag">Streamlit</span><span class="tech-tag">Groq</span><span class="tech-tag">Gemini</span><span class="tech-tag">Docker</span></div>
+    </div>
+  </section>
+
   <main class="wrap">
-    <section class="case-hero">
-      <a href="../index.html#work" class="case-back">← Back to Selected Work</a>
-      <p class="band-eyebrow">Multilingual Agentic AI · Public Guidance</p>
-      <h1>FasalBima Sathi</h1>
-      <p class="lead">Independent, source-grounded Pradhan Mantri Fasal Bima Yojana (PMFBY) crop insurance assistant in English, Marathi, and Hindi with deterministic Decimal premium estimates and offline claim checklists.</p>
-      <div class="hero-actions"><a href="https://github.com/Omkadam01/FasalBima-Sathi" class="btn-primary" target="_blank" rel="noopener noreferrer">Source Code ↗</a> <a href="https://fasalbima-sathi.onrender.com/" class="btn-link" target="_blank" rel="noopener noreferrer">Live Demo</a> <a href="https://github.com/Omkadam01/FasalBima-Sathi/blob/main/docs/TECHNICAL_REPORT.md" class="btn-link" target="_blank" rel="noopener noreferrer">Technical Report</a> <a href="https://github.com/Omkadam01/FasalBima-Sathi/blob/main/docs/demo.mp4" class="btn-link" target="_blank" rel="noopener noreferrer">Demo Video</a></div>
-      <div class="case-meta-strip">
-        <div><span>ROLE</span>Creator & Sole Developer</div>
-        <div><span>STATUS</span>Release v1.0.0 · Live</div>
-        <div><span>STACK</span>Python · FastAPI · LangGraph · Chroma · Streamlit · Groq · Gemini · Docker</div>
-      </div>
-      <div class="case-cover">
-        <img src="../assets/projects/fasalbima-sathi/cover.png" alt="FasalBima Sathi cover" />
-      </div>
+    <section class="cs-section cs-two">
+      <div><h2>Product Overview</h2><p>FasalBima Sathi grounds responses directly in indexed official PMFBY documents with clickable PDF page citations, human-approved Decimal premium math, and printable offline claim preparation packets.</p></div>
+      <div><h2>Problem &amp; Motivation</h2><p>Farmers navigating statutory crop insurance rules face dense PDFs and language barriers. FasalBima Sathi isolates arithmetic in pure-Python Decimal tools while surfacing verified policy excerpts.</p></div>
     </section>
 
-    <section class="case-grid">
-      <div>
-        <h2>Overview</h2>
-        <p>FasalBima Sathi helps Indian farmers navigate official PMFBY guidelines in their preferred language, calculate statutory maximum premiums with mandatory human confirmation, and prepare printable offline claim packets.</p>
-      </div>
-      <div>
-        <h2>Problem &amp; Motivation</h2>
-        <p>LLMs frequently hallucinate policy terms or perform unreliable arithmetic on insurance premiums. FasalBima Sathi isolates math inside pure-Python Decimal tools and anchors answers directly to cited official PDF pages.</p>
-      </div>
+    <section class="cs-section cs-two">
+      <div><h2>Architecture &amp; Implementation</h2><ul><li>LangGraph agent with Chroma top-5 retrieval, PDF page citations, and native interrupt human approval.</li><li>Pure-Python Decimal premium estimator (Kharif 2%, Rabi 1.5%, commercial 5%) with ha/acre unit isolation.</li><li>IST 72-hour reporting deadline clock, printable offline HTML packet, and optional Web Speech input.</li></ul></div>
+      <div><h2>Verified Results</h2><ul><li><strong>Languages:</strong> English, Hindi, and Marathi with source-freshness indicators.</li><li><strong>Safeguards:</strong> Per-client rate limiting, prompt-injection &amp; leakage checks, bounded LRU cache.</li></ul></div>
     </section>
 
-    <section class="case-grid">
-      <div>
-        <h2>Architecture &amp; Engineering</h2>
-        <ul><li>LangGraph agent with Chroma top-5 retrieval, clickable PDF citations, and native interrupt-based human approval.</li><li>Pure-Python Decimal premium estimator (Kharif 2%, Rabi 1.5%, commercial 5%) with ha/acre unit isolation.</li><li>IST 72-hour reporting deadline clock, Maharashtra 7/12 & 8A guidance, printable offline HTML packet, and optional Web Speech input.</li></ul>
-      </div>
-      <div>
-        <h2>Verified Results</h2>
-        <ul>
-          <li><strong>Languages:</strong> English, Marathi, and Hindi with source-freshness indicators</li>
-          <li><strong>Safeguards:</strong> Per-client rate limiting, prompt-injection &amp; output-leakage checks, bounded LRU cache</li>
-        </ul>
-      </div>
-    </section>
+    <section class="cs-section"><h2>Multilingual Interface Switcher</h2><div class="lang-tabs"><button type="button" class="lang-tab is-active" data-img="../assets/projects/fasalbima-sathi/ui-english.jpg">English</button><button type="button" class="lang-tab" data-img="../assets/projects/fasalbima-sathi/ui-marathi.jpg">Marathi (मराठी)</button><button type="button" class="lang-tab" data-img="../assets/projects/fasalbima-sathi/ui-premium.jpg">Premium Estimator</button></div><div class="cs-preview-frame"><img id="fb-preview" src="../assets/projects/fasalbima-sathi/ui-english.jpg" alt="FasalBima Sathi interface" /></div></section>
 
-    <section class="band" style="border-bottom:1px solid var(--line)">
-          <p class="band-eyebrow">Interactive Preview</p>
-          <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">Multilingual <em>Interface.</em></h2>
-          <div class="lang-tabs" role="tablist" aria-label="Interface language preview" style="margin-top:1.25rem">
-            <button type="button" class="lang-tab is-active" data-img="../assets/projects/fasalbima-sathi/ui-english.jpg">English</button>
-            <button type="button" class="lang-tab" data-img="../assets/projects/fasalbima-sathi/ui-marathi.jpg">Marathi (मराठी)</button>
-            <button type="button" class="lang-tab" data-img="../assets/projects/fasalbima-sathi/ui-premium.jpg">Premium Estimator</button>
-          </div>
-          <div class="case-cover" style="margin-top:0.75rem"><img id="fb-preview" src="../assets/projects/fasalbima-sathi/ui-english.jpg" alt="FasalBima Sathi interface preview" /></div>
-        </section>
-
-    <section class="band" style="border-bottom:1px solid var(--line)">
-      <p class="band-eyebrow">Authentic Artifacts</p>
-      <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">Evidence &amp; <em>Visuals.</em></h2>
-      <div class="case-gallery"><figure><img src="../assets/projects/fasalbima-sathi/ui-english.jpg" alt="English interface with source-grounded citations" loading="lazy"/><figcaption>English interface with source-grounded citations</figcaption></figure><figure><img src="../assets/projects/fasalbima-sathi/ui-marathi.jpg" alt="Marathi language interface" loading="lazy"/><figcaption>Marathi language interface</figcaption></figure><figure><img src="../assets/projects/fasalbima-sathi/ui-premium.jpg" alt="Deterministic premium estimator view" loading="lazy"/><figcaption>Deterministic premium estimator view</figcaption></figure></div>
-      <div class="case-limit">
-        <strong>Scientific Scope &amp; Limitations:</strong> Independent guidance tool — not a government portal or insurer service. Does not buy policies, check personal claim status, or submit claims.
-      </div>
+    <section class="cs-section" style="border-bottom:0">
+      <h2>Application Visuals &amp; Evidence</h2>
+      <div class="cs-gallery"><figure><img src="../assets/projects/fasalbima-sathi/ui-english.jpg" alt="English interface" loading="lazy"/><figcaption>English interface</figcaption></figure><figure><img src="../assets/projects/fasalbima-sathi/ui-marathi.jpg" alt="Marathi interface" loading="lazy"/><figcaption>Marathi interface</figcaption></figure><figure><img src="../assets/projects/fasalbima-sathi/ui-premium.jpg" alt="Deterministic premium estimator" loading="lazy"/><figcaption>Deterministic premium estimator</figcaption></figure></div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-meta" style="margin-top:0;border-top:0">
-      <a href="../index.html#work" class="btn-link">← Return to Portfolio</a>
-      <span>Om Kadam · Sanjivani University · SMART Lab</span>
+    <div class="wrap footer-inner">
+      <a href="../index.html#work">← Back to Selected Projects</a>
+      <div class="footer-links">
+        <a href="../archive.html">All Projects</a>
+        <a href="https://github.com/Omkadam01/FasalBima-Sathi" target="_blank" rel="noopener noreferrer">Upstream Documentation &amp; Source</a>
+      </div>
     </div>
   </footer>
 
   <script>
     const btn=document.getElementById('btn-theme');
-    btn.textContent=document.documentElement.getAttribute('data-theme')==='dark'?'Light':'Dark';
+    const sync=()=>{btn.textContent=document.documentElement.getAttribute('data-theme')==='dark'?'Light':'Dark';};
+    sync();
     btn.addEventListener('click',()=>{
       const n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
       document.documentElement.setAttribute('data-theme',n);
-      try{localStorage.setItem('om_theme',n);}catch(e){}
-      btn.textContent=n==='dark'?'Light':'Dark';
+      try{localStorage.setItem('showcase_theme',n);}catch(e){}
+      sync();
     });
-    document.querySelectorAll('.lang-tab').forEach(t=>{t.addEventListener('click',()=>{document.querySelectorAll('.lang-tab').forEach(x=>x.classList.remove('is-active'));t.classList.add('is-active');document.getElementById('fb-preview').src=t.dataset.img;});});
+    document.querySelectorAll('.lang-tab').forEach(t=>t.addEventListener('click',()=>{document.querySelectorAll('.lang-tab').forEach(x=>x.classList.remove('is-active'));t.classList.add('is-active');document.getElementById('fb-preview').src=t.dataset.img;}));
   </script>
 </body>
 </html>

@@ -71,7 +71,13 @@
       "accent": "#9CC27E",
       "caseStudyUrl": "./projects/fasalbima-sathi.html",
       "readmeImageUrl": "./assets/projects/fasalbima-sathi/cover.png",
-      "logoUrl": "./assets/projects/fasalbima-sathi/logo.svg"
+      "logoUrl": "./assets/projects/fasalbima-sathi/logo.svg",
+      "posterUrl": "./assets/projects/fasalbima-sathi/ui-english.jpg",
+      "previewVideoUrl": "./assets/videos/fasalbima-sathi-preview.mp4",
+      "logoDarkBg": false,
+      "specialization": "Generative AI for Agricultural Insurance",
+      "version": "v1.0.0",
+      "factualNote": "Independent PMFBY agricultural insurance guidance in EN, HI & MR."
     },
     {
       "id": "MaintenX-AI",
@@ -124,7 +130,13 @@
       "accent": "#E0A85C",
       "caseStudyUrl": "./projects/maintenx-ai.html",
       "readmeImageUrl": "./assets/projects/maintenx-ai/cover.png",
-      "logoUrl": "./assets/projects/maintenx-ai/logo.svg"
+      "logoUrl": "./assets/projects/maintenx-ai/logo.svg",
+      "posterUrl": "./assets/projects/maintenx-ai/diagnostics.png",
+      "previewVideoUrl": "https://github.com/Omkadam01/MaintenX-AI/releases/download/v2.1.0/MaintenX-AI-Cinematic-Demo.mp4",
+      "logoDarkBg": true,
+      "specialization": "Industrial Predictive Maintenance & MLOps",
+      "version": "v2.1.0",
+      "factualNote": "Evaluated on simulated NASA C-MAPSS FD001 turbofan data."
     },
     {
       "id": "VeriNexxa-AI",
@@ -175,7 +187,13 @@
       "accent": "#63B0C4",
       "caseStudyUrl": "./projects/verinexxa-ai.html",
       "readmeImageUrl": "./assets/projects/verinexxa-ai/cover.png",
-      "logoUrl": "./assets/projects/verinexxa-ai/logo.svg"
+      "logoUrl": "./assets/projects/verinexxa-ai/logo.svg",
+      "posterUrl": "./assets/projects/verinexxa-ai/workspace-dark.png",
+      "previewVideoUrl": "./assets/videos/verinexxa-ai-preview.mp4",
+      "logoDarkBg": false,
+      "specialization": "Healthcare Payment Integrity & Intelligence",
+      "version": "v1.0.0",
+      "factualNote": "Human-supervised claims investigation on synthetic/public-use demo data."
     },
     {
       "id": "Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection",
@@ -225,7 +243,13 @@
       "slug": "hyperluma",
       "accent": "#A799D4",
       "caseStudyUrl": "./projects/hyperluma.html",
-      "readmeImageUrl": "./assets/projects/hyperluma/cover.png"
+      "readmeImageUrl": "./assets/projects/hyperluma/cover.png",
+      "posterUrl": "./assets/projects/hyperluma/screen-1.png",
+      "previewVideoUrl": null,
+      "logoDarkBg": false,
+      "specialization": "Hyperspectral Retinal Imaging Prototype",
+      "version": "SMART Lab Collab",
+      "factualNote": "Collaborative SMART Lab research prototype; not clinically certified."
     },
     {
       "id": "AI-Restoration-Studio",
@@ -274,7 +298,13 @@
       "accent": "#B8C4D0",
       "caseStudyUrl": "./projects/ai-restoration-studio.html",
       "readmeImageUrl": "./assets/projects/ai-restoration-studio/cover.png",
-      "logoUrl": "./assets/projects/ai-restoration-studio/logo.png"
+      "logoUrl": "./assets/projects/ai-restoration-studio/logo.png",
+      "posterUrl": "./assets/projects/ai-restoration-studio/sample-triplet.png",
+      "previewVideoUrl": null,
+      "logoDarkBg": false,
+      "specialization": "Microscopy Denoising & Super-Resolution",
+      "version": "Research",
+      "factualNote": "Restormer → EDSR ×2 research benchmark on 4,158 paired SEM images."
     },
     {
       "id": "GI-Vision-XAI",
@@ -324,7 +354,13 @@
       "accent": "#4FB5A8",
       "caseStudyUrl": "./projects/gi-vision-xai.html",
       "readmeImageUrl": "./assets/projects/gi-vision-xai/cover.png",
-      "logoUrl": "./assets/projects/gi-vision-xai/logo.png"
+      "logoUrl": "./assets/projects/gi-vision-xai/logo.png",
+      "posterUrl": "./assets/projects/gi-vision-xai/live-v2.png",
+      "previewVideoUrl": null,
+      "logoDarkBg": false,
+      "specialization": "Explainable AI for Gastrointestinal Imaging",
+      "version": "v2.0.0",
+      "factualNote": "Medical imaging research (image-level split); not clinically validated diagnostic software."
     },
     {
       "id": "Axovrim-Toolkit-Inspector",
@@ -497,7 +533,13 @@
       "accent": "#8B7BFF",
       "logoUrl": "./assets/projects/documind-ai/logo.png",
       "readmeImageUrl": "./assets/projects/documind-ai/cover.png",
-      "caseStudyUrl": "./projects/documind-ai.html"
+      "caseStudyUrl": "./projects/documind-ai.html",
+      "posterUrl": "./assets/projects/documind-ai/live-ui.png",
+      "previewVideoUrl": null,
+      "logoDarkBg": false,
+      "specialization": "Intelligent Document Analysis & RAG",
+      "version": "v2.0",
+      "factualNote": "Multi-PDF FAISS retrieval with Groq LLaMA 3.3 70B."
     },
     {
       "id": "uplift-modeling-marketing-campaign",
