@@ -3,72 +3,82 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="DocuMind AI — Intelligent Document Analysis & RAG." />
-  <title>DocuMind AI — Case Study | Project Showcase</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111318'/%3E%3Crect x='7' y='7' width='18' height='18' rx='3' fill='%238B7BFF'/%3E%3C/svg%3E" />
+  <meta name="description" content="DocuMind AI — The Knowledge Atelier · Hybrid RAG Workspace." />
+  <title>DocuMind AI — Case Study | Flagship Projects</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111318'/%3E%3Crect x='7' y='7' width='18' height='18' rx='3' fill='%230F766E'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../src/styles.css" />
   <script>(function(){try{var t=localStorage.getItem('showcase_theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 </head>
-<body style="--accent:#8B7BFF">
+<body style="--accent:#0F766E">
   <header class="site-header">
     <div class="wrap nav-inner">
       <a class="nav-brand" href="../index.html"><span class="brand-mark" aria-hidden="true">PS</span><span>Project Showcase</span></a>
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="../index.html#work">Selected Projects</a>
+        <a href="../index.html#work">Flagship Projects</a>
         <a href="../archive.html">All Projects</a>
         <a href="https://github.com/Omkadam01/DocuMind-AI" class="hide-sm" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </nav>
       <div class="nav-actions">
-        <button type="button" id="btn-theme" class="icon-btn">Dark</button>
+        <button type="button" id="btn-theme" class="icon-btn" aria-label="Toggle light and dark theme">Dark</button>
       </div>
     </div>
   </header>
 
   <section class="cs-hero">
-    <img src="../assets/projects/documind-ai/logo.png" alt="" class="cs-watermark" aria-hidden="true" />
+    <img src="../assets/projects/documind-ai/logo.svg" alt="" class="cs-watermark" aria-hidden="true" />
     <div class="wrap" style="position:relative;z-index:2">
-      <a href="../index.html#work" class="cs-back">← Selected Projects</a>
+      <a href="../index.html#work" class="cs-back">← Flagship Projects</a>
       <div class="cs-title-row">
-        <img src="../assets/projects/documind-ai/logo.png" alt="DocuMind AI logo" class="cs-logo" />
+        <img src="../assets/projects/documind-ai/logo.svg" alt="DocuMind AI logo" class="cs-logo" />
         <div>
           <h1>DocuMind AI</h1>
-          <div class="cs-spec">Intelligent Document Analysis & RAG · v2.0</div>
+          <div class="cs-spec">The Knowledge Atelier · Hybrid RAG Workspace · v3.0 RC (Live Vercel: v2.0)</div>
         </div>
       </div>
-      <p class="cs-lead">A generative AI document intelligence platform enabling conversational Q&A across multiple PDFs with semantic FAISS retrieval, exact page-level citations, and persistent conversation history.</p>
+      <p class="cs-lead">An evidence-grounded multi-studio document workspace built with React 18, FastAPI, Hybrid RAG (BM25 + Semantic RRF), True SSE Streaming, and Groq LLaMA 3.3. Note: v3.0 screenshots and preview below come from the latest local release candidate; the public Vercel deployment currently hosts v2.0.</p>
       <div class="action-row" style="margin-top:1.15rem"><a href="https://documind-ai-beige.vercel.app/" class="act-btn is-primary" target="_blank" rel="noopener noreferrer">Live Application</a><a href="https://drive.google.com/file/d/1BVhkdhrlCVOmGRUUUyOOHXGTVyvonMZ6/view" class="act-btn" target="_blank" rel="noopener noreferrer">Full Demo</a><a href="https://github.com/Omkadam01/DocuMind-AI" class="act-btn" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-      <div class="tech-row" style="margin-top:1rem"><span class="tech-tag">React 18</span><span class="tech-tag">FastAPI</span><span class="tech-tag">LangChain</span><span class="tech-tag">FAISS</span><span class="tech-tag">Groq LLaMA 3.3</span><span class="tech-tag">SQLite</span><span class="tech-tag">Tailwind</span></div>
+      <div class="tech-row" style="margin-top:1rem"><span class="tech-tag">React 18</span><span class="tech-tag">Vite 5</span><span class="tech-tag">FastAPI</span><span class="tech-tag">Hybrid RAG</span><span class="tech-tag">BM25 + RRF</span><span class="tech-tag">SSE</span><span class="tech-tag">Groq LLaMA 3.3</span><span class="tech-tag">SQLite WAL</span><span class="tech-tag">Docker</span></div>
     </div>
   </section>
 
   <main class="wrap">
     <section class="cs-section cs-two">
-      <div><h2>Product Overview</h2><p>DocuMind AI lets users upload multiple PDF documents and query them naturally through a responsive React + FastAPI conversational workspace powered by Groq LLaMA 3.3 70B.</p></div>
-      <div><h2>Problem &amp; Motivation</h2><p>Single-document chat tools lose context across related files and omit source provenance. DocuMind AI balances retrieval across all uploaded PDFs and grounds every response with explicit page numbers.</p></div>
+      <div><h2>Product Overview</h2><p>DocuMind AI v3.0 evolves a multi-PDF chatbot into a complete research and learning atelier with Light, Dark, and System themes, verifiable citations, and multi-format artifact exports.</p></div>
+      <div><h2>The Problem</h2><p>Standard PDF chat interfaces hallucinate facts, mix up documents, hide retrieval evidence, and offer no structured study or research synthesis workflows.</p></div>
     </section>
 
     <section class="cs-section cs-two">
-      <div><h2>Architecture &amp; Implementation</h2><ul><li>React 18 + Vite + Tailwind + Framer Motion frontend decoupled from an async FastAPI REST backend.</li><li>PyPDF extraction → LangChain chunking (350 tokens, 15% overlap) → MiniLM-L6-v2 (384-d) embeddings.</li><li>Balanced per-document FAISS cosine similarity retrieval + Groq LLaMA 3.3 70B + optional DuckDuckGo web search.</li><li>SQLite session persistence preserving 6-turn conversational context across restarts.</li></ul></div>
-      <div><h2>Verified Results</h2><ul><li><strong>Live deployment:</strong> Verified HTTP 200 on Vercel.</li><li><strong>Retrieval:</strong> Simultaneous multi-PDF balanced FAISS search with page citations.</li><li><strong>Persistence:</strong> SQLite-backed named sessions and message history.</li></ul></div>
+      <div><h2>The Solution</h2><p>DocuMind AI fuses lexical BM25 and semantic cosine ranking via Reciprocal Rank Fusion (RRF), streams grounded tokens over SSE, and exposes every cited passage inside a resizable Evidence Inspector.</p></div>
+      <div><h2>Core Capabilities</h2><ul><li><strong>Evidence Inspector:</strong> Resizable drawer displaying exact filename, page number, highlighted passage, and PDF preview toggle.</li><li><strong>Research Studio:</strong> Budget-aware cross-document summaries, findings, contradictions, methodology, and tables.</li><li><strong>Study Studio:</strong> Flashcards, graded MCQ quizzes with explanations, definitions, and structured study notes.</li><li><strong>Document Library:</strong> PDF, DOCX, TXT & Markdown uploads with SHA-256 dedup, tags, search, and reindex.</li><li><strong>Real Exports:</strong> Export saved artifacts to Markdown, TXT, CSV, PDF, and OpenXML DOCX with citations.</li><li><strong>Security & Storage:</strong> PBKDF2-HMAC-SHA256 auth, ownership enforcement, prompt-injection guards, SQLite WAL.</li></ul></div>
     </section>
 
-    
+    <section class="cs-section">
+      <h2>How It Works</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:0.65rem;margin-top:0.85rem"><div style="padding:0.75rem 0.9rem;border:1px solid var(--line-strong);border-radius:8px;background:var(--surface);font-size:0.84rem;font-weight:500"><span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--accent);display:block;margin-bottom:2px">01</span>Upload (PDF/DOCX/TXT/MD)</div><div style="padding:0.75rem 0.9rem;border:1px solid var(--line-strong);border-radius:8px;background:var(--surface);font-size:0.84rem;font-weight:500"><span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--accent);display:block;margin-bottom:2px">02</span>Page-Aware Ingestion + SQLite WAL</div><div style="padding:0.75rem 0.9rem;border:1px solid var(--line-strong);border-radius:8px;background:var(--surface);font-size:0.84rem;font-weight:500"><span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--accent);display:block;margin-bottom:2px">03</span>Hybrid BM25 + Semantic RRF</div><div style="padding:0.75rem 0.9rem;border:1px solid var(--line-strong);border-radius:8px;background:var(--surface);font-size:0.84rem;font-weight:500"><span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--accent);display:block;margin-bottom:2px">04</span>Prompt Guard + Citation Framing</div><div style="padding:0.75rem 0.9rem;border:1px solid var(--line-strong);border-radius:8px;background:var(--surface);font-size:0.84rem;font-weight:500"><span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--accent);display:block;margin-bottom:2px">05</span>True SSE Token Stream</div><div style="padding:0.75rem 0.9rem;border:1px solid var(--line-strong);border-radius:8px;background:var(--surface);font-size:0.84rem;font-weight:500"><span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--accent);display:block;margin-bottom:2px">06</span>Inspector / Studios / Exports</div></div>
+    </section>
+
+    <section class="cs-section"><h2>Interactive v3.0 Studio Switcher</h2><div class="lang-tabs"><button type="button" class="lang-tab is-active" data-img="../assets/projects/documind-ai/v3-inspector-dark.png">Evidence Inspector</button><button type="button" class="lang-tab" data-img="../assets/projects/documind-ai/v3-chat.png">RAG Chat</button><button type="button" class="lang-tab" data-img="../assets/projects/documind-ai/v3-research.png">Research Studio</button><button type="button" class="lang-tab" data-img="../assets/projects/documind-ai/v3-study.png">Study Studio</button><button type="button" class="lang-tab" data-img="../assets/projects/documind-ai/v3-library.png">Document Library</button></div><div class="cs-preview-frame"><img id="dm-preview" src="../assets/projects/documind-ai/v3-inspector-dark.png" alt="DocuMind AI v3.0 studio view" /></div></section>
+
+    <section class="cs-section cs-two">
+      <div><h2>Engineering &amp; Research Results</h2><ul><li><strong>Version status:</strong> Local v3.0 release candidate verified with Playwright E2E captures; public Vercel deployment currently runs v2.0 (HTTP 200).</li><li><strong>Retrieval:</strong> Balanced multi-document BM25 + semantic RRF (no pickle serialization).</li><li><strong>Streaming:</strong> True SSE <code>/ask/stream</code> with AbortController stop/cancel &amp; regenerate.</li></ul></div>
+      <div><h2>Technology Stack &amp; Links</h2><div class="tech-row" style="margin-bottom:1rem"><span class="tech-tag">React 18</span><span class="tech-tag">Vite 5</span><span class="tech-tag">FastAPI</span><span class="tech-tag">Hybrid RAG</span><span class="tech-tag">BM25 + RRF</span><span class="tech-tag">SSE</span><span class="tech-tag">Groq LLaMA 3.3</span><span class="tech-tag">SQLite WAL</span><span class="tech-tag">Docker</span></div><div class="action-row"><a href="https://documind-ai-beige.vercel.app/" class="act-btn is-primary" target="_blank" rel="noopener noreferrer">Live Application</a><a href="https://drive.google.com/file/d/1BVhkdhrlCVOmGRUUUyOOHXGTVyvonMZ6/view" class="act-btn" target="_blank" rel="noopener noreferrer">Full Demo</a><a href="https://github.com/Omkadam01/DocuMind-AI" class="act-btn" target="_blank" rel="noopener noreferrer">GitHub</a></div></div>
+    </section>
 
     <section class="cs-section" style="border-bottom:0">
       <h2>Application Visuals &amp; Evidence</h2>
-      <div class="cs-gallery"><figure><img src="../assets/projects/documind-ai/live-ui.png" alt="Live DocuMind AI application interface" loading="lazy"/><figcaption>Live DocuMind AI application interface</figcaption></figure></div>
+      <div class="cs-gallery"><figure><img src="../assets/projects/documind-ai/v3-inspector-dark.png" alt="v3.0 RC Evidence Inspector (dark theme)" loading="lazy"/><figcaption>v3.0 RC Evidence Inspector (dark theme)</figcaption></figure><figure><img src="../assets/projects/documind-ai/v3-chat.png" alt="v3.0 RC Conversational RAG workspace" loading="lazy"/><figcaption>v3.0 RC Conversational RAG workspace</figcaption></figure><figure><img src="../assets/projects/documind-ai/v3-research.png" alt="v3.0 RC Research Studio" loading="lazy"/><figcaption>v3.0 RC Research Studio</figcaption></figure><figure><img src="../assets/projects/documind-ai/v3-study.png" alt="v3.0 RC Study Studio" loading="lazy"/><figcaption>v3.0 RC Study Studio</figcaption></figure><figure><img src="../assets/projects/documind-ai/v3-library.png" alt="v3.0 RC Document Library" loading="lazy"/><figcaption>v3.0 RC Document Library</figcaption></figure><figure><img src="../assets/projects/documind-ai/live-ui.png" alt="Public Vercel deployment (v2.0)" loading="lazy"/><figcaption>Public Vercel deployment (v2.0)</figcaption></figure></div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <a href="../index.html#work">← Back to Selected Projects</a>
+      <a href="../index.html#work">← Back to Flagship Projects</a>
       <div class="footer-links">
         <a href="../archive.html">All Projects</a>
-        <a href="https://github.com/Omkadam01/DocuMind-AI" target="_blank" rel="noopener noreferrer">Upstream Documentation &amp; Source</a>
+        <a href="https://github.com/Omkadam01/DocuMind-AI" target="_blank" rel="noopener noreferrer">Upstream Docs &amp; Source</a>
       </div>
     </div>
   </footer>
@@ -83,7 +93,7 @@
       try{localStorage.setItem('showcase_theme',n);}catch(e){}
       sync();
     });
-    
+    document.querySelectorAll('.lang-tab').forEach(t=>t.addEventListener('click',()=>{document.querySelectorAll('.lang-tab').forEach(x=>x.classList.remove('is-active'));t.classList.add('is-active');document.getElementById('dm-preview').src=t.dataset.img;}));
   </script>
 </body>
 </html>

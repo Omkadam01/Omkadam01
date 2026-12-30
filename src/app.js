@@ -30,24 +30,39 @@ function fmtTime(sec) {
   return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 }
 
+/* Inline crisp SVG icons for video player controls (zero text buttons) */
+const ICONS = {
+  play: '<svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg>',
+  pause: '<svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>',
+  muted: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>',
+  unmuted: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>',
+  expand: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>',
+  collapse: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 14 10 14 10 20"/><polyline points="20 10 14 10 14 4"/><line x1="14" y1="10" x2="21" y2="3"/><line x1="3" y1="21" x2="10" y2="14"/></svg>',
+};
+
+function setIcon(btn, name, label) {
+  btn.innerHTML = ICONS[name];
+  btn.setAttribute("aria-label", label);
+  btn.setAttribute("title", label);
+}
+
 function pauseActive(except) {
   if (activeSlot && activeSlot !== except) {
     const v = activeSlot.querySelector("video");
     if (v) v.pause();
     activeSlot.classList.remove("is-playing", "is-manual", "show-controls");
     const playBtn = activeSlot.querySelector("[data-act='play']");
-    if (playBtn) playBtn.textContent = "Play";
+    if (playBtn) setIcon(playBtn, "play", "Play preview");
     activeSlot = null;
   }
 }
 
 function buildMediaSlot(p) {
   const poster = p.posterUrl || p.imageUrl;
-  const isContain = poster && (poster.includes("diagnostics.png") || poster.includes("triplet.png"));
   const img = el("img", {
-    class: `poster-img ${isContain ? "is-contain" : ""}`,
+    class: "poster-img",
     src: poster,
-    alt: `${p.name} application interface`,
+    alt: `${p.name} flagship preview`,
     loading: "lazy",
   });
 
@@ -75,15 +90,19 @@ function buildMediaSlot(p) {
     }
   }
 
-  const playBtn = el("button", { type: "button", class: "v-btn", "data-act": "play", "aria-label": `Play or pause ${p.name} preview`, text: "Pause" });
-  const muteBtn = el("button", { type: "button", class: "v-btn", "data-act": "mute", "aria-label": "Toggle mute", text: "Unmute" });
+  const playBtn = el("button", { type: "button", class: "v-btn", "data-act": "play" });
+  const muteBtn = el("button", { type: "button", class: "v-btn", "data-act": "mute" });
   const timeLbl = el("span", { class: "v-time", text: "0:00 / 0:00" });
-  const seek = el("input", { type: "range", class: "v-seek", min: "0", max: "100", value: "0", "aria-label": `Seek ${p.name} preview` });
-  const fsBtn = el("button", { type: "button", class: "v-btn", "data-act": "fs", "aria-label": "Fullscreen preview", text: "⛶" });
-  const fullLink = p.videoUrl ? el("a", { href: p.videoUrl, target: "_blank", rel: "noopener noreferrer", class: "v-full", text: "Full Demo ↗" }) : null;
+  const seek = el("input", { type: "range", class: "v-seek", min: "0", max: "100", value: "0", "aria-label": `Seek ${p.name} preview`, title: "Seek preview" });
+  const fsBtn = el("button", { type: "button", class: "v-btn", "data-act": "fs" });
+  const fullLink = p.videoUrl ? el("a", { href: p.videoUrl, target: "_blank", rel: "noopener noreferrer", class: "v-full", text: "Full Demo ↗", title: "Watch full demonstration" }) : null;
+
+  setIcon(playBtn, "pause", "Pause preview");
+  setIcon(muteBtn, "muted", "Unmute preview");
+  setIcon(fsBtn, "expand", "Enter fullscreen");
 
   const controls = el("div", { class: "v-controls" }, [playBtn, muteBtn, seek, timeLbl, fsBtn, fullLink]);
-  const hint = el("span", { class: "preview-hint", text: "▶ Hover / tap preview" });
+  const hint = el("span", { class: "preview-hint", text: "▶ Hover / tap" });
   const slot = el("div", { class: "media-slot" }, [img, video, hint, controls]);
 
   let manualMode = false;
@@ -93,13 +112,12 @@ function buildMediaSlot(p) {
     ensureSource();
     activeSlot = slot;
     video.muted = manual ? video.muted : true;
-    muteBtn.textContent = video.muted ? "Unmute" : "Mute";
+    setIcon(muteBtn, video.muted ? "muted" : "unmuted", video.muted ? "Unmute preview" : "Mute preview");
     manualMode = manual;
     slot.classList.add(manual ? "is-manual" : "is-playing", "show-controls");
     video.play().then(() => {
-      playBtn.textContent = "Pause";
+      setIcon(playBtn, "pause", "Pause preview");
     }).catch(() => {
-      // Fallback cleanly to static poster if video cannot stream
       slot.classList.remove("is-playing", "is-manual", "show-controls");
     });
   }
@@ -118,14 +136,13 @@ function buildMediaSlot(p) {
     if (e.pointerType === "mouse") stopPreview();
   });
 
-  // Tap-to-play on touch / click on poster
   slot.addEventListener("click", (e) => {
     if (e.target.closest(".v-controls")) return;
     if (video.paused) startPreview(true);
     else {
       video.pause();
       manualMode = false;
-      playBtn.textContent = "Play";
+      setIcon(playBtn, "play", "Play preview");
       slot.classList.remove("is-playing", "is-manual");
     }
   });
@@ -134,19 +151,24 @@ function buildMediaSlot(p) {
     if (video.paused) startPreview(true);
     else {
       video.pause();
-      playBtn.textContent = "Play";
+      setIcon(playBtn, "play", "Play preview");
       manualMode = true;
     }
   });
 
   muteBtn.addEventListener("click", () => {
     video.muted = !video.muted;
-    muteBtn.textContent = video.muted ? "Unmute" : "Mute";
+    setIcon(muteBtn, video.muted ? "muted" : "unmuted", video.muted ? "Unmute preview" : "Mute preview");
   });
 
   fsBtn.addEventListener("click", () => {
     if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
     else (slot.requestFullscreen ? slot.requestFullscreen() : video.requestFullscreen?.());
+  });
+
+  document.addEventListener("fullscreenchange", () => {
+    const isFs = document.fullscreenElement === slot || document.fullscreenElement === video;
+    setIcon(fsBtn, isFs ? "collapse" : "expand", isFs ? "Exit fullscreen" : "Enter fullscreen");
   });
 
   video.addEventListener("timeupdate", () => {

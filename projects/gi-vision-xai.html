@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="GI-Vision XAI — Explainable AI for Gastrointestinal Imaging." />
-  <title>GI-Vision XAI — Case Study | Project Showcase</title>
+  <title>GI-Vision XAI — Case Study | Flagship Projects</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111318'/%3E%3Crect x='7' y='7' width='18' height='18' rx='3' fill='%234FB5A8'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,12 +17,12 @@
     <div class="wrap nav-inner">
       <a class="nav-brand" href="../index.html"><span class="brand-mark" aria-hidden="true">PS</span><span>Project Showcase</span></a>
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="../index.html#work">Selected Projects</a>
+        <a href="../index.html#work">Flagship Projects</a>
         <a href="../archive.html">All Projects</a>
         <a href="https://github.com/Omkadam01/GI-Vision-XAI" class="hide-sm" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </nav>
       <div class="nav-actions">
-        <button type="button" id="btn-theme" class="icon-btn">Dark</button>
+        <button type="button" id="btn-theme" class="icon-btn" aria-label="Toggle light and dark theme">Dark</button>
       </div>
     </div>
   </header>
@@ -30,7 +30,7 @@
   <section class="cs-hero">
     <img src="../assets/projects/gi-vision-xai/logo.png" alt="" class="cs-watermark" aria-hidden="true" />
     <div class="wrap" style="position:relative;z-index:2">
-      <a href="../index.html#work" class="cs-back">← Selected Projects</a>
+      <a href="../index.html#work" class="cs-back">← Flagship Projects</a>
       <div class="cs-title-row">
         <img src="../assets/projects/gi-vision-xai/logo.png" alt="GI-Vision XAI logo" class="cs-logo" />
         <div>
@@ -38,7 +38,7 @@
           <div class="cs-spec">Explainable AI for Gastrointestinal Imaging · v2.0.0</div>
         </div>
       </div>
-      <p class="cs-lead">A medical imaging research platform featuring gastrointestinal endoscopy classification, explainable AI model-influence maps, quality gating, entropy-based uncertainty flags, and privacy-preserving browser-based ONNX inference.</p>
+      <p class="cs-lead">An uncertainty-aware, quality-gated gastrointestinal endoscopy research platform featuring ResNet-18 classification, explainability, and 100% browser-side ONNX Runtime Web inference.</p>
       <div class="action-row" style="margin-top:1.15rem"><a href="https://omkadam01.github.io/GI-Vision-XAI/" class="act-btn is-primary" target="_blank" rel="noopener noreferrer">Live Application</a><a href="https://drive.google.com/file/d/1dEJDnOVMRqTr33pAJPAbi3giaLNGrphu/view" class="act-btn" target="_blank" rel="noopener noreferrer">Full Demo</a><a href="https://github.com/Omkadam01/GI-Vision-XAI" class="act-btn" target="_blank" rel="noopener noreferrer">GitHub</a></div>
       <div class="tech-row" style="margin-top:1rem"><span class="tech-tag">Python</span><span class="tech-tag">PyTorch</span><span class="tech-tag">ONNX Runtime Web</span><span class="tech-tag">WebAssembly</span><span class="tech-tag">ResNet-18</span><span class="tech-tag">Grad-CAM</span><span class="tech-tag">PySide6</span></div>
     </div>
@@ -46,29 +46,39 @@
 
   <main class="wrap">
     <section class="cs-section cs-two">
-      <div><h2>Product Overview</h2><p>GI-Vision XAI v2.0 runs ResNet-18 ONNX inference client-side via WebAssembly (with WebGPU fallback probing) so images never leave the user’s device, complementing its standalone PySide6 desktop research application.</p></div>
-      <div><h2>Problem &amp; Motivation</h2><p>Endoscopy datasets often leak near-duplicates across splits and report raw accuracy alone. This research platform enforces duplicate-grouped splitting across 6,000 images and reports sensitivity, specificity, macro F1, AUC, and uncertainty diagnostics.</p></div>
+      <div><h2>Product Overview</h2><p>GI-Vision XAI v2.0 runs neural network inference locally in the visitor’s browser via WebAssembly (with WebGPU fallback probing), keeping sensitive images strictly on-device.</p></div>
+      <div><h2>The Problem</h2><p>Medical imaging benchmarks frequently leak near-duplicates between splits and hide prediction uncertainty behind uncalibrated softmax scores.</p></div>
     </section>
 
     <section class="cs-section cs-two">
-      <div><h2>Architecture &amp; Implementation</h2><ul><li>6,000 balanced images (1,500 per class) split via duplicate-aware grouping: 2,391 train / 1,804 val / 1,805 test.</li><li>v2.0 Web Studio: ONNX Runtime Web client-side inference (FP32 42.63 MB default, INT8 10.71 MB option).</li><li>Heuristic image-quality gating, entropy abstention flags, and gradient-free occlusion / Grad-CAM model-influence maps.</li></ul></div>
-      <div><h2>Verified Results</h2><ul><li><strong>Research evaluation (image-level duplicate-grouped split, n=1,805):</strong> 97.06% Accuracy · 96.98% Macro F1.</li><li><strong>Macro Sensitivity:</strong> 96.98% · <strong>Macro Specificity:</strong> 99.03% · <strong>Macro OVR AUC:</strong> 99.87%.</li><li><strong>Status:</strong> Medical imaging research prototype (not clinically validated diagnostic software; heatmaps indicate model influence, not lesion localization).</li></ul></div>
+      <div><h2>The Solution</h2><p>The platform enforces duplicate-grouped splitting across 6,000 images, adds heuristic image-quality gating and entropy abstention flags, and surfaces model-influence visualizations (not clinical lesion localization).</p></div>
+      <div><h2>Core Capabilities</h2><ul><li><strong>Client-Side ONNX:</strong> FP32 (42.63 MB) default + experimental INT8 (10.71 MB) model running 100% in browser.</li><li><strong>Quality & Uncertainty:</strong> Heuristic image-quality gating and entropy-based abstention diagnostics.</li><li><strong>Explainability:</strong> Gradient-free occlusion explainability in browser + Grad-CAM in PySide6 desktop app.</li><li><strong>Leakage-Aware Split:</strong> 2,391 train / 1,804 val / 1,805 duplicate-grouped test images across 4 classes.</li></ul></div>
+    </section>
+
+    <section class="cs-section">
+      <h2>How It Works</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:0.65rem;margin-top:0.85rem"><div style="padding:0.75rem 0.9rem;border:1px solid var(--line-strong);border-radius:8px;background:var(--surface);font-size:0.84rem;font-weight:500"><span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--accent);display:block;margin-bottom:2px">01</span>Image Input (On-Device)</div><div style="padding:0.75rem 0.9rem;border:1px solid var(--line-strong);border-radius:8px;background:var(--surface);font-size:0.84rem;font-weight:500"><span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--accent);display:block;margin-bottom:2px">02</span>Quality Gating Check</div><div style="padding:0.75rem 0.9rem;border:1px solid var(--line-strong);border-radius:8px;background:var(--surface);font-size:0.84rem;font-weight:500"><span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--accent);display:block;margin-bottom:2px">03</span>ONNX WASM ResNet-18</div><div style="padding:0.75rem 0.9rem;border:1px solid var(--line-strong);border-radius:8px;background:var(--surface);font-size:0.84rem;font-weight:500"><span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--accent);display:block;margin-bottom:2px">04</span>Entropy Uncertainty Flag</div><div style="padding:0.75rem 0.9rem;border:1px solid var(--line-strong);border-radius:8px;background:var(--surface);font-size:0.84rem;font-weight:500"><span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--accent);display:block;margin-bottom:2px">05</span>Occlusion / Grad-CAM Map</div><div style="padding:0.75rem 0.9rem;border:1px solid var(--line-strong);border-radius:8px;background:var(--surface);font-size:0.84rem;font-weight:500"><span style="font-family:var(--font-mono);font-size:0.68rem;color:var(--accent);display:block;margin-bottom:2px">06</span>Research Export</div></div>
     </section>
 
     <section class="cs-section"><h2>Interactive Evaluation Explorer</h2><div class="lang-tabs"><button type="button" class="lang-tab is-active" data-img="../assets/projects/gi-vision-xai/live-v2.png">Live v2.0 Studio</button><button type="button" class="lang-tab" data-img="../assets/projects/gi-vision-xai/confusion-matrix.png">Confusion Matrix</button><button type="button" class="lang-tab" data-img="../assets/projects/gi-vision-xai/roc-pr.png">ROC / PR Curves</button><button type="button" class="lang-tab" data-img="../assets/projects/gi-vision-xai/macro-f1.png">Macro F1</button></div><div class="cs-preview-frame" style="background:#fff;padding:10px"><img id="gi-preview" src="../assets/projects/gi-vision-xai/live-v2.png" alt="GI-Vision XAI view" style="max-height:520px;object-fit:contain;margin:auto" /></div></section>
 
+    <section class="cs-section cs-two">
+      <div><h2>Engineering &amp; Research Results</h2><ul><li><strong>Research split (image-level, n=1,805):</strong> 97.06% Accuracy · 96.98% Macro F1.</li><li><strong>Macro Sensitivity:</strong> 96.98% · <strong>Macro Specificity:</strong> 99.03% · <strong>Macro OVR AUC:</strong> 99.87%.</li><li><strong>Status:</strong> Research prototype (not clinically validated diagnostic software).</li></ul></div>
+      <div><h2>Technology Stack &amp; Links</h2><div class="tech-row" style="margin-bottom:1rem"><span class="tech-tag">Python</span><span class="tech-tag">PyTorch</span><span class="tech-tag">ONNX Runtime Web</span><span class="tech-tag">WebAssembly</span><span class="tech-tag">ResNet-18</span><span class="tech-tag">Grad-CAM</span><span class="tech-tag">PySide6</span></div><div class="action-row"><a href="https://omkadam01.github.io/GI-Vision-XAI/" class="act-btn is-primary" target="_blank" rel="noopener noreferrer">Live Application</a><a href="https://drive.google.com/file/d/1dEJDnOVMRqTr33pAJPAbi3giaLNGrphu/view" class="act-btn" target="_blank" rel="noopener noreferrer">Full Demo</a><a href="https://github.com/Omkadam01/GI-Vision-XAI" class="act-btn" target="_blank" rel="noopener noreferrer">GitHub</a></div></div>
+    </section>
+
     <section class="cs-section" style="border-bottom:0">
       <h2>Application Visuals &amp; Evidence</h2>
-      <div class="cs-gallery"><figure><img src="../assets/projects/gi-vision-xai/live-v2.png" alt="Live GI-Vision XAI v2.0 Web Studio" loading="lazy"/><figcaption>Live GI-Vision XAI v2.0 Web Studio</figcaption></figure><figure><img src="../assets/projects/gi-vision-xai/confusion-matrix.png" alt="Normalized confusion matrix (n=1,805)" loading="lazy"/><figcaption>Normalized confusion matrix (n=1,805)</figcaption></figure><figure><img src="../assets/projects/gi-vision-xai/roc-pr.png" alt="ROC and Precision-Recall curves" loading="lazy"/><figcaption>ROC and Precision-Recall curves</figcaption></figure><figure><img src="../assets/projects/gi-vision-xai/macro-f1.png" alt="Validation Macro F1 progression" loading="lazy"/><figcaption>Validation Macro F1 progression</figcaption></figure></div>
+      <div class="cs-gallery"><figure><img src="../assets/projects/gi-vision-xai/live-v2.png" alt="Live v2.0 ONNX Web Studio" loading="lazy"/><figcaption>Live v2.0 ONNX Web Studio</figcaption></figure><figure><img src="../assets/projects/gi-vision-xai/confusion-matrix.png" alt="Normalized confusion matrix (n=1,805)" loading="lazy"/><figcaption>Normalized confusion matrix (n=1,805)</figcaption></figure><figure><img src="../assets/projects/gi-vision-xai/roc-pr.png" alt="ROC and Precision-Recall curves" loading="lazy"/><figcaption>ROC and Precision-Recall curves</figcaption></figure><figure><img src="../assets/projects/gi-vision-xai/macro-f1.png" alt="Validation Macro F1 progression" loading="lazy"/><figcaption>Validation Macro F1 progression</figcaption></figure></div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <a href="../index.html#work">← Back to Selected Projects</a>
+      <a href="../index.html#work">← Back to Flagship Projects</a>
       <div class="footer-links">
         <a href="../archive.html">All Projects</a>
-        <a href="https://github.com/Omkadam01/GI-Vision-XAI" target="_blank" rel="noopener noreferrer">Upstream Documentation &amp; Source</a>
+        <a href="https://github.com/Omkadam01/GI-Vision-XAI" target="_blank" rel="noopener noreferrer">Upstream Docs &amp; Source</a>
       </div>
     </div>
   </footer>
