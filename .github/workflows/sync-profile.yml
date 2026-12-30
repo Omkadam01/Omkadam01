@@ -29,6 +29,7 @@ jobs:
       - name: Regenerate SVGs and README
         run: |
           python scripts/generate_assets.py
+          python scripts/generate_atlas_svg.py
           python scripts/generate_readme.py
 
       - name: Validate repository integrity

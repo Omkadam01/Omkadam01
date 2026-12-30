@@ -1,4 +1,4 @@
-"""Generate streamlined, editorial V4 README.md from data/*.json."""
+"""Generate V4.2 README.md from data/*.json (no Milestones section; premium Research & Engineering Atlas)."""
 import json
 import pathlib
 
@@ -49,27 +49,41 @@ def build_flagship_cards(projects: list[dict], portfolio_url: str) -> str:
     return "<table>\n" + "\n".join(rows) + "\n</table>"
 
 
-def build_domain_accordions(domains: list[dict], projects: list[dict]) -> str:
+def build_atlas_tables(domains: list[dict], projects: list[dict], portfolio_url: str) -> str:
     blocks = []
     for d in domains:
         items = [p for p in projects if p["domain"] == d["id"]]
         if not items:
             continue
-        lines = []
+        n_orig = sum(1 for p in items if not p.get("isFork"))
+        n_collab = len(items) - n_orig
+        summary_meta = f"{len(items)} {'project' if len(items) == 1 else 'projects'}"
+        if n_collab:
+            summary_meta += f" ({n_orig} original · {n_collab} collab)"
+
+        table_rows = [
+            "| Project | Specialization | Technologies | Type | Links |",
+            "| :--- | :--- | :--- | :--- | :--- |",
+        ]
         for p in items:
-            extras = []
-            if p.get("isFork"):
-                extras.append("collab fork")
+            spec = p["description"].split(".")[0].strip()
+            if len(spec) > 68:
+                spec = spec[:65].rstrip() + "…"
+            tech = " · ".join(p.get("tech", [])[:3]) or p.get("language", "—")
+            kind = "Collab" if p.get("isFork") else "Original"
+            links = [f"[Repo]({p['url']})"]
+            if p.get("slug"):
+                links.insert(0, f"[Case]({portfolio_url.rstrip('/')}/projects/{p['slug']}.html)")
             if p.get("liveUrl"):
-                extras.append(f"[live]({p['liveUrl']})")
-            if p.get("metricBadge"):
-                extras.append(f"`{p['metricBadge']}`")
-            suffix = f" ({' · '.join(extras)})" if extras else ""
-            lines.append(f"- **[{p['name']}]({p['url']})** — {p['description']}{suffix}")
+                links.append(f"[Live]({p['liveUrl']})")
+            table_rows.append(
+                f"| **[{p['name']}]({p['url']})** | {spec} | `{tech}` | {kind} | {' · '.join(links)} |"
+            )
+
         blocks.append(
             f"<details>\n"
-            f"<summary><strong>{d['name']}</strong> · {len(items)} {'project' if len(items) == 1 else 'projects'}</summary>\n\n"
-            + "\n".join(lines)
+            f"<summary><strong>{d['name']}</strong> &nbsp;·&nbsp; <sub>{summary_meta}</sub></summary>\n\n"
+            + "\n".join(table_rows)
             + "\n\n</details>"
         )
     return "\n\n".join(blocks)
@@ -84,22 +98,23 @@ def main():
     n_repos = catalog["totalProjectRepos"]
     n_orig = catalog["originalRepos"]
     n_collab = catalog["collaborativeForkRepos"]
+    n_domains = len(profile["domains"])
 
     flagship_table = build_flagship_cards(catalog["projects"], portfolio)
-    domain_accordions = build_domain_accordions(profile["domains"], catalog["projects"])
-    ach_rows = "\n".join(
-        f"| {a['date']} | **{a['title']}** | {a['organization']} |"
-        for a in profile["achievements"]
-    )
-    sec_lines = "\n".join(
-        f"- [{h['name']}]({h['url']}) — {h['note']}"
+    atlas_tables = build_atlas_tables(profile["domains"], catalog["projects"], portfolio)
+
+    sec_rows = [
+        "| Repository | Focus | Area |",
+        "| :--- | :--- | :--- |",
+    ] + [
+        f"| **[{h['name']}]({h['url']})** | {h['note']} | `{h['language']}` |"
         for h in profile.get("secondaryAccountHighlights", [])
-    )
+    ]
 
     md = f"""<div align="center">
 
 <a href="{portfolio}">
-  <img src="./assets/branding/hero-banner-v4.png" alt="Om Kadam — The Architecture of Curiosity" width="100%"/>
+  <img src="./assets/branding/hero-banner-v4.png" alt="Om Kadam — Beyond Human Perception" width="100%"/>
 </a>
 
 <br/>
@@ -108,11 +123,9 @@ def main():
 &nbsp;&nbsp;·&nbsp;&nbsp;
 [Selected Work](#selected-work)
 &nbsp;&nbsp;·&nbsp;&nbsp;
-[Milestones](#milestones)
+[Research &amp; Engineering Atlas](#research--engineering-atlas)
 &nbsp;&nbsp;·&nbsp;&nbsp;
-[Complete Archive](#complete-repository-index)
-&nbsp;&nbsp;·&nbsp;&nbsp;
-[GitHub Repos]({profile['links']['repositories']})
+[All Repositories]({profile['links']['repositories']})
 
 </div>
 
@@ -120,7 +133,7 @@ def main():
 
 I’m **Om Kadam**, an emerging AI researcher and engineer pursuing a **B.Tech in Artificial Intelligence & Data Science** at **Sanjivani University** (expected June 2027), building on a **Diploma in Mechatronics**. Since **April 2026**, I’ve contributed to interdisciplinary computer vision and spectral imaging research at **SMART Lab**.
 
-My work connects intelligent systems, scientific imaging, predictive maintenance, explainable AI, and multilingual tools—grounded in verifiable evidence and honest scientific limits.
+My work spans **AI, scientific research, and intelligent systems**—from industrial predictive maintenance and microscopy restoration to explainable medical vision and multilingual public tools.
 
 ---
 
@@ -130,31 +143,29 @@ My work connects intelligent systems, scientific imaging, predictive maintenance
 
 ---
 
-## Milestones
+## Research &amp; Engineering Atlas
 
-| Date | Milestone | Context |
-| :--- | :--- | :--- |
-{ach_rows}
+<div align="center">
+  <img src="./assets/generated/research-engineering-atlas.svg" alt="Research &amp; Engineering Atlas mapping {n_repos} public repositories across {n_domains} domains" width="100%"/>
+</div>
 
----
+<p align="center">
+  <sub><strong>{n_repos} public project repositories</strong> ({n_orig} original · {n_collab} collaborative forks) &nbsp;·&nbsp; <a href="{portfolio}#archive"><strong>Open interactive searchable archive →</strong></a></sub>
+</p>
 
-## Complete Repository Index
-
-Browse all **{n_repos} public project repositories** ({n_orig} original · {n_collab} collaborative forks). Expand a domain below or explore visually in the **[interactive portfolio]({portfolio})**.
-
-{domain_accordions}
+{atlas_tables}
 
 <details>
-<summary><strong>Secondary archive (<code>{profile['secondaryHandle']}</code>)</strong></summary>
+<summary><strong>Secondary archive (<code>{profile['secondaryHandle']}</code>)</strong> &nbsp;·&nbsp; <sub>Additional public experiments</sub></summary>
 
-{sec_lines}
+{chr(10).join(sec_rows)}
 
 </details>
 
 ---
 
 <details>
-<summary><strong>Contribution Observatory</strong> · {activity['totalContributions']} contributions · {activity['activeDays']} active days · {activity['totalStars']} stars</summary>
+<summary><strong>Contribution Observatory</strong> &nbsp;·&nbsp; <sub>{activity['totalContributions']} contributions · {activity['activeDays']} active days · {activity['totalStars']} stars</sub></summary>
 
 <br/>
 
@@ -179,7 +190,7 @@ Browse all **{n_repos} public project repositories** ({n_orig} original · {n_co
 </div>
 """
     (ROOT / "README.md").write_text(md, encoding="utf-8")
-    print(f"Generated V4 README.md ({len(md):,} bytes)")
+    print(f"Generated V4.2 README.md ({len(md):,} bytes, Milestones permanently removed)")
 
 
 if __name__ == "__main__":

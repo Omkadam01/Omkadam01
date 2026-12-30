@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 548" width="100%" role="img" aria-labelledby="ra-t ra-d">
+  <title id="ra-t">Research &amp; Engineering Atlas — 26 repositories across 7 domains</title>
+  <desc id="ra-d">Visual overview of Om Kadam's 26 public project repositories (17 original, 9 collaborative) organized across 7 technical domains.</desc>
+  <defs>
+    <linearGradient id="ra-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D0F13"/>
+      <stop offset="100%" stop-color="#0A0B0D"/>
+    </linearGradient>
+    <linearGradient id="ra-rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E7C99B"/>
+      <stop offset="100%" stop-color="rgba(231,201,155,0.08)"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1118" height="546" rx="16" fill="url(#ra-bg)" stroke="rgba(243,239,231,0.12)" stroke-width="1"/>
+  <text x="44" y="42" fill="#E7C99B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="2.4">RESEARCH &amp; ENGINEERING ATLAS</text>
+  <text x="44" y="72" fill="#F3EFE7" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="400">26 public project repositories across 7 domains</text>
+  <text x="1076" y="58" text-anchor="end" fill="#9A958B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">17 ORIGINAL &#160;·&#160; 9 COLLAB</text>
+  <rect x="44" y="90" width="1032" height="1" fill="url(#ra-rule)"/>
+  <g transform="translate(44.0, 118.0)">
+    <rect width="507.0" height="84" rx="12" fill="#111318" stroke="rgba(243,239,231,0.12)" stroke-width="1"/>
+    <rect x="0" y="18" width="2.5" height="48" rx="1.25" fill="#E0A85C"/>
+    <g transform="translate(20, 22)">
+      <rect width="40" height="40" rx="10" fill="#0A0B0D" stroke="#E0A85C" stroke-opacity="0.35" stroke-width="1"/>
+      <g transform="translate(8, 8)"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z" fill="none" stroke="#E0A85C" stroke-width="1.6"/><circle cx="12" cy="12" r="2.6" fill="#E0A85C"/></g>
+    </g>
+    <text x="76" y="34" fill="#F3EFE7" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="650">Industrial AI &amp; MLOps</text>
+    <text x="76" y="54" fill="#9A958B" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5">MaintenX AI · AXOVRIM Toolkit Inspector</text>
+    <text x="485.0" y="35" text-anchor="end" fill="#E0A85C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700">2</text>
+    <text x="485.0" y="53" text-anchor="end" fill="#9A958B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">1 original · 1 collab</text>
+    <rect x="76" y="65" width="132" height="3" rx="1.5" fill="rgba(243,239,231,0.08)"/>
+    <rect x="76" y="65" width="32.5" height="3" rx="1.5" fill="#E0A85C" opacity="0.85"/>
+  </g>
+  <g transform="translate(569.0, 118.0)">
+    <rect width="507.0" height="84" rx="12" fill="#111318" stroke="rgba(243,239,231,0.12)" stroke-width="1"/>
+    <rect x="0" y="18" width="2.5" height="48" rx="1.25" fill="#68B5A2"/>
+    <g transform="translate(20, 22)">
+      <rect width="40" height="40" rx="10" fill="#0A0B0D" stroke="#68B5A2" stroke-opacity="0.35" stroke-width="1"/>
+      <g transform="translate(8, 8)"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12z" fill="none" stroke="#68B5A2" stroke-width="1.6"/><circle cx="12" cy="12" r="3" fill="none" stroke="#68B5A2" stroke-width="1.6"/></g>
+    </g>
+    <text x="76" y="34" fill="#F3EFE7" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="650">Computer Vision &amp; Healthcare AI</text>
+    <text x="76" y="54" fill="#9A958B" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5">AI Restoration Studio · GI-Vision XAI · LeafLens XAI</text>
+    <text x="485.0" y="35" text-anchor="end" fill="#68B5A2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700">6</text>
+    <text x="485.0" y="53" text-anchor="end" fill="#9A958B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">3 original · 3 collab</text>
+    <rect x="76" y="65" width="132" height="3" rx="1.5" fill="rgba(243,239,231,0.08)"/>
+    <rect x="76" y="65" width="97.5" height="3" rx="1.5" fill="#68B5A2" opacity="0.85"/>
+  </g>
+  <g transform="translate(44.0, 216.0)">
+    <rect width="507.0" height="84" rx="12" fill="#111318" stroke="rgba(243,239,231,0.12)" stroke-width="1"/>
+    <rect x="0" y="18" width="2.5" height="48" rx="1.25" fill="#A799D4"/>
+    <g transform="translate(20, 22)">
+      <rect width="40" height="40" rx="10" fill="#0A0B0D" stroke="#A799D4" stroke-opacity="0.35" stroke-width="1"/>
+      <g transform="translate(8, 8)"><path d="M4 16l4-8 4 5 4-6 4 9" fill="none" stroke="#A799D4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><line x1="3" y1="19" x2="21" y2="19" stroke="#A799D4" stroke-width="1.2" opacity="0.6"/></g>
+    </g>
+    <text x="76" y="34" fill="#F3EFE7" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="650">Spectral Imaging &amp; Instrumentation</text>
+    <text x="76" y="54" fill="#9A958B" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5">HYPERLUMA · Spectrum-Aided Vision Enhancer · Hyperspectral Analysis System</text>
+    <text x="485.0" y="35" text-anchor="end" fill="#A799D4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700">5</text>
+    <text x="485.0" y="53" text-anchor="end" fill="#9A958B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">0 original · 5 collab</text>
+    <rect x="76" y="65" width="132" height="3" rx="1.5" fill="rgba(243,239,231,0.08)"/>
+    <rect x="76" y="65" width="81.2" height="3" rx="1.5" fill="#A799D4" opacity="0.85"/>
+  </g>
+  <g transform="translate(569.0, 216.0)">
+    <rect width="507.0" height="84" rx="12" fill="#111318" stroke="rgba(243,239,231,0.12)" stroke-width="1"/>
+    <rect x="0" y="18" width="2.5" height="48" rx="1.25" fill="#8FC7B8"/>
+    <g transform="translate(20, 22)">
+      <rect width="40" height="40" rx="10" fill="#0A0B0D" stroke="#8FC7B8" stroke-opacity="0.35" stroke-width="1"/>
+      <g transform="translate(8, 8)"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z" fill="none" stroke="#8FC7B8" stroke-width="1.6"/><path d="M9 12l2 2 4-4" fill="none" stroke="#8FC7B8" stroke-width="1.6" stroke-linecap="round"/></g>
+    </g>
+    <text x="76" y="34" fill="#F3EFE7" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="650">Trustworthy &amp; Explainable AI</text>
+    <text x="76" y="54" fill="#9A958B" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5">Neural Network Backdoor Research · CNN Adversarial Robustness · Deepfake Prediction</text>
+    <text x="485.0" y="35" text-anchor="end" fill="#8FC7B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700">3</text>
+    <text x="485.0" y="53" text-anchor="end" fill="#9A958B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">3 original</text>
+    <rect x="76" y="65" width="132" height="3" rx="1.5" fill="rgba(243,239,231,0.08)"/>
+    <rect x="76" y="65" width="48.7" height="3" rx="1.5" fill="#8FC7B8" opacity="0.85"/>
+  </g>
+  <g transform="translate(44.0, 314.0)">
+    <rect width="507.0" height="84" rx="12" fill="#111318" stroke="rgba(243,239,231,0.12)" stroke-width="1"/>
+    <rect x="0" y="18" width="2.5" height="48" rx="1.25" fill="#9CC27E"/>
+    <g transform="translate(20, 22)">
+      <rect width="40" height="40" rx="10" fill="#0A0B0D" stroke="#9CC27E" stroke-opacity="0.35" stroke-width="1"/>
+      <g transform="translate(8, 8)"><circle cx="6" cy="7" r="2.4" fill="none" stroke="#9CC27E" stroke-width="1.6"/><circle cx="18" cy="7" r="2.4" fill="none" stroke="#9CC27E" stroke-width="1.6"/><circle cx="12" cy="17" r="2.4" fill="#9CC27E"/><path d="M8 8.4l2.8 6.4M16 8.4l-2.8 6.4M8.4 7h7.2" stroke="#9CC27E" stroke-width="1.3" opacity="0.7"/></g>
+    </g>
+    <text x="76" y="34" fill="#F3EFE7" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="650">Generative &amp; Agentic AI</text>
+    <text x="76" y="54" fill="#9A958B" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5">FasalBima Sathi · DocuMind AI</text>
+    <text x="485.0" y="35" text-anchor="end" fill="#9CC27E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700">2</text>
+    <text x="485.0" y="53" text-anchor="end" fill="#9A958B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">2 original</text>
+    <rect x="76" y="65" width="132" height="3" rx="1.5" fill="rgba(243,239,231,0.08)"/>
+    <rect x="76" y="65" width="32.5" height="3" rx="1.5" fill="#9CC27E" opacity="0.85"/>
+  </g>
+  <g transform="translate(569.0, 314.0)">
+    <rect width="507.0" height="84" rx="12" fill="#111318" stroke="rgba(243,239,231,0.12)" stroke-width="1"/>
+    <rect x="0" y="18" width="2.5" height="48" rx="1.25" fill="#63B0C4"/>
+    <g transform="translate(20, 22)">
+      <rect width="40" height="40" rx="10" fill="#0A0B0D" stroke="#63B0C4" stroke-opacity="0.35" stroke-width="1"/>
+      <g transform="translate(8, 8)"><rect x="4" y="4" width="6" height="6" rx="1.5" fill="none" stroke="#63B0C4" stroke-width="1.6"/><rect x="14" y="4" width="6" height="6" rx="1.5" fill="none" stroke="#63B0C4" stroke-width="1.6"/><rect x="9" y="14" width="6" height="6" rx="1.5" fill="#63B0C4" fill-opacity="0.8"/></g>
+    </g>
+    <text x="76" y="34" fill="#F3EFE7" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="650">Applied AI &amp; Intelligent Systems</text>
+    <text x="76" y="54" fill="#9A958B" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5">VeriNexxa AI · Uplift Modeling · Credit Risk Prediction</text>
+    <text x="485.0" y="35" text-anchor="end" fill="#63B0C4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700">4</text>
+    <text x="485.0" y="53" text-anchor="end" fill="#9A958B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">4 original</text>
+    <rect x="76" y="65" width="132" height="3" rx="1.5" fill="rgba(243,239,231,0.08)"/>
+    <rect x="76" y="65" width="65.0" height="3" rx="1.5" fill="#63B0C4" opacity="0.85"/>
+  </g>
+  <g transform="translate(44.0, 412.0)">
+    <rect width="1032.0" height="84" rx="12" fill="#111318" stroke="rgba(243,239,231,0.12)" stroke-width="1"/>
+    <rect x="0" y="18" width="2.5" height="48" rx="1.25" fill="#98B9CE"/>
+    <g transform="translate(20, 22)">
+      <rect width="40" height="40" rx="10" fill="#0A0B0D" stroke="#98B9CE" stroke-opacity="0.35" stroke-width="1"/>
+      <g transform="translate(8, 8)"><line x1="5" y1="19" x2="5" y2="12" stroke="#98B9CE" stroke-width="2.4" stroke-linecap="round"/><line x1="12" y1="19" x2="12" y2="6" stroke="#98B9CE" stroke-width="2.4" stroke-linecap="round"/><line x1="19" y1="19" x2="19" y2="10" stroke="#98B9CE" stroke-width="2.4" stroke-linecap="round"/></g>
+    </g>
+    <text x="76" y="34" fill="#F3EFE7" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="650">Data Science &amp; Analytics</text>
+    <text x="76" y="54" fill="#9A958B" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5">Customer Segmentation · Sales Dashboard · EV Adoption Analytics</text>
+    <text x="1010.0" y="35" text-anchor="end" fill="#98B9CE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700">4</text>
+    <text x="1010.0" y="53" text-anchor="end" fill="#9A958B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">4 original</text>
+    <rect x="76" y="65" width="132" height="3" rx="1.5" fill="rgba(243,239,231,0.08)"/>
+    <rect x="76" y="65" width="65.0" height="3" rx="1.5" fill="#98B9CE" opacity="0.85"/>
+  </g>
+</svg>
