@@ -1,0 +1,1075 @@
+{
+  "schemaVersion": "3.0.0",
+  "owner": "Omkadam01",
+  "totalPublicReposIncludingProfile": 27,
+  "totalProjectRepos": 26,
+  "originalRepos": 17,
+  "collaborativeForkRepos": 9,
+  "domainCounts": {
+    "generative-agentic": 2,
+    "industrial-mlops": 2,
+    "applied-ml": 4,
+    "spectral-imaging": 5,
+    "vision-healthcare": 6,
+    "trustworthy-xai": 3,
+    "data-analytics": 4
+  },
+  "languageCounts": {
+    "Docs / Multi": 10,
+    "Jupyter Notebook": 7,
+    "Python": 6,
+    "HTML": 2,
+    "JavaScript": 1
+  },
+  "projects": [
+    {
+      "id": "FasalBima-Sathi",
+      "name": "FasalBima Sathi",
+      "repoName": "FasalBima-Sathi",
+      "url": "https://github.com/Omkadam01/FasalBima-Sathi",
+      "domain": "generative-agentic",
+      "secondaryDomains": [
+        "applied-ml"
+      ],
+      "tier": "flagship",
+      "type": "Live Web Application",
+      "description": "Source-grounded PMFBY crop insurance assistant in English, Marathi, and Hindi with deterministic Decimal estimates and offline claim checklists.",
+      "highlights": [
+        "LangGraph agent with Chroma top-5 retrieval, PDF page citations, human-in-the-loop approval via native interrupts, and Groq/Gemini fallback.",
+        "Pure-Python Decimal premium estimator enforcing statutory caps (Kharif 2%, Rabi 1.5%, commercial 5%) and unit isolation (ha/acre).",
+        "IST 72-hour reporting deadline clock, Maharashtra 7/12 & 8A guidance, printable offline HTML packet, and optional voice input."
+      ],
+      "limitation": "Independent guidance tool — not a government portal or insurer service. Does not buy policies or submit claims.",
+      "language": "Python",
+      "tech": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "Chroma",
+        "Streamlit",
+        "Groq",
+        "Gemini",
+        "Docker"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-12-30",
+      "createdAt": "2026-12-30",
+      "liveUrl": "https://fasalbima-sathi.onrender.com/",
+      "videoUrl": "https://github.com/Omkadam01/FasalBima-Sathi/blob/main/docs/demo.mp4",
+      "reportUrl": "https://github.com/Omkadam01/FasalBima-Sathi/blob/main/docs/TECHNICAL_REPORT.md",
+      "release": "v1.0.0",
+      "imageUrl": "https://raw.githubusercontent.com/Omkadam01/FasalBima-Sathi/main/docs/images/day11-english.jpg",
+      "metricBadge": "EN/MR/HI · RAG + Decimal HITL",
+      "related": [
+        "DocuMind-AI",
+        "VeriNexxa-AI",
+        "LeafLens-XAI-Portable-Plant-Disease-Detector"
+      ]
+    },
+    {
+      "id": "MaintenX-AI",
+      "name": "MaintenX AI",
+      "repoName": "MaintenX-AI",
+      "url": "https://github.com/Omkadam01/MaintenX-AI",
+      "domain": "industrial-mlops",
+      "secondaryDomains": [
+        "trustworthy-xai",
+        "applied-ml"
+      ],
+      "tier": "flagship",
+      "type": "Platform & MLOps",
+      "description": "Industrial predictive maintenance & RUL forecasting platform with conformal uncertainty, drift monitoring, SHAP explainability, and MLflow/DVC pipelines.",
+      "highlights": [
+        "Historical capped FD001 test RMSE of 15.83 (17.07 uncapped) for served XGBoost champion; offline GRU research leader at 14.08 (cap 125).",
+        "18.52× local vectorized NumPy pipeline speedup (272.56 ms → 14.71 ms); 31.70 ms median HTTP inference latency.",
+        "Split-conformal 90% uncertainty intervals (±31.53 cyc XGBoost), XGBClassifier failure risk (ROC-AUC 0.988), and KS/PSI drift monitoring."
+      ],
+      "limitation": "Trained on simulated NASA C-MAPSS FD001 turbofan degradation data; not a certified industrial control system. Official FD001 test metrics are historical benchmark comparisons, not a blind holdout.",
+      "language": "Python",
+      "tech": [
+        "Python",
+        "XGBoost",
+        "FastAPI",
+        "React",
+        "TypeScript",
+        "MLflow",
+        "DVC",
+        "SHAP",
+        "Docker"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-12-29",
+      "createdAt": "2026-12-28",
+      "liveUrl": "https://maintenx-ai.onrender.com/",
+      "videoUrl": "https://github.com/Omkadam01/MaintenX-AI/releases/download/v2.1.0/MaintenX-AI-Cinematic-Demo.mp4",
+      "reportUrl": "https://github.com/Omkadam01/MaintenX-AI/blob/main/docs/MaintenX-AI-Technical-Report.pdf",
+      "release": "v2.1.0",
+      "imageUrl": "https://raw.githubusercontent.com/Omkadam01/MaintenX-AI/main/docs/demo/MaintenX-AI-Thumbnail.png",
+      "metricBadge": "FD001 RMSE 15.83 · 18.52× speedup",
+      "related": [
+        "VeriNexxa-AI",
+        "credit-risk-prediction",
+        "customer-churn-prediction"
+      ]
+    },
+    {
+      "id": "VeriNexxa-AI",
+      "name": "VeriNexxa AI",
+      "repoName": "VeriNexxa-AI",
+      "url": "https://github.com/Omkadam01/VeriNexxa-AI",
+      "domain": "applied-ml",
+      "secondaryDomains": [
+        "generative-agentic",
+        "trustworthy-xai"
+      ],
+      "tier": "flagship",
+      "type": "Enterprise Platform",
+      "description": "Explainable, human-in-the-loop healthcare payment integrity workspace for claims edits, cross-claim pattern detection, and temporal policy intelligence.",
+      "highlights": [
+        "71 tests passed with 84% statement coverage, 28.4 ms audit queue P95 latency, and 191.4 MiB peak memory in a 512 MiB Docker container.",
+        "Quarter-aware PTP/MUE rule evaluation, hybrid BM25/code policy retrieval with source citation checks, and MS-DRG peer benchmarking.",
+        "Multilingual UI (EN, HI, MR, ES), read-only public demo mode, and append-only analyst audit history."
+      ],
+      "limitation": "Built for human review, not automated claim denial. Findings are investigation indicators on synthetic/public-use demo data, not proof of fraud.",
+      "language": "Python",
+      "tech": [
+        "Python",
+        "pandas",
+        "NumPy",
+        "Pydantic",
+        "SQLite WAL",
+        "Docker",
+        "JavaScript"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-12-29",
+      "createdAt": "2026-12-29",
+      "liveUrl": "https://verinexxa-ai.onrender.com/",
+      "videoUrl": "https://github.com/Omkadam01/VeriNexxa-AI/releases/download/v1.0.0/VeriNexxa-AI-v1.0.0-Demo.mp4",
+      "reportUrl": "https://github.com/Omkadam01/VeriNexxa-AI/blob/main/docs/ARCHITECTURE.md",
+      "release": "v1.0.0",
+      "imageUrl": "https://raw.githubusercontent.com/Omkadam01/VeriNexxa-AI/main/docs/demo-thumbnail.png",
+      "metricBadge": "71 tests · 28.4 ms P95 · 4 langs",
+      "related": [
+        "MaintenX-AI",
+        "FasalBima-Sathi",
+        "DocuMind-AI"
+      ]
+    },
+    {
+      "id": "Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection",
+      "name": "HYPERLUMA",
+      "repoName": "Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection",
+      "url": "https://github.com/Omkadam01/Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection",
+      "domain": "spectral-imaging",
+      "secondaryDomains": [
+        "vision-healthcare",
+        "trustworthy-xai"
+      ],
+      "tier": "flagship",
+      "type": "Collaborative Prototype",
+      "description": "SMART Lab collaborative prototype combining hyperspectral imaging, soft-voting vision ensembles, and Grad-CAM for retinal fundus research.",
+      "highlights": [
+        "Supports 6 retinal fundus categories (AMD, Cataract, Dementia markers, Diabetes/DR, Glaucoma, Normal) using Swin, EfficientNetV2-S, ResNeXt-50, FNet, and Perceiver IO ensembles.",
+        "HSI cube ingestion (.mat, .npy, ENVI), interactive ROI extraction, and wavelength reflectance curve plotting.",
+        "Packaged for both Windows desktop and Raspberry Pi portable camera setups."
+      ],
+      "limitation": "Research prototype developed within SMART Lab; not a clinically certified ophthalmic diagnostic device. Collaborative fork preserved with attribution.",
+      "language": "Research / Multi-file",
+      "tech": [
+        "Python",
+        "PyTorch",
+        "Swin",
+        "EfficientNetV2",
+        "Grad-CAM",
+        "PyQt",
+        "Raspberry Pi"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "isFork": true,
+      "pushedAt": "2026-10-13",
+      "createdAt": "2026-10-25",
+      "liveUrl": null,
+      "videoUrl": null,
+      "reportUrl": null,
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "6 classes · HSI + XAI · Win/Pi",
+      "related": [
+        "GI-Vision-XAI",
+        "Spectrum-Aided-Vision-Enhancer",
+        "Low-Cost-Hyperspectral-Imager"
+      ]
+    },
+    {
+      "id": "AI-Restoration-Studio",
+      "name": "AI Restoration Studio",
+      "repoName": "AI-Restoration-Studio",
+      "url": "https://github.com/Omkadam01/AI-Restoration-Studio",
+      "domain": "vision-healthcare",
+      "secondaryDomains": [
+        "spectral-imaging"
+      ],
+      "tier": "flagship",
+      "type": "Research & Desktop App",
+      "description": "Two-stage grayscale microscopy and semiconductor image restoration pipeline (Restormer → EDSR ×2) with 9 model benchmarks and a PyQt6 desktop app.",
+      "highlights": [
+        "Dual-task dataset documentation: 4,158 paired source images (2,910 train / 831 val / 417 test) for denoising and 2× super-resolution.",
+        "Benchmarks 9 architectures across CNN, attention, GAN, and transformer families (Restormer, EDSR, MIRNet-v2, MPRNet, NAFNet, SRCNN, RCAN, ESRGAN, SwinIR).",
+        "Tiled overlap inference to control memory on large microscopy images plus CLI & 34-page technical report."
+      ],
+      "limitation": "Research tool for SEM/microscopy imagery; learned restoration models can suppress faint real features or introduce plausible-looking artifacts.",
+      "language": "Jupyter Notebook",
+      "tech": [
+        "Python",
+        "PyTorch",
+        "Restormer",
+        "EDSR",
+        "PyQt6",
+        "CUDA"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-08-28",
+      "createdAt": "2026-08-16",
+      "liveUrl": null,
+      "videoUrl": null,
+      "reportUrl": "https://github.com/Omkadam01/AI-Restoration-Studio/blob/main/Dataset/Report/README.md",
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "9 models · 4,158 paired SEM imgs",
+      "related": [
+        "Spectrum-Aided-Vision-Enhancer",
+        "Axovrim-Toolkit-Inspector",
+        "GI-Vision-XAI"
+      ]
+    },
+    {
+      "id": "GI-Vision-XAI",
+      "name": "GI-Vision XAI",
+      "repoName": "GI-Vision-XAI",
+      "url": "https://github.com/Omkadam01/GI-Vision-XAI",
+      "domain": "vision-healthcare",
+      "secondaryDomains": [
+        "trustworthy-xai"
+      ],
+      "tier": "flagship",
+      "type": "Research Prototype",
+      "description": "Explainable four-class gastrointestinal endoscopy image classification using ResNet-18, Grad-CAM influence maps, and a standalone PySide6 desktop app.",
+      "highlights": [
+        "97.06% accuracy, 96.98% macro F1, 99.03% macro specificity, and 99.87% macro OVR AUC on a 1,805-image duplicate-grouped test split.",
+        "Leakage-aware grouped split across 6,000 balanced images (2,391 train / 1,804 val / 1,805 test).",
+        "Standalone Windows desktop application with probability bars, Grad-CAM overlay, and PDF/JSON export."
+      ],
+      "limitation": "Image-level duplicate-grouped research evaluation only — not patient-level, external, or clinical validation. Grad-CAM highlights model-influence regions, not clinical lesion localization.",
+      "language": "Python",
+      "tech": [
+        "Python",
+        "PyTorch",
+        "ResNet-18",
+        "Grad-CAM",
+        "PySide6"
+      ],
+      "stars": 2,
+      "forks": 1,
+      "isFork": false,
+      "pushedAt": "2026-08-20",
+      "createdAt": "2026-08-20",
+      "liveUrl": null,
+      "videoUrl": null,
+      "reportUrl": null,
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "97.06% Acc · 96.98% Macro F1",
+      "related": [
+        "Gastro-vision",
+        "Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection",
+        "LeafLens-XAI-Portable-Plant-Disease-Detector"
+      ]
+    },
+    {
+      "id": "Axovrim-Toolkit-Inspector",
+      "name": "AXOVRIM Toolkit Inspector",
+      "repoName": "Axovrim-Toolkit-Inspector",
+      "url": "https://github.com/Omkadam01/Axovrim-Toolkit-Inspector",
+      "domain": "industrial-mlops",
+      "secondaryDomains": [
+        "vision-healthcare",
+        "spectral-imaging"
+      ],
+      "tier": "featured",
+      "type": "Collaborative Prototype",
+      "description": "Desktop and Raspberry Pi 5 industrial toolkit inspection combining YOLO instance segmentation and RealSense RGB-D metrology.",
+      "highlights": [
+        "Verifies tool counts and estimates socket outer diameters against editable Excel reference sheets.",
+        "Traceable operator workflow with PASS/REVIEW/FAIL dispositions and PDF/JSON batch reports."
+      ],
+      "limitation": "Collaborative fork preserved with attribution. Inspection aid requiring camera calibration verification before production use.",
+      "language": "Research / Multi-file",
+      "tech": [
+        "Python",
+        "YOLO",
+        "RealSense RGB-D",
+        "PyQt5",
+        "Raspberry Pi 5"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "isFork": true,
+      "pushedAt": "2026-10-19",
+      "createdAt": "2026-10-25",
+      "liveUrl": null,
+      "videoUrl": null,
+      "reportUrl": null,
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "YOLO Seg + RGB-D Metrology",
+      "related": [
+        "MaintenX-AI",
+        "Counterfeit-Hologram-Detector",
+        "CepaMetric-Onion-Quality-Assessment"
+      ]
+    },
+    {
+      "id": "LeafLens-XAI-Portable-Plant-Disease-Detector",
+      "name": "LeafLens XAI",
+      "repoName": "LeafLens-XAI-Portable-Plant-Disease-Detector",
+      "url": "https://github.com/Omkadam01/LeafLens-XAI-Portable-Plant-Disease-Detector",
+      "domain": "vision-healthcare",
+      "secondaryDomains": [
+        "trustworthy-xai",
+        "spectral-imaging"
+      ],
+      "tier": "featured",
+      "type": "Collaborative Prototype",
+      "description": "Explainable grape & tomato leaf disease screening with EfficientNet-B0, Grad-CAM, RGB-derived spectral curves (380–780 nm), and EN/HI/MR guidance.",
+      "highlights": [
+        "Integrates classification, Grad-CAM heatmaps, and estimated 401-channel spectral bands in one PySide6 desktop app.",
+        "Includes Excel reporting, ROI gain analysis, webcam capture, and Raspberry Pi support."
+      ],
+      "limitation": "Collaborative repository; reconstructed spectra are RGB estimates rather than direct hyperspectral sensor readings.",
+      "language": "Research / Multi-file",
+      "tech": [
+        "Python",
+        "EfficientNet-B0",
+        "Grad-CAM",
+        "PySide6",
+        "Raspberry Pi"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "isFork": true,
+      "pushedAt": "2026-10-19",
+      "createdAt": "2026-10-25",
+      "liveUrl": null,
+      "videoUrl": null,
+      "reportUrl": null,
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "XAI + 401-band RGB-Spectral",
+      "related": [
+        "Plant-Disease-AI",
+        "GI-Vision-XAI",
+        "FasalBima-Sathi"
+      ]
+    },
+    {
+      "id": "Spectrum-Aided-Vision-Enhancer",
+      "name": "Spectrum-Aided Vision Enhancer",
+      "repoName": "Spectrum-Aided-Vision-Enhancer",
+      "url": "https://github.com/Omkadam01/Spectrum-Aided-Vision-Enhancer",
+      "domain": "spectral-imaging",
+      "secondaryDomains": [
+        "vision-healthcare"
+      ],
+      "tier": "featured",
+      "type": "Collaborative Toolkit",
+      "description": "Applications, source code, documentation, and curated models for processing and visualizing multispectral and hyperspectral imagery.",
+      "highlights": [
+        "End-to-end spectral enhancement toolkit supporting downstream vision models."
+      ],
+      "limitation": "Collaborative fork preserved with attribution.",
+      "language": "Research / Multi-file",
+      "tech": [
+        "Python",
+        "Spectral Imaging",
+        "Computer Vision"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "isFork": true,
+      "pushedAt": "2026-10-13",
+      "createdAt": "2026-10-26",
+      "liveUrl": null,
+      "videoUrl": null,
+      "reportUrl": null,
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "Multispectral / HSI Suite",
+      "related": [
+        "Hyperspectral-Analysis-System",
+        "Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection"
+      ]
+    },
+    {
+      "id": "DocuMind-AI",
+      "name": "DocuMind AI",
+      "repoName": "DocuMind-AI",
+      "url": "https://github.com/Omkadam01/DocuMind-AI",
+      "domain": "generative-agentic",
+      "secondaryDomains": [
+        "applied-ml"
+      ],
+      "tier": "featured",
+      "type": "Full-Stack AI App",
+      "description": "Multi-document RAG platform for conversational PDF Q&A with exact page-level citations, FAISS vector search, and Groq LLaMA 3.3 70B.",
+      "highlights": [
+        "Balanced FAISS retrieval across multiple uploaded PDFs using MiniLM-L6-v2 (384-d) embeddings.",
+        "6-turn conversational memory persisted in SQLite with optional DuckDuckGo web search augmentation.",
+        "Decoupled React 18 + Vite + Framer Motion frontend and FastAPI async backend."
+      ],
+      "limitation": "Answers depend on retrieved chunk coverage and external LLM availability.",
+      "language": "JavaScript",
+      "tech": [
+        "React",
+        "FastAPI",
+        "LangChain",
+        "FAISS",
+        "Groq",
+        "SQLite",
+        "Tailwind"
+      ],
+      "stars": 3,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-06-25",
+      "createdAt": "2026-06-25",
+      "liveUrl": "https://documind-ai-beige.vercel.app",
+      "videoUrl": null,
+      "reportUrl": null,
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "RAG · FAISS · LLaMA 3.3 70B",
+      "related": [
+        "FasalBima-Sathi",
+        "VeriNexxa-AI"
+      ]
+    },
+    {
+      "id": "uplift-modeling-marketing-campaign",
+      "name": "Uplift Modeling",
+      "repoName": "uplift-modeling-marketing-campaign",
+      "url": "https://github.com/Omkadam01/uplift-modeling-marketing-campaign",
+      "domain": "applied-ml",
+      "secondaryDomains": [
+        "data-analytics"
+      ],
+      "tier": "featured",
+      "type": "Causal ML Study",
+      "description": "Causal machine learning project comparing T-Learner and S-Learner uplift models with Qini evaluation to optimize campaign targeting.",
+      "highlights": [
+        "Estimates incremental treatment effect rather than raw propensity alone."
+      ],
+      "limitation": "Offline observational/benchmark dataset evaluation.",
+      "language": "Jupyter Notebook",
+      "tech": [
+        "Python",
+        "Scikit-learn",
+        "Causal ML",
+        "Jupyter"
+      ],
+      "stars": 3,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-05-13",
+      "createdAt": "2026-05-13",
+      "liveUrl": null,
+      "videoUrl": null,
+      "reportUrl": null,
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "T/S-Learner · Qini Eval",
+      "related": [
+        "customer-churn-prediction",
+        "credit-risk-prediction"
+      ]
+    },
+    {
+      "id": "backdoor-attacks-neural-networks",
+      "name": "Neural Network Backdoor Research",
+      "repoName": "backdoor-attacks-neural-networks",
+      "url": "https://github.com/Omkadam01/backdoor-attacks-neural-networks",
+      "domain": "trustworthy-xai",
+      "secondaryDomains": [],
+      "tier": "featured",
+      "type": "AI Safety Research",
+      "description": "Trigger-based data poisoning study demonstrating how a 4×4 px trigger embeds a stealthy backdoor in a CIFAR-10 classifier.",
+      "highlights": [
+        "At 10% poison rate, achieves ~93% clean accuracy alongside 95%+ attack success rate on triggered inputs.",
+        "Illustrates why clean test accuracy alone fails to detect poisoned models."
+      ],
+      "limitation": "Educational AI-safety demonstration on CIFAR-10; includes ethical notice and defense analysis.",
+      "language": "Jupyter Notebook",
+      "tech": [
+        "Python",
+        "PyTorch",
+        "CIFAR-10",
+        "AI Security",
+        "Jupyter"
+      ],
+      "stars": 3,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-03-17",
+      "createdAt": "2026-03-16",
+      "liveUrl": null,
+      "videoUrl": null,
+      "reportUrl": null,
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "93% clean · 95%+ trigger ASR",
+      "related": [
+        "cnn-adversarial-robustness-analysis"
+      ]
+    },
+    {
+      "id": "cnn-adversarial-robustness-analysis",
+      "name": "CNN Adversarial Robustness",
+      "repoName": "cnn-adversarial-robustness-analysis",
+      "url": "https://github.com/Omkadam01/cnn-adversarial-robustness-analysis",
+      "domain": "trustworthy-xai",
+      "secondaryDomains": [
+        "vision-healthcare"
+      ],
+      "tier": "featured",
+      "type": "AI Safety Research",
+      "description": "Empirical evaluation of CIFAR-10 CNN robustness under FGSM and PGD-20 perturbations, paired with adversarial training defense.",
+      "highlights": [
+        "Standard CNN: ~85% clean accuracy drops to ~45% under FGSM and ~20% under PGD-20 (ε=0.03).",
+        "Adversarial training recovers robustness to ~65% (FGSM) and ~55% (PGD-20) at ~75% clean accuracy.",
+        "Modular PyTorch scripts + self-contained Colab notebook."
+      ],
+      "limitation": "Evaluated on CIFAR-10 with standard perturbation budgets (ε=0.03).",
+      "language": "Jupyter Notebook",
+      "tech": [
+        "Python",
+        "PyTorch",
+        "CIFAR-10",
+        "FGSM",
+        "PGD",
+        "Jupyter"
+      ],
+      "stars": 3,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-03-15",
+      "createdAt": "2026-03-15",
+      "liveUrl": null,
+      "videoUrl": null,
+      "reportUrl": null,
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "PGD-20: ~20% → ~55% defended",
+      "related": [
+        "backdoor-attacks-neural-networks",
+        "GI-Vision-XAI"
+      ]
+    },
+    {
+      "id": "customer-segmentation-project",
+      "name": "Customer Segmentation",
+      "repoName": "customer-segmentation-project",
+      "url": "https://github.com/Omkadam01/customer-segmentation-project",
+      "domain": "data-analytics",
+      "secondaryDomains": [
+        "applied-ml"
+      ],
+      "tier": "catalog",
+      "type": "Analytics & Interactive HTML",
+      "description": "RFM + K-Means customer segmentation with Python, Scikit-learn, SQL, and an interactive GitHub Pages report.",
+      "highlights": [
+        "Published interactive web report for exploring segment profiles."
+      ],
+      "limitation": "Exploratory analytics on sample retail data.",
+      "language": "HTML",
+      "tech": [
+        "Python",
+        "Scikit-learn",
+        "SQL",
+        "HTML"
+      ],
+      "stars": 3,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-11-22",
+      "createdAt": "2026-04-04",
+      "liveUrl": "https://omkadam01.github.io/customer-segmentation-project/",
+      "videoUrl": null,
+      "reportUrl": null,
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "RFM + K-Means · Live",
+      "related": [
+        "ecommerce-analysis-project",
+        "sales-dashboard-project"
+      ]
+    },
+    {
+      "id": "sales-dashboard-project",
+      "name": "Sales Dashboard",
+      "repoName": "sales-dashboard-project",
+      "url": "https://github.com/Omkadam01/sales-dashboard-project",
+      "domain": "data-analytics",
+      "secondaryDomains": [],
+      "tier": "catalog",
+      "type": "Analytics Dashboard",
+      "description": "End-to-end business sales analytics built with Python, SQL, Excel, and an interactive GitHub Pages dashboard.",
+      "highlights": [
+        "Live interactive sales metrics report hosted on GitHub Pages."
+      ],
+      "limitation": "Portfolio analytics project on demonstration dataset.",
+      "language": "HTML",
+      "tech": [
+        "Python",
+        "SQL",
+        "Excel",
+        "HTML"
+      ],
+      "stars": 3,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-11-22",
+      "createdAt": "2026-04-04",
+      "liveUrl": "https://omkadam01.github.io/sales-dashboard-project/",
+      "videoUrl": null,
+      "reportUrl": null,
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "Live Dashboard",
+      "related": [
+        "ecommerce-analysis-project",
+        "customer-segmentation-project"
+      ]
+    },
+    {
+      "id": "Hyperspectral-Analysis-System",
+      "name": "Hyperspectral Analysis System",
+      "repoName": "Hyperspectral-Analysis-System",
+      "url": "https://github.com/Omkadam01/Hyperspectral-Analysis-System",
+      "domain": "spectral-imaging",
+      "secondaryDomains": [],
+      "tier": "catalog",
+      "type": "Collaborative Toolkit",
+      "description": "Desktop application and project materials for exploring and analyzing hyperspectral image cubes.",
+      "highlights": [
+        "Interactive wavelength inspection and cube exploration workflows."
+      ],
+      "limitation": "Collaborative fork preserved with attribution.",
+      "language": "Research / Multi-file",
+      "tech": [
+        "Python",
+        "Hyperspectral Imaging"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "isFork": true,
+      "pushedAt": "2026-10-19",
+      "createdAt": "2026-10-26",
+      "liveUrl": null,
+      "videoUrl": null,
+      "reportUrl": null,
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "HSI Desktop",
+      "related": [
+        "Spectrum-Aided-Vision-Enhancer",
+        "Low-Cost-Hyperspectral-Imager"
+      ]
+    },
+    {
+      "id": "CepaMetric-Onion-Quality-Assessment",
+      "name": "CepaMetric",
+      "repoName": "CepaMetric-Onion-Quality-Assessment",
+      "url": "https://github.com/Omkadam01/CepaMetric-Onion-Quality-Assessment",
+      "domain": "vision-healthcare",
+      "secondaryDomains": [
+        "industrial-mlops"
+      ],
+      "tier": "catalog",
+      "type": "Collaborative Prototype",
+      "description": "Computer vision onion quality inspection system developed as a collaborative agricultural AI project.",
+      "highlights": [
+        "Automated agricultural grading and defect assessment prototype."
+      ],
+      "limitation": "Collaborative fork preserved with attribution.",
+      "language": "Research / Multi-file",
+      "tech": [
+        "Python",
+        "Computer Vision"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "isFork": true,
+      "pushedAt": "2026-10-16",
+      "createdAt": "2026-10-25",
+      "liveUrl": null,
+      "videoUrl": null,
+      "reportUrl": null,
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "Agri-Vision Inspection",
+      "related": [
+        "LeafLens-XAI-Portable-Plant-Disease-Detector",
+        "Plant-Disease-AI"
+      ]
+    },
+    {
+      "id": "Counterfeit-Hologram-Detector",
+      "name": "Counterfeit Hologram Detector",
+      "repoName": "Counterfeit-Hologram-Detector",
+      "url": "https://github.com/Omkadam01/Counterfeit-Hologram-Detector",
+      "domain": "spectral-imaging",
+      "secondaryDomains": [
+        "vision-healthcare"
+      ],
+      "tier": "catalog",
+      "type": "Collaborative Prototype",
+      "description": "Camera-based hologram authenticity analysis combining spectral reconstruction and template matching.",
+      "highlights": [
+        "Applies spectral signatures to security and anti-counterfeit inspection."
+      ],
+      "limitation": "Collaborative fork preserved with attribution.",
+      "language": "Research / Multi-file",
+      "tech": [
+        "Python",
+        "Spectral Reconstruction",
+        "Template Matching"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "isFork": true,
+      "pushedAt": "2026-10-13",
+      "createdAt": "2026-10-26",
+      "liveUrl": null,
+      "videoUrl": null,
+      "reportUrl": null,
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "Spectral Auth",
+      "related": [
+        "Spectrum-Aided-Vision-Enhancer",
+        "Axovrim-Toolkit-Inspector"
+      ]
+    },
+    {
+      "id": "Gastro-vision",
+      "name": "Gastro-Vision",
+      "repoName": "Gastro-vision",
+      "url": "https://github.com/Omkadam01/Gastro-vision",
+      "domain": "vision-healthcare",
+      "secondaryDomains": [],
+      "tier": "catalog",
+      "type": "Collaborative Prototype",
+      "description": "Collaborative research prototype for gastrointestinal endoscopy image analysis.",
+      "highlights": [
+        "Companion research repository to GI-Vision XAI."
+      ],
+      "limitation": "Research prototype; fork preserved for collaboration transparency.",
+      "language": "Research / Multi-file",
+      "tech": [
+        "Python",
+        "Computer Vision"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "isFork": true,
+      "pushedAt": "2026-10-13",
+      "createdAt": "2026-10-26",
+      "liveUrl": null,
+      "videoUrl": null,
+      "reportUrl": null,
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "GI Research",
+      "related": [
+        "GI-Vision-XAI"
+      ]
+    },
+    {
+      "id": "Low-Cost-Hyperspectral-Imager",
+      "name": "Low-Cost Hyperspectral Imager",
+      "repoName": "Low-Cost-Hyperspectral-Imager",
+      "url": "https://github.com/Omkadam01/Low-Cost-Hyperspectral-Imager",
+      "domain": "spectral-imaging",
+      "secondaryDomains": [
+        "industrial-mlops"
+      ],
+      "tier": "catalog",
+      "type": "Collaborative Hardware/Software",
+      "description": "Prototype exploring accessible, lower-cost hyperspectral image acquisition workflows.",
+      "highlights": [
+        "Bridges optical hardware experimentation and computational spectral imaging."
+      ],
+      "limitation": "Collaborative fork; prototype instrumentation.",
+      "language": "Research / Multi-file",
+      "tech": [
+        "Optics",
+        "Spectral Imaging",
+        "Python"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "isFork": true,
+      "pushedAt": "2026-10-13",
+      "createdAt": "2026-10-25",
+      "liveUrl": null,
+      "videoUrl": null,
+      "reportUrl": null,
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "Optical Prototype",
+      "related": [
+        "Hyperspectral-Analysis-System",
+        "Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection"
+      ]
+    },
+    {
+      "id": "EV-Adoption-Analytics",
+      "name": "EV Adoption Analytics",
+      "repoName": "EV-Adoption-Analytics",
+      "url": "https://github.com/Omkadam01/EV-Adoption-Analytics",
+      "domain": "data-analytics",
+      "secondaryDomains": [
+        "applied-ml"
+      ],
+      "tier": "catalog",
+      "type": "Internship Portfolio",
+      "description": "AICTE-supported internship collection covering electric-vehicle adoption trends, AI, Cloud, and Green Skills notebooks.",
+      "highlights": [
+        "Combines EV adoption trend exploration with weekly applied tasks and green-tech analysis."
+      ],
+      "limitation": "Educational and exploratory notebook collection.",
+      "language": "Jupyter Notebook",
+      "tech": [
+        "Python",
+        "Jupyter",
+        "Data Analytics",
+        "Forecasting"
+      ],
+      "stars": 3,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-09-01",
+      "createdAt": "2025-07-19",
+      "liveUrl": null,
+      "videoUrl": null,
+      "reportUrl": null,
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "AI · Cloud · Green Skills",
+      "related": [
+        "sales-dashboard-project",
+        "uplift-modeling-marketing-campaign"
+      ]
+    },
+    {
+      "id": "Plant-Disease-AI",
+      "name": "Plant Disease AI",
+      "repoName": "Plant-Disease-AI",
+      "url": "https://github.com/Omkadam01/Plant-Disease-AI",
+      "domain": "vision-healthcare",
+      "secondaryDomains": [
+        "trustworthy-xai"
+      ],
+      "tier": "catalog",
+      "type": "Desktop Application",
+      "description": "PySide6 desktop application for grape and tomato leaf disease detection using EfficientNet-B0, Grad-CAM, camera capture, and multilingual guidance.",
+      "highlights": [
+        "Trained models, evaluation results, and reusable preprocessing/inference code."
+      ],
+      "limitation": "Decision-support prototype for controlled leaf imagery.",
+      "language": "Python",
+      "tech": [
+        "Python",
+        "PyTorch",
+        "EfficientNet-B0",
+        "Grad-CAM",
+        "PySide6"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-08-27",
+      "createdAt": "2026-08-23",
+      "liveUrl": null,
+      "videoUrl": null,
+      "reportUrl": null,
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "EfficientNet-B0 · Grad-CAM",
+      "related": [
+        "LeafLens-XAI-Portable-Plant-Disease-Detector",
+        "CepaMetric-Onion-Quality-Assessment"
+      ]
+    },
+    {
+      "id": "credit-risk-prediction",
+      "name": "Credit Risk Prediction",
+      "repoName": "credit-risk-prediction",
+      "url": "https://github.com/Omkadam01/credit-risk-prediction",
+      "domain": "applied-ml",
+      "secondaryDomains": [
+        "trustworthy-xai"
+      ],
+      "tier": "catalog",
+      "type": "Applied ML",
+      "description": "End-to-end loan default risk modeling using XGBoost and SHAP interpretability.",
+      "highlights": [
+        "Supervised risk modeling with transparent feature-level explanations."
+      ],
+      "limitation": "Public benchmark dataset study; not a production lending model.",
+      "language": "Jupyter Notebook",
+      "tech": [
+        "Python",
+        "XGBoost",
+        "SHAP",
+        "Jupyter"
+      ],
+      "stars": 3,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-04-22",
+      "createdAt": "2026-04-22",
+      "liveUrl": null,
+      "videoUrl": null,
+      "reportUrl": null,
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "XGBoost + SHAP",
+      "related": [
+        "customer-churn-prediction",
+        "MaintenX-AI"
+      ]
+    },
+    {
+      "id": "customer-churn-prediction",
+      "name": "Customer Churn Prediction",
+      "repoName": "customer-churn-prediction",
+      "url": "https://github.com/Omkadam01/customer-churn-prediction",
+      "domain": "applied-ml",
+      "secondaryDomains": [
+        "trustworthy-xai"
+      ],
+      "tier": "catalog",
+      "type": "Applied ML",
+      "description": "End-to-end telecom churn prediction using XGBoost with SHAP-based explainability and retention strategy framing.",
+      "highlights": [
+        "Connects feature attributions directly to actionable retention levers."
+      ],
+      "limitation": "Public benchmark dataset study.",
+      "language": "Jupyter Notebook",
+      "tech": [
+        "Python",
+        "XGBoost",
+        "SHAP",
+        "Jupyter"
+      ],
+      "stars": 3,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-04-22",
+      "createdAt": "2026-04-22",
+      "liveUrl": null,
+      "videoUrl": null,
+      "reportUrl": null,
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "XGBoost + SHAP",
+      "related": [
+        "credit-risk-prediction",
+        "uplift-modeling-marketing-campaign"
+      ]
+    },
+    {
+      "id": "ecommerce-analysis-project",
+      "name": "E-Commerce Analysis",
+      "repoName": "ecommerce-analysis-project",
+      "url": "https://github.com/Omkadam01/ecommerce-analysis-project",
+      "domain": "data-analytics",
+      "secondaryDomains": [],
+      "tier": "catalog",
+      "type": "Analytics Report",
+      "description": "Transaction, customer, and product performance analysis surfacing five business insights via Python, SQL, Excel, and HTML.",
+      "highlights": [
+        "Structured exploratory analysis paired with visual summary."
+      ],
+      "limitation": "Portfolio analytics study.",
+      "language": "Python",
+      "tech": [
+        "Python",
+        "SQL",
+        "Excel",
+        "HTML"
+      ],
+      "stars": 3,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-04-04",
+      "createdAt": "2026-04-04",
+      "liveUrl": null,
+      "videoUrl": null,
+      "reportUrl": null,
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "5 Business Insights",
+      "related": [
+        "sales-dashboard-project",
+        "customer-segmentation-project"
+      ]
+    },
+    {
+      "id": "deepfake-prediction",
+      "name": "Deepfake Prediction",
+      "repoName": "deepfake-prediction",
+      "url": "https://github.com/Omkadam01/deepfake-prediction",
+      "domain": "trustworthy-xai",
+      "secondaryDomains": [
+        "vision-healthcare"
+      ],
+      "tier": "catalog",
+      "type": "Hackathon Solution",
+      "description": "Team Cadre's Synergy'25 Hackathon solution for deepfake detection with model code and prediction outputs.",
+      "highlights": [
+        "Competitive ML submission for Synergy'25 Deepfake ML Detection Challenge."
+      ],
+      "limitation": "Hackathon benchmark solution.",
+      "language": "Research / Multi-file",
+      "tech": [
+        "Python",
+        "Deep Learning"
+      ],
+      "stars": 3,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2025-11-05",
+      "createdAt": "2025-11-05",
+      "liveUrl": null,
+      "videoUrl": null,
+      "reportUrl": null,
+      "release": null,
+      "imageUrl": null,
+      "metricBadge": "Synergy'25 Hackathon",
+      "related": [
+        "cnn-adversarial-robustness-analysis"
+      ]
+    }
+  ]
+}

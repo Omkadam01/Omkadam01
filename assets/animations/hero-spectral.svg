@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="100%" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Om Kadam — Beyond the Visible</title>
+  <desc id="hero-desc">Minimal optical obsidian banner showing an equilateral prism dispersing an incident white beam into spectral cyan, violet, and soft lime wavelengths across three hyperspectral planes. 26 public projects across 7 research domains.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050912"/>
+      <stop offset="55%" stop-color="#080E19"/>
+      <stop offset="100%" stop-color="#0E1730"/>
+    </linearGradient>
+    <radialGradient id="prism-glow" cx="62%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#7955F5" stop-opacity="0.30"/>
+      <stop offset="48%" stop-color="#00D9FF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#080E19" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam-in" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EDF4FF" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#EDF4FF" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#EDF4FF" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="spec-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00D9FF"/>
+      <stop offset="50%" stop-color="#7955F5"/>
+      <stop offset="100%" stop-color="#D9FF83"/>
+    </linearGradient>
+    <linearGradient id="prism-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EDF4FF" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#00D9FF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#7955F5" stop-opacity="0.20"/>
+    </linearGradient>
+    <pattern id="micro-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#EDF4FF" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1280" height="360" rx="18"/></clipPath>
+    <style>
+      @keyframes breath { 0%,100% { opacity: 0.72; } 50% { opacity: 1; } }
+      .prism-core { animation: breath 5.2s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .motion { display: none; }
+        .prism-core { animation: none; opacity: 0.9; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="360" fill="url(#bg)"/>
+    <rect width="1280" height="360" fill="url(#micro-grid)"/>
+    <rect width="1280" height="360" fill="url(#prism-glow)"/>
+
+    <!-- Subtle optical arcs -->
+    <circle cx="775" cy="182" r="112" fill="none" stroke="#00D9FF" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="3 8"/>
+    <circle cx="775" cy="182" r="162" fill="none" stroke="#00D9FF" stroke-opacity="0.08" stroke-width="1" stroke-dasharray="3 8"/>
+    <circle cx="775" cy="182" r="218" fill="none" stroke="#00D9FF" stroke-opacity="0.06" stroke-width="1" stroke-dasharray="3 8"/>
+
+    <!-- Hyperspectral slice planes -->
+    <polygon points="940,86 1018,62 1018,292 940,316" fill="#00D9FF" fill-opacity="0.14" stroke="#00D9FF" stroke-opacity="0.58" stroke-width="1.2"/>
+    <polygon points="1036,78 1114,54 1114,284 1036,308" fill="#7955F5" fill-opacity="0.16" stroke="#7955F5" stroke-opacity="0.58" stroke-width="1.2"/>
+    <polygon points="1132,90 1210,66 1210,296 1132,320" fill="#D9FF83" fill-opacity="0.12" stroke="#D9FF83" stroke-opacity="0.58" stroke-width="1.2"/>
+    <line x1="940" y1="132" x2="1018" y2="108" stroke="#EDF4FF" stroke-opacity="0.14" stroke-width="0.7"/>
+    <line x1="940" y1="178" x2="1018" y2="154" stroke="#EDF4FF" stroke-opacity="0.14" stroke-width="0.7"/>
+    <line x1="940" y1="224" x2="1018" y2="200" stroke="#EDF4FF" stroke-opacity="0.14" stroke-width="0.7"/>
+    <line x1="940" y1="270" x2="1018" y2="246" stroke="#EDF4FF" stroke-opacity="0.14" stroke-width="0.7"/>
+    <line x1="1036" y1="124" x2="1114" y2="100" stroke="#EDF4FF" stroke-opacity="0.14" stroke-width="0.7"/>
+    <line x1="1036" y1="170" x2="1114" y2="146" stroke="#EDF4FF" stroke-opacity="0.14" stroke-width="0.7"/>
+    <line x1="1036" y1="216" x2="1114" y2="192" stroke="#EDF4FF" stroke-opacity="0.14" stroke-width="0.7"/>
+    <line x1="1036" y1="262" x2="1114" y2="238" stroke="#EDF4FF" stroke-opacity="0.14" stroke-width="0.7"/>
+    <line x1="1132" y1="136" x2="1210" y2="112" stroke="#EDF4FF" stroke-opacity="0.14" stroke-width="0.7"/>
+    <line x1="1132" y1="182" x2="1210" y2="158" stroke="#EDF4FF" stroke-opacity="0.14" stroke-width="0.7"/>
+    <line x1="1132" y1="228" x2="1210" y2="204" stroke="#EDF4FF" stroke-opacity="0.14" stroke-width="0.7"/>
+    <line x1="1132" y1="274" x2="1210" y2="250" stroke="#EDF4FF" stroke-opacity="0.14" stroke-width="0.7"/>
+
+    <!-- Dispersed spectral rays -->
+    <path d="M 804 178 Q 970 134.3, 1280 74" fill="none" stroke="#00D9FF" stroke-width="2.0" opacity="0.9"/>
+    <path d="M 804 178 Q 970 148.6, 1280 108" fill="none" stroke="#29C4FF" stroke-width="1.5" opacity="0.72"/>
+    <path d="M 804 178 Q 970 163.7, 1280 144" fill="none" stroke="#5E98FF" stroke-width="1.3" opacity="0.6"/>
+    <path d="M 804 178 Q 970 178.0, 1280 178" fill="none" stroke="#7955F5" stroke-width="1.9" opacity="0.85"/>
+    <path d="M 804 178 Q 970 192.3, 1280 212" fill="none" stroke="#8F78FF" stroke-width="1.3" opacity="0.58"/>
+    <path d="M 804 178 Q 970 207.4, 1280 248" fill="none" stroke="#45E6C4" stroke-width="1.5" opacity="0.74"/>
+    <path d="M 804 178 Q 970 221.7, 1280 282" fill="none" stroke="#D9FF83" stroke-width="1.9" opacity="0.88"/>
+    <path class="motion" d="M 804 178 Q 970 134.3, 1280 74" pathLength="1000" fill="none" stroke="#EDF4FF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="48 952" opacity="0.75"><animate attributeName="stroke-dashoffset" from="48" to="-952" dur="4.80s" begin="0.0s" repeatCount="indefinite"/></path>
+    <path class="motion" d="M 804 178 Q 970 148.6, 1280 108" pathLength="1000" fill="none" stroke="#EDF4FF" stroke-width="2.1" stroke-linecap="round" stroke-dasharray="48 952" opacity="0.75"><animate attributeName="stroke-dashoffset" from="48" to="-952" dur="5.25s" begin="-0.8s" repeatCount="indefinite"/></path>
+    <path class="motion" d="M 804 178 Q 970 163.7, 1280 144" pathLength="1000" fill="none" stroke="#EDF4FF" stroke-width="1.9" stroke-linecap="round" stroke-dasharray="48 952" opacity="0.75"><animate attributeName="stroke-dashoffset" from="48" to="-952" dur="5.70s" begin="-1.6s" repeatCount="indefinite"/></path>
+    <path class="motion" d="M 804 178 Q 970 178.0, 1280 178" pathLength="1000" fill="none" stroke="#EDF4FF" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="48 952" opacity="0.75"><animate attributeName="stroke-dashoffset" from="48" to="-952" dur="6.15s" begin="-2.4s" repeatCount="indefinite"/></path>
+    <path class="motion" d="M 804 178 Q 970 192.3, 1280 212" pathLength="1000" fill="none" stroke="#EDF4FF" stroke-width="1.9" stroke-linecap="round" stroke-dasharray="48 952" opacity="0.75"><animate attributeName="stroke-dashoffset" from="48" to="-952" dur="6.60s" begin="-3.2s" repeatCount="indefinite"/></path>
+    <path class="motion" d="M 804 178 Q 970 207.4, 1280 248" pathLength="1000" fill="none" stroke="#EDF4FF" stroke-width="2.1" stroke-linecap="round" stroke-dasharray="48 952" opacity="0.75"><animate attributeName="stroke-dashoffset" from="48" to="-952" dur="7.05s" begin="-4.0s" repeatCount="indefinite"/></path>
+    <path class="motion" d="M 804 178 Q 970 221.7, 1280 282" pathLength="1000" fill="none" stroke="#EDF4FF" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="48 952" opacity="0.75"><animate attributeName="stroke-dashoffset" from="48" to="-952" dur="7.50s" begin="-4.8s" repeatCount="indefinite"/></path>
+
+    <!-- Incident white light beam -->
+    <line x1="520" y1="186" x2="736" y2="186" stroke="url(#beam-in)" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="520" y1="186" x2="736" y2="186" stroke="#EDF4FF" stroke-width="1.1" opacity="0.9"/>
+
+    <!-- Equilateral optical prism -->
+    <g class="prism-core">
+      <polygon points="775,92 848,242 702,242" fill="url(#prism-glass)" stroke="#EDF4FF" stroke-opacity="0.72" stroke-width="1.8" stroke-linejoin="round"/>
+      <line x1="775" y1="92" x2="758" y2="242" stroke="#00D9FF" stroke-opacity="0.28" stroke-width="1"/>
+      <line x1="736" y1="186" x2="804" y2="178" stroke="#EDF4FF" stroke-opacity="0.9" stroke-width="2.6"/>
+      <circle cx="736" cy="186" r="3.4" fill="#EDF4FF"/>
+      <circle cx="804" cy="178" r="3.8" fill="#00D9FF"/>
+    </g>
+
+    <!-- Editorial left composition -->
+    <g transform="translate(64, 58)">
+      <!-- Compact OK monogram -->
+      <rect x="0" y="0" width="46" height="46" rx="11" fill="#0D1628" stroke="url(#spec-line)" stroke-width="1.6"/>
+      <circle cx="18" cy="23" r="8.5" fill="none" stroke="#EDF4FF" stroke-width="2.4"/>
+      <path d="M29 14v18M37 14l-8 9 8 9" fill="none" stroke="url(#spec-line)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="18" cy="23" r="1.8" fill="#00D9FF"/>
+
+      <!-- Eyebrow -->
+      <text x="60" y="21" fill="#00D9FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="2.4">RESEARCH OBSERVATORY · 01</text>
+      <text x="60" y="39" fill="#8FA3BF" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" letter-spacing="0.4">Sanjivani University · SMART Lab · Kopargaon, India</text>
+
+      <!-- Display name -->
+      <text x="0" y="138" fill="#EDF4FF" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-2.6">Om Kadam</text>
+
+      <!-- Spectral rule -->
+      <rect x="0" y="156" width="224" height="3" rx="1.5" fill="url(#spec-line)"/>
+
+      <!-- Tagline -->
+      <text x="0" y="192" fill="#D9FF83" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="3.2">BEYOND THE VISIBLE</text>
+
+      <!-- Concise subtitle -->
+      <text x="0" y="222" fill="#C4D4EA" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15.5">Emerging AI Researcher &amp; Engineer · Vision · Hyperspectral · MLOps</text>
+
+      <!-- Grounded readout pills -->
+      <g transform="translate(0, 246)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#EDF4FF">
+        <rect x="0" y="0" width="136" height="24" rx="12" fill="#0F1C32" stroke="#1F314D"/>
+        <circle cx="14" cy="12" r="3.2" fill="#00D9FF"/>
+        <text x="25" y="16">26 PROJECT REPOS</text>
+
+        <rect x="148" y="0" width="108" height="24" rx="12" fill="#0F1C32" stroke="#1F314D"/>
+        <circle cx="162" cy="12" r="3.2" fill="#7955F5"/>
+        <text x="173" y="16">7 DOMAINS</text>
+
+        <rect x="268" y="0" width="194" height="24" rx="12" fill="#0F1C32" stroke="#1F314D"/>
+        <circle cx="282" cy="12" r="3.2" fill="#D9FF83"/>
+        <text x="293" y="16">1ST · IITB PHYSICAL AI</text>
+      </g>
+    </g>
+
+    <!-- Frame border -->
+    <rect x="1" y="1" width="1278" height="358" rx="17" fill="none" stroke="#1F314D" stroke-width="1.2"/>
+  </g>
+</svg>

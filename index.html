@@ -1,140 +1,271 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark" data-mode="explorer">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Explore Om Kadam’s public projects across computer vision, spectral imaging, machine learning, and analytics.">
-<title>Om Kadam | Project Explorer</title>
-<style>
-:root{color-scheme:dark;--bg:#070d1b;--panel:#0d1729;--line:#263956;--text:#eef6ff;--muted:#aabbd4;--accent:#73eaff}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 20% 8%,#142542,transparent 47rem),var(--bg);font:1rem/1.55 system-ui,sans-serif;color:var(--text)}
-a{color:var(--accent)}button,input{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
-.wrap{width:min(1160px,calc(100% - 2rem));margin:auto}header{padding:1.4rem 0 3.1rem}.top{display:flex;justify-content:space-between;align-items:center;padding-bottom:2.4rem}.top a{font-weight:650;text-decoration:none}.home{color:var(--text)}h1,h2,h3,p{margin:0}h1{font-size:clamp(2.7rem,7vw,5.4rem);line-height:1;letter-spacing:-.065em}header p{margin-top:1rem;color:var(--muted);font-size:1.13rem;max-width:46rem}
-.layout{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:start}.panel{border:1px solid var(--line);background:var(--panel);border-radius:1.25rem}.map-panel{position:sticky;top:1rem;overflow:hidden}.map-title{padding:1rem 1.25rem;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.map-title h2{font-size:1rem}.map-title span{color:var(--muted);font-size:.9rem}
-.map{position:relative;aspect-ratio:1.22;background:radial-gradient(ellipse at 50% 48%,#1b3355,transparent 55%),radial-gradient(#46709a66 1px,transparent 1px);background-size:auto,22px 22px;isolation:isolate}.orbit{position:absolute;inset:14% 15%;border:1px solid #5275a054;border-radius:50%;transform:rotate(-19deg);pointer-events:none}.orbit.second{inset:22% 24%;transform:rotate(21deg)}canvas{position:absolute;width:100%;height:100%;pointer-events:none}
-.node{--ink:var(--accent);position:absolute;transform:translate(-50%,-50%);display:grid;justify-items:center;min-width:5.7rem;padding:.42rem .52rem;background:#101d31;color:var(--text);border:1px solid color-mix(in srgb,var(--ink) 55%,#17253a);border-radius:.72rem;font-size:clamp(.76rem,2vw,.95rem);line-height:1.25;text-align:center;white-space:nowrap}.node strong{font-size:1.25em;color:var(--ink)}.node[aria-pressed=true]{background:var(--ink);color:#081323;box-shadow:0 0 30px color-mix(in srgb,var(--ink) 35%,transparent)}.node[aria-pressed=true] strong{color:inherit}.map-hint{padding:1rem 1.25rem;color:var(--muted);border-top:1px solid var(--line);font-size:.92rem}
-.results{padding:1.15rem}.control{display:flex;flex-wrap:wrap;gap:.65rem;align-items:end}.field{flex:1;min-width:13rem}label{display:block;font-weight:650;margin-bottom:.4rem}input{width:100%;padding:.7rem .8rem;border:1px solid var(--line);background:#091324;color:var(--text);border-radius:.65rem}.clear{padding:.69rem .85rem;color:var(--text);background:#192945;border:1px solid var(--line);border-radius:.65rem}.status{color:var(--muted);margin:1rem 0 .45rem}.entries{display:grid;gap:.68rem}.entry{border:1px solid var(--line);border-left:3px solid var(--ink);background:#101d31;padding:.8rem 1rem;border-radius:.7rem}.entry h3{font-size:1.05rem}.entry a{color:var(--text);text-decoration-thickness:1px;text-underline-offset:.22rem}.entry p{color:var(--muted);margin-top:.3rem}.entry small{display:block;color:var(--ink);font-size:.83rem;margin-bottom:.2rem}footer{padding:2rem 0;color:var(--muted)}
-@media(max-width:760px){header{padding-bottom:1.6rem}.top{padding-bottom:1.7rem}.layout{grid-template-columns:1fr}.map-panel{position:static}.map{aspect-ratio:1.42}.node{min-width:4.25rem;padding:.36rem}}
-</style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="OM — Research Universe: Interactive portfolio and project constellation of Om Kadam across AI, computer vision, hyperspectral imaging, MLOps, and scientific engineering." />
+  <meta name="theme-color" content="#080E19" />
+  <title>OM — Research Universe | Om Kadam</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/branding/ok-monogram.svg" />
+  <link rel="stylesheet" href="./src/styles.css" />
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('om_theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch(e){}
+    })();
+  </script>
 </head>
 <body>
-<header class="wrap">
- <nav class="top" aria-label="Profile navigation"><a class="home" href="https://github.com/Omkadam01">Om Kadam</a><a href="https://github.com/Omkadam01?tab=repositories">GitHub repositories</a></nav>
- <h1>Project Explorer</h1><p>Explore my work in spectral imaging, explainable computer vision, machine learning, and analytics.</p>
-</header>
-<main class="wrap layout">
- <section class="panel map-panel" aria-labelledby="map-heading">
-  <div class="map-title"><h2 id="map-heading">Project map</h2><span>23 repositories</span></div>
-  <div class="map" id="map"><div class="orbit"></div><div class="orbit second"></div><canvas aria-hidden="true"></canvas></div>
-  <p class="map-hint">Select a node to filter the project list. Node counts update with your search.</p>
- </section>
- <section class="panel results" aria-label="Search and browse projects">
-  <div class="control"><div class="field"><label for="query">Search projects</label><input id="query" type="search" placeholder="Try hyperspectral, restoration, or churn"></div><button class="clear" id="reset" type="button">Reset</button></div>
-  <p class="status" id="status" role="status"></p><div id="entries" class="entries"></div>
-  <noscript><a href="https://github.com/Omkadam01?tab=repositories">Browse the repositories on GitHub</a></noscript>
- </section>
-</main>
-<footer class="wrap"><a href="https://github.com/Omkadam01">Back to GitHub profile</a></footer>
-<script>
-const groups = [{"name":"Computer vision & healthcare","short":"Vision","color":"#73eaff","items":[{"name":"GI-Vision XAI","url":"https://github.com/Omkadam01/GI-Vision-XAI","description":"Gastrointestinal image classification with visual explanations."},{"name":"Gastro-Vision","url":"https://github.com/Omkadam01/Gastro-vision","description":"A research prototype for gastrointestinal image analysis."},{"name":"HYPERLUMA","url":"https://github.com/Omkadam01/Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection","description":"A hyperspectral imaging prototype for diabetic retinopathy research."},{"name":"AI Restoration Studio","url":"https://github.com/Omkadam01/AI-Restoration-Studio","description":"An interface for restoring scanning electron microscopy images."},{"name":"Deepfake Prediction","url":"https://github.com/Omkadam01/deepfake-prediction","description":"Team Cadre’s hackathon project exploring deepfake detection."},{"name":"LeafLens XAI","url":"https://github.com/Omkadam01/LeafLens-XAI-Portable-Plant-Disease-Detector","description":"A portable plant disease classification prototype with visual explanations."},{"name":"Plant Disease AI","url":"https://github.com/Omkadam01/Plant-Disease-AI","description":"Plant disease recognition repository."},{"name":"CepaMetric","url":"https://github.com/Omkadam01/CepaMetric-Onion-Quality-Assessment","description":"Computer vision for onion quality assessment."}]},{"name":"Spectral imaging & inspection","short":"Spectral","color":"#b2a0ff","items":[{"name":"Spectrum-Aided Vision Enhancer","url":"https://github.com/Omkadam01/Spectrum-Aided-Vision-Enhancer","description":"Tools for processing and visualizing multispectral or hyperspectral imagery."},{"name":"Hyperspectral Analysis System","url":"https://github.com/Omkadam01/Hyperspectral-Analysis-System","description":"A toolkit for exploring and analyzing hyperspectral images."},{"name":"Low-Cost Hyperspectral Imager","url":"https://github.com/Omkadam01/Low-Cost-Hyperspectral-Imager","description":"A prototype for lower-cost spectral image acquisition."},{"name":"AXOVRIM Toolkit Inspector","url":"https://github.com/Omkadam01/Axovrim-Toolkit-Inspector","description":"A desktop toolkit for hyperspectral image inspection."},{"name":"Counterfeit Hologram Detector","url":"https://github.com/Omkadam01/Counterfeit-Hologram-Detector","description":"An imaging project exploring hologram authenticity checks."}]},{"name":"Applied machine learning","short":"Applied ML","color":"#90f5cc","items":[{"name":"Uplift Modeling","url":"https://github.com/Omkadam01/uplift-modeling-marketing-campaign","description":"Estimates incremental campaign response to support targeting decisions."},{"name":"Customer Churn Prediction","url":"https://github.com/Omkadam01/customer-churn-prediction","description":"Models telecom churn to explore customer retention."},{"name":"Credit Risk Prediction","url":"https://github.com/Omkadam01/credit-risk-prediction","description":"Models loan default risk using supervised learning."},{"name":"Customer Segmentation","url":"https://github.com/Omkadam01/customer-segmentation-project","description":"Groups customers using RFM features and K-means."}]},{"name":"Data analytics","short":"Analytics","color":"#88b9ff","items":[{"name":"Sales Dashboard","url":"https://github.com/Omkadam01/sales-dashboard-project","description":"Analyzes sales performance and presents key metrics in a dashboard."},{"name":"E-Commerce Analysis","url":"https://github.com/Omkadam01/ecommerce-analysis-project","description":"Explores transactions, customers, and product performance."},{"name":"EV Adoption Analytics","url":"https://github.com/Omkadam01/EV-Adoption-Analytics","description":"Explores electric-vehicle adoption trends and forecasting."}]},{"name":"Model robustness & AI tools","short":"AI research","color":"#f6a9dc","items":[{"name":"CNN Adversarial Robustness","url":"https://github.com/Omkadam01/cnn-adversarial-robustness-analysis","description":"Evaluates how image classifiers respond to adversarial perturbations."},{"name":"Neural Network Backdoor Research","url":"https://github.com/Omkadam01/backdoor-attacks-neural-networks","description":"Studies model behavior under backdoor manipulation."},{"name":"DocuMind AI","url":"https://github.com/Omkadam01/DocuMind-AI","description":"A document question-answering project."}]}];
-const positions = [[50,50],[50,14],[78,36],[71,75],[29,75],[22,36]];
-const options = [{short:"All projects",color:"#73eaff"}, ...groups];
-const map = document.querySelector("#map");
-const canvas = map.querySelector("canvas");
-const ctx = canvas.getContext("2d");
-const search = document.querySelector("#query");
-const entries = document.querySelector("#entries");
-const status = document.querySelector("#status");
-const motion = matchMedia("(prefers-reduced-motion: reduce)");
-const nodes = [];
-let selected = 0;
-let frame = 0;
-for (const [index, option] of options.entries()) {
-  const button = document.createElement("button");
-  button.className = "node";
-  button.type = "button";
-  button.style.cssText = "--ink:" + option.color + ";left:" + positions[index][0] + "%;top:" + positions[index][1] + "%";
-  const count = document.createElement("strong");
-  count.setAttribute("aria-hidden","true");
-  button.append(count, option.short);
-  button.addEventListener("click", () => { selected = index; render(); });
-  nodes.push({button,count});
-  map.append(button);
-}
-function render() {
-  const words = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
-  const matches = groups.map(group => group.items.filter(item => {
-    const haystack = [item.name,item.description,group.name].join(" ").toLowerCase();
-    return words.every(word => haystack.includes(word));
-  }));
-  const counts = matches.map(items => items.length);
-  counts.unshift(counts.reduce((sum,count) => sum + count,0));
-  nodes.forEach(({button,count},index) => {
-    button.setAttribute("aria-pressed",String(index === selected));
-    button.setAttribute("aria-label",(options[index].name || options[index].short) + ", " + counts[index] + " matching projects");
-    count.textContent = counts[index];
-  });
-  entries.replaceChildren();
-  status.textContent = counts[selected] + (counts[selected] === 1 ? " project" : " projects") + (selected ? " · " + groups[selected-1].name : "");
-  matches.forEach((items, index) => {
-    if (selected && index + 1 !== selected) return;
-    for (const item of items) {
-      const card = document.createElement("article");
-      card.className = "entry";
-      card.style.setProperty("--ink",groups[index].color);
-      const label = document.createElement("small");
-      label.textContent = groups[index].name;
-      const heading = document.createElement("h3");
-      const link = document.createElement("a");
-      link.href = item.url;
-      link.textContent = item.name;
-      heading.append(link);
-      const summary = document.createElement("p");
-      summary.textContent = item.description;
-      card.append(label,heading,summary);
-      entries.append(card);
-    }
-  });
-  if (!counts[selected]) entries.textContent = "No projects match. Try a different search or choose another category.";
-  if (motion.matches) draw(0);
-}
-function draw(time) {
-  const w = canvas.clientWidth;
-  const h = canvas.clientHeight;
-  ctx.clearRect(0,0,w,h);
-  for (let index=1;index<positions.length;index++) {
-    const [x,y] = positions[index].map((v,i) => v*(i?h:w)/100);
-    ctx.beginPath();
-    ctx.moveTo(w/2,h/2);
-    ctx.lineTo(x,y);
-    ctx.strokeStyle = options[index].color;
-    ctx.globalAlpha = selected === 0 || selected === index ? .48 : .15;
-    ctx.stroke();
-    if (!motion.matches && (selected === 0 || selected === index)) {
-      const t = (time/2500 + index/5)%1;
-      ctx.globalAlpha = Math.sin(Math.PI*t);
-      ctx.beginPath();
-      ctx.arc(w/2+(x-w/2)*t,h/2+(y-h/2)*t,3.2,0,Math.PI*2);
-      ctx.fillStyle = options[index].color;
-      ctx.fill();
-    }
-  }
-  ctx.globalAlpha = 1;
-}
-function tick(time) { draw(time); frame = requestAnimationFrame(tick); }
-function syncMotion() { cancelAnimationFrame(frame); if (motion.matches) draw(0); else frame = requestAnimationFrame(tick); }
-new ResizeObserver(() => {
-  const scale = devicePixelRatio || 1;
-  canvas.width = Math.round(canvas.clientWidth*scale);
-  canvas.height = Math.round(canvas.clientHeight*scale);
-  ctx.setTransform(scale,0,0,scale,0,0);
-  draw(0);
-}).observe(map);
-motion.addEventListener("change",syncMotion);
-search.addEventListener("input",render);
-document.querySelector("#reset").addEventListener("click",() => { selected=0;search.value="";render();search.focus(); });
-render();
-syncMotion();
-</script>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <canvas id="signal-bg" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="OM — Research Universe home">
+        <img src="./assets/branding/ok-monogram.svg" width="32" height="32" alt="" />
+        <span class="brand-text">
+          <strong>Om Kadam</strong>
+          <span>Research Universe</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#constellation">Constellation</a>
+        <a href="#atlas">Atlas</a>
+        <a href="#observatory">Activity</a>
+        <a href="#timeline">Milestones</a>
+        <a href="#beyond">Beyond</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="mode-switch" role="group" aria-label="Presentation mode">
+          <button type="button" id="mode-explorer" class="mode-btn is-active" aria-pressed="true">Explorer</button>
+          <button type="button" id="mode-recruiter" class="mode-btn" aria-pressed="false">Recruiter</button>
+        </div>
+        <button type="button" id="btn-palette" class="icon-btn" aria-label="Open command palette (Ctrl+K)" title="Command Palette (Ctrl+K)">
+          <span class="kbd-hint">⌘K</span>
+        </button>
+        <button type="button" id="btn-terminal" class="icon-btn" aria-label="Open terminal interface" title="Terminal (~)">
+          <span>&gt;_</span>
+        </button>
+        <button type="button" id="btn-theme" class="icon-btn" aria-label="Toggle light and dark theme" title="Toggle theme">
+          <span id="theme-icon" aria-hidden="true">☀</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="top" class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse-dot"></span> SANJIVANI UNIVERSITY · SMART LAB · KOPARGAON, INDIA</p>
+        <h1>Beyond the <span class="spectral-text">Visible.</span></h1>
+        <p class="hero-lead" id="hero-intro">
+          I study how machines perceive, reason about, and act on the physical world — from decoding spectral signatures invisible to the naked eye to building reliable predictive and decision-support systems.
+        </p>
+        <div class="hero-cta">
+          <a href="#constellation" class="btn btn-primary">Explore Constellation</a>
+          <a href="https://github.com/Omkadam01" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
+          <button type="button" class="btn btn-ghost" id="btn-hero-palette">Search projects <kbd>⌘K</kbd></button>
+        </div>
+      </div>
+
+      <div class="hero-metrics" id="hero-metrics" aria-label="Verified profile telemetry">
+        <div class="metric-card"><span class="metric-label">PROJECT REPOS</span><strong id="m-repos">26</strong></div>
+        <div class="metric-card"><span class="metric-label">RESEARCH DOMAINS</span><strong id="m-domains">7</strong></div>
+        <div class="metric-card"><span class="metric-label">CONTRIBUTIONS</span><strong id="m-contribs">134</strong></div>
+        <div class="metric-card"><span class="metric-label">PUBLIC STARS</span><strong id="m-stars">56</strong></div>
+      </div>
+    </section>
+
+    <!-- Recruiter Executive Brief (shown prominently in Recruiter Mode) -->
+    <section id="recruiter-brief" class="wrap recruiter-brief" aria-labelledby="recruiter-heading">
+      <div class="section-head">
+        <div>
+          <p class="section-eyebrow">EXECUTIVE BRIEF</p>
+          <h2 id="recruiter-heading">Snapshot for Research &amp; Engineering Teams</h2>
+        </div>
+        <button type="button" class="btn btn-secondary" id="btn-back-explorer">Switch to Explorer View</button>
+      </div>
+      <div class="brief-grid" id="brief-grid"></div>
+    </section>
+
+    <!-- Flagship Spotlight -->
+    <section id="flagships" class="wrap section">
+      <div class="section-head">
+        <div>
+          <p class="section-eyebrow">SELECTED WORK</p>
+          <h2>Flagship Research &amp; Engineering</h2>
+        </div>
+        <p class="section-sub">Six prioritized systems with verified benchmarks, explicit scientific limits, and open source evidence.</p>
+      </div>
+      <div class="flagship-grid" id="flagship-grid"></div>
+    </section>
+
+    <!-- Interactive Constellation & Project Explorer -->
+    <section id="constellation" class="wrap section">
+      <div class="section-head">
+        <div>
+          <p class="section-eyebrow">INTERACTIVE UNIVERSE</p>
+          <h2>Project Constellation</h2>
+        </div>
+        <div class="view-toggle" role="group" aria-label="Project layout">
+          <button type="button" id="view-graph" class="seg-btn is-active" aria-pressed="true">Constellation</button>
+          <button type="button" id="view-grid" class="seg-btn" aria-pressed="false">Grid</button>
+        </div>
+      </div>
+
+      <div class="controls-bar">
+        <div class="search-wrap">
+          <label for="project-search" class="sr-only">Search projects</label>
+          <input id="project-search" type="search" placeholder="Search 26 repositories, methods, or domains…" autocomplete="off" />
+        </div>
+        <div class="filter-selects">
+          <label for="filter-lang" class="sr-only">Filter by language</label>
+          <select id="filter-lang"><option value="all">All languages</option></select>
+          <label for="filter-type" class="sr-only">Filter by repository type</label>
+          <select id="filter-type">
+            <option value="all">All repos</option>
+            <option value="original">Original only</option>
+            <option value="fork">Collaborative forks</option>
+            <option value="flagship">Flagship only</option>
+          </select>
+          <button type="button" id="filter-reset" class="btn btn-ghost btn-sm">Reset</button>
+        </div>
+      </div>
+
+      <div class="domain-chips" id="domain-chips" role="group" aria-label="Filter by research domain"></div>
+
+      <p class="results-status" id="results-status" role="status" aria-live="polite"></p>
+
+      <!-- Constellation Canvas Panel -->
+      <div id="constellation-stage" class="constellation-stage">
+        <canvas id="constellation-canvas" aria-label="Interactive constellation graph of Om Kadam's repositories"></canvas>
+        <div class="constellation-tooltip" id="constellation-tooltip" hidden></div>
+        <p class="stage-hint">Hover to trace related work · Click any node to open the full research brief</p>
+      </div>
+
+      <!-- Accessible Grid Fallback / Alternate View -->
+      <div id="project-grid" class="project-grid" hidden></div>
+
+      <noscript>
+        <p class="noscript-note">JavaScript is disabled. Browse all repositories directly on <a href="https://github.com/Omkadam01?tab=repositories">GitHub</a>.</p>
+      </noscript>
+    </section>
+
+    <!-- Research Atlas -->
+    <section id="atlas" class="wrap section">
+      <div class="section-head">
+        <div>
+          <p class="section-eyebrow">TECHNICAL DOMAINS</p>
+          <h2>Research Atlas</h2>
+        </div>
+        <p class="section-sub">Mapped strictly to real repositories — no arbitrary percentage skill bars.</p>
+      </div>
+      <div class="atlas-grid" id="atlas-grid"></div>
+    </section>
+
+    <!-- Contribution Observatory -->
+    <section id="observatory" class="wrap section">
+      <div class="section-head">
+        <div>
+          <p class="section-eyebrow">REAL GITHUB TELEMETRY</p>
+          <h2>Contribution Observatory</h2>
+        </div>
+        <p class="section-sub">Synced from GitHub GraphQL contributionCalendar · Zero external proxy badges.</p>
+      </div>
+      <div class="observatory-panel">
+        <div class="obs-header">
+          <div>
+            <strong id="obs-total">134 contributions</strong>
+            <span id="obs-sub">across 25 active days · peak day recorded automatically</span>
+          </div>
+          <span class="obs-badge">Live JSON Source</span>
+        </div>
+        <div class="heatmap-scroll">
+          <div id="heatmap-grid" class="heatmap-grid" role="img" aria-label="52-week GitHub contribution heatmap"></div>
+        </div>
+        <div class="monthly-bars" id="monthly-bars" aria-label="Monthly contribution breakdown"></div>
+      </div>
+    </section>
+
+    <!-- Journey Through Time -->
+    <section id="timeline" class="wrap section">
+      <div class="section-head">
+        <div>
+          <p class="section-eyebrow">VERIFIED MILESTONES</p>
+          <h2>Journey Through Time</h2>
+        </div>
+        <p class="section-sub">Recognitions, certifications, research presentations, and ongoing lab work.</p>
+      </div>
+      <ol class="timeline-list" id="timeline-list"></ol>
+    </section>
+
+    <!-- Beyond Code -->
+    <section id="beyond" class="wrap section">
+      <div class="section-head">
+        <div>
+          <p class="section-eyebrow">BROADER CURIOSITY</p>
+          <h2>Beyond Code</h2>
+        </div>
+        <p class="section-sub">Ideas and disciplines that shape how I think about technology and people.</p>
+      </div>
+      <div class="beyond-grid" id="beyond-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <strong>Om Kiran Kadam</strong>
+        <p>B.Tech AI &amp; Data Science · Sanjivani University · Kopargaon, Maharashtra, India</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Omkadam01" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/Omkadam01?tab=repositories" target="_blank" rel="noopener noreferrer">All Repos</a>
+        <a href="https://github.com/omkadam78" target="_blank" rel="noopener noreferrer">Secondary Archive</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Deep Dive Modal -->
+  <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close="project-modal"></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close="project-modal" aria-label="Close project details">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Command Palette -->
+  <div id="palette-modal" class="modal" role="dialog" aria-modal="true" aria-label="Command palette" hidden>
+    <div class="modal-backdrop" data-close="palette-modal"></div>
+    <div class="palette-dialog">
+      <input id="palette-input" type="search" placeholder="Jump to project, domain, section, or command…" autocomplete="off" />
+      <ul id="palette-results" class="palette-results" role="listbox"></ul>
+      <div class="palette-foot"><span>↑↓ Navigate</span><span>↵ Open</span><span>ESC Close</span></div>
+    </div>
+  </div>
+
+  <!-- Terminal Drawer -->
+  <div id="terminal-modal" class="modal" role="dialog" aria-modal="true" aria-label="Interactive command terminal" hidden>
+    <div class="modal-backdrop" data-close="terminal-modal"></div>
+    <div class="terminal-dialog">
+      <div class="terminal-bar">
+        <span>om@research-universe ~</span>
+        <button type="button" class="modal-close" data-close="terminal-modal" aria-label="Close terminal">×</button>
+      </div>
+      <div id="terminal-output" class="terminal-output" aria-live="polite"></div>
+      <form id="terminal-form" class="terminal-form">
+        <span class="prompt">$</span>
+        <input id="terminal-input" type="text" placeholder="Type 'help' for commands…" autocomplete="off" spellcheck="false" />
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="./src/app.js"></script>
 </body>
 </html>

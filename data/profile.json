@@ -1,0 +1,191 @@
+{
+  "name": "Om Kiran Kadam",
+  "displayName": "Om Kadam",
+  "handle": "Omkadam01",
+  "secondaryHandle": "omkadam78",
+  "tagline": "Beyond the Visible",
+  "subtitle": "Emerging AI Researcher & Engineer · Computer Vision · Spectral Imaging · Intelligent Systems",
+  "location": "Kopargaon, Maharashtra, India",
+  "education": [
+    {
+      "degree": "B.Tech in Artificial Intelligence & Data Science",
+      "institution": "Sanjivani University",
+      "period": "Expected June 2027",
+      "focus": "SMART Lab — Research involvement in computer vision, explainable AI, and hyperspectral imaging"
+    },
+    {
+      "degree": "Diploma in Mechatronics",
+      "institution": "Prior Engineering Foundation",
+      "period": "Completed",
+      "focus": "Sensors, embedded systems, robotics, and electromechanical automation"
+    }
+  ],
+  "intro": "I study how machines perceive, reason about, and act on the physical world — from decoding spectral signatures invisible to the naked eye to building reliable predictive and decision-support systems. My work sits where research rigor meets practical engineering, grounded in verifiable evidence and clear scientific limits.",
+  "links": {
+    "github": "https://github.com/Omkadam01",
+    "repositories": "https://github.com/Omkadam01?tab=repositories",
+    "portfolio": "https://omkadam01.github.io/Omkadam01/",
+    "secondaryGithub": "https://github.com/omkadam78"
+  },
+  "suggestedBio": "B.Tech AI & Data Science @ Sanjivani University · SMART Lab · Building explainable CV, spectral imaging & predictive AI systems. 1st @ IIT Bombay TiH Physical AI i-Hack.",
+  "suggestedWebsite": "https://omkadam01.github.io/Omkadam01/",
+  "pinnedRecommendations": [
+    "MaintenX-AI",
+    "VeriNexxa-AI",
+    "GI-Vision-XAI",
+    "AI-Restoration-Studio",
+    "FasalBima-Sathi",
+    "Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection"
+  ],
+  "domains": [
+    {
+      "id": "industrial-mlops",
+      "name": "Industrial AI & MLOps",
+      "short": "Industrial & MLOps",
+      "color": "#D9FF83",
+      "description": "Predictive maintenance, remaining useful life forecasting, drift monitoring, conformal uncertainty, and production-ready inference."
+    },
+    {
+      "id": "vision-healthcare",
+      "name": "Computer Vision & Healthcare AI",
+      "short": "Vision & Health",
+      "color": "#00D9FF",
+      "description": "Medical and agricultural image classification, microscopy restoration, super-resolution, and human-in-the-loop visual screening."
+    },
+    {
+      "id": "spectral-imaging",
+      "name": "Spectral Imaging & Instrumentation",
+      "short": "Spectral Imaging",
+      "color": "#7955F5",
+      "description": "Hyperspectral datacube analysis, low-cost spectral acquisition, RGB-to-spectrum estimation, and optical authenticity inspection."
+    },
+    {
+      "id": "trustworthy-xai",
+      "name": "Trustworthy & Explainable AI",
+      "short": "Trustworthy XAI",
+      "color": "#45E6C4",
+      "description": "Grad-CAM model-influence visualization, adversarial robustness (FGSM/PGD), backdoor poisoning research, and calibrated evaluation."
+    },
+    {
+      "id": "generative-agentic",
+      "name": "Generative & Agentic AI",
+      "short": "GenAI & Agents",
+      "color": "#B39DFF",
+      "description": "Source-grounded RAG pipelines, LangGraph human-in-the-loop workflows, multilingual guidance, and deterministic tool orchestration."
+    },
+    {
+      "id": "applied-ml",
+      "name": "Applied AI & Intelligent Systems",
+      "short": "Applied AI",
+      "color": "#6BC5FF",
+      "description": "Healthcare payment integrity, causal uplift modeling, risk prediction, retention modeling, and structured decision support."
+    },
+    {
+      "id": "data-analytics",
+      "name": "Data Science & Analytics",
+      "short": "Analytics",
+      "color": "#94B8D8",
+      "description": "Forecasting, interactive dashboards, customer segmentation, and empirical exploratory analysis."
+    }
+  ],
+  "achievements": [
+    {
+      "year": "2026",
+      "date": "2026",
+      "title": "First Place — TiH Physical AI i-Hack",
+      "organization": "E-Summit 2026, IIT Bombay (Team Technovexxa)",
+      "category": "Competition",
+      "accent": "#D9FF83"
+    },
+    {
+      "year": "2026",
+      "date": "2026",
+      "title": "Research Paper Presentation — SIESM-2026",
+      "organization": "Academic Research Conference",
+      "category": "Research",
+      "accent": "#00D9FF"
+    },
+    {
+      "year": "2026",
+      "date": "2025–26",
+      "title": "Project Presentation — ANVESHAN West Zone",
+      "organization": "ANVESHAN 2025–26 Student Research Convention",
+      "category": "Research",
+      "accent": "#7955F5"
+    },
+    {
+      "year": "2026",
+      "date": "2026",
+      "title": "Exhibitor — Bharat Bodhan AI Conclave",
+      "organization": "AI Exhibition & Demonstration",
+      "category": "Exhibition",
+      "accent": "#45E6C4"
+    },
+    {
+      "year": "2025",
+      "date": "Verified",
+      "title": "AWS Certified Cloud Practitioner",
+      "organization": "Amazon Web Services",
+      "category": "Certification",
+      "accent": "#6BC5FF"
+    },
+    {
+      "year": "2025",
+      "date": "Verified",
+      "title": "First Runner-Up — Ignite Startup Pitching Competition",
+      "organization": "Entrepreneurship & Innovation Showcase",
+      "category": "Entrepreneurship",
+      "accent": "#D9FF83"
+    },
+    {
+      "year": "2025",
+      "date": "Ongoing",
+      "title": "Research Involvement — SMART Lab",
+      "organization": "Sanjivani Multidisciplinary AI Research & Technology Lab",
+      "category": "Lab",
+      "accent": "#7955F5"
+    }
+  ],
+  "beyondCode": [
+    {
+      "title": "Quantum Computing",
+      "note": "Curious about quantum algorithms, sensing precision, and the next horizon of computation beyond classical scaling."
+    },
+    {
+      "title": "Aerospace",
+      "note": "Drawn to systems engineering at the edge of physics — telemetry, propulsion, autonomy, and orbital observation."
+    },
+    {
+      "title": "World Affairs & Economics",
+      "note": "Following how semiconductors, energy transitions, policy, and trade shape what technologies reach real people."
+    },
+    {
+      "title": "Human Well-Being & Social Impact",
+      "note": "Interested in building AI tools that stay honest, accessible, multilingual, and grounded in human dignity."
+    },
+    {
+      "title": "Nature & Cinema",
+      "note": "Perspective outside the lab — observing natural patterns, visual storytelling, light, and thoughtful craft."
+    }
+  ],
+  "secondaryAccountHighlights": [
+    {
+      "name": "Bladder-cancer-project",
+      "url": "https://github.com/omkadam78/Bladder-cancer-project",
+      "language": "Jupyter Notebook",
+      "note": "Medical ML exploration notebook on secondary account."
+    },
+    {
+      "name": "employee-attrition-analytics-platform",
+      "url": "https://github.com/omkadam78/employee-attrition-analytics-platform",
+      "language": "Jupyter Notebook",
+      "note": "End-to-end workforce attrition analytics suite (paired with preparation, prediction, and segmentation repos)."
+    },
+    {
+      "name": "march-machine-learning-mania-2025",
+      "url": "https://github.com/omkadam78/march-machine-learning-mania-2025",
+      "language": "Competition",
+      "note": "Sports forecasting competition repository."
+    }
+  ]
+}
