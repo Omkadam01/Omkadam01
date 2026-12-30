@@ -3,8 +3,8 @@
   "displayName": "Om Kadam",
   "handle": "Omkadam01",
   "secondaryHandle": "omkadam78",
-  "tagline": "Beyond the Visible",
-  "subtitle": "Emerging AI Researcher & Engineer · Computer Vision · Spectral Imaging · Intelligent Systems",
+  "tagline": "The Architecture of Curiosity",
+  "subtitle": "Exploring intelligence. Engineering possibilities.",
   "location": "Kopargaon, Maharashtra, India",
   "education": [
     {
@@ -91,11 +91,19 @@
   "achievements": [
     {
       "year": "2026",
-      "date": "2026",
+      "date": "Dec 2026",
       "title": "First Place — TiH Physical AI i-Hack",
       "organization": "E-Summit 2026, IIT Bombay (Team Technovexxa)",
       "category": "Competition",
-      "accent": "#D9FF83"
+      "accent": "#E0A85C"
+    },
+    {
+      "year": "2026",
+      "date": "Jul–Aug 2026",
+      "title": "AWS re/Start Program",
+      "organization": "Cloud Foundations & Practical Engineering Training",
+      "category": "Program",
+      "accent": "#7BA8C7"
     },
     {
       "year": "2026",
@@ -103,7 +111,7 @@
       "title": "Research Paper Presentation — SIESM-2026",
       "organization": "Academic Research Conference",
       "category": "Research",
-      "accent": "#00D9FF"
+      "accent": "#8FC7B8"
     },
     {
       "year": "2026",
@@ -111,15 +119,31 @@
       "title": "Project Presentation — ANVESHAN West Zone",
       "organization": "ANVESHAN 2025–26 Student Research Convention",
       "category": "Research",
-      "accent": "#7955F5"
+      "accent": "#B9A5D9"
     },
     {
       "year": "2026",
       "date": "2026",
       "title": "Exhibitor — Bharat Bodhan AI Conclave",
-      "organization": "AI Exhibition & Demonstration",
+      "organization": "AI Exhibition & Live Demonstration",
       "category": "Exhibition",
-      "accent": "#45E6C4"
+      "accent": "#8FC7B8"
+    },
+    {
+      "year": "2026",
+      "date": "Apr 2026",
+      "title": "Research Involvement — SMART Lab",
+      "organization": "Sanjivani Multidisciplinary AI Research & Technology Lab (Ongoing)",
+      "category": "Lab",
+      "accent": "#E0A85C"
+    },
+    {
+      "year": "2026",
+      "date": "Jan 2026",
+      "title": "First Runner-Up — Ignite Startup Pitching Competition",
+      "organization": "Entrepreneurship & Innovation Showcase",
+      "category": "Entrepreneurship",
+      "accent": "#D4A373"
     },
     {
       "year": "2025",
@@ -127,23 +151,7 @@
       "title": "AWS Certified Cloud Practitioner",
       "organization": "Amazon Web Services",
       "category": "Certification",
-      "accent": "#6BC5FF"
-    },
-    {
-      "year": "2025",
-      "date": "Verified",
-      "title": "First Runner-Up — Ignite Startup Pitching Competition",
-      "organization": "Entrepreneurship & Innovation Showcase",
-      "category": "Entrepreneurship",
-      "accent": "#D9FF83"
-    },
-    {
-      "year": "2025",
-      "date": "Ongoing",
-      "title": "Research Involvement — SMART Lab",
-      "organization": "Sanjivani Multidisciplinary AI Research & Technology Lab",
-      "category": "Lab",
-      "accent": "#7955F5"
+      "accent": "#7BA8C7"
     }
   ],
   "beyondCode": [

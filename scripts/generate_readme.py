@@ -1,4 +1,4 @@
-"""Generate README.md from the single-source-of-truth JSON files in data/."""
+"""Generate streamlined, editorial V4 README.md from data/*.json."""
 import json
 import pathlib
 
@@ -6,60 +6,46 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 
 
-def build_flagship_cards(projects: list[dict]) -> str:
-    flagships = [p for p in projects if p["tier"] == "flagship"]
-    # Keep a curated order for maximum visual storytelling
+def build_flagship_cards(projects: list[dict], portfolio_url: str) -> str:
     order = [
         "MaintenX-AI",
         "GI-Vision-XAI",
         "VeriNexxa-AI",
         "AI-Restoration-Studio",
-        "Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection",
         "FasalBima-Sathi",
+        "Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection",
     ]
-    by_id = {p["id"]: p for p in flagships}
-    ordered = [by_id[k] for k in order if k in by_id] + [
-        p for p in flagships if p["id"] not in order
-    ]
+    by_id = {p["id"]: p for p in projects}
+    ordered = [by_id[k] for k in order if k in by_id]
 
     rows = []
     for i in range(0, len(ordered), 2):
         pair = ordered[i : i + 2]
         cells = []
         for p in pair:
-            links = [f"[Code]({p['url']})"]
+            slug = p.get("slug")
+            case_url = f"{portfolio_url.rstrip('/')}/projects/{slug}.html" if slug else p["url"]
+            img_src = p.get("readmeImageUrl") or p.get("imageUrl")
+            thumb = (
+                f"<a href=\"{case_url}\">"
+                f"<img src=\"{img_src}\" alt=\"{p['name']} preview\" width=\"100%\"/>"
+                f"</a><br/>"
+            )
+            links = [f"[Case Study]({case_url})", f"[Code]({p['url']})"]
             if p.get("liveUrl"):
                 links.append(f"[Live Demo]({p['liveUrl']})")
-            if p.get("videoUrl"):
-                links.append(f"[Video]({p['videoUrl']})")
-            if p.get("reportUrl"):
-                links.append(f"[Report]({p['reportUrl']})")
-
-            thumb = ""
-            if p.get("imageUrl"):
-                thumb = (
-                    f"<a href=\"{p['url']}\">"
-                    f"<img src=\"{p['imageUrl']}\" alt=\"{p['name']} preview\" width=\"100%\"/>"
-                    f"</a><br/>"
-                )
-            metric_line = f"<sub><code>{p['metricBadge']}</code></sub><br/>" if p.get("metricBadge") else ""
-            tech_line = " · ".join(p["tech"][:5])
-            collab_note = " · <em>SMART Lab / collab</em>" if p.get("isFork") else ""
-            cell = (
+            collab = " · <em>SMART Lab collab</em>" if p.get("isFork") else ""
+            metric = f"<sub><code>{p['metricBadge']}</code></sub><br/>" if p.get("metricBadge") else ""
+            cells.append(
                 f"<td width=\"50%\" valign=\"top\">\n"
                 f"{thumb}"
-                f"<strong><a href=\"{p['url']}\">{p['name']}</a></strong>{collab_note}<br/>\n"
-                f"{metric_line}"
+                f"<strong><a href=\"{case_url}\">{p['name']}</a></strong>{collab}<br/>\n"
+                f"{metric}"
                 f"{p['description']}<br/>\n"
-                f"<sub>{tech_line}</sub><br/>\n"
                 f"<sub>{' · '.join(links)}</sub>\n"
                 f"</td>"
             )
-            cells.append(cell)
-        if len(cells) == 1:
-            cells.append("<td width=\"50%\"></td>")
         rows.append("<tr>\n" + "\n".join(cells) + "\n</tr>")
-
     return "<table>\n" + "\n".join(rows) + "\n</table>"
 
 
@@ -94,90 +80,57 @@ def main():
     catalog = json.loads((DATA / "projects.json").read_text(encoding="utf-8"))
     activity = json.loads((DATA / "activity.json").read_text(encoding="utf-8"))
 
+    portfolio = profile["links"]["portfolio"]
     n_repos = catalog["totalProjectRepos"]
     n_orig = catalog["originalRepos"]
     n_collab = catalog["collaborativeForkRepos"]
-    n_domains = len(profile["domains"])
 
-    flagship_table = build_flagship_cards(catalog["projects"])
+    flagship_table = build_flagship_cards(catalog["projects"], portfolio)
     domain_accordions = build_domain_accordions(profile["domains"], catalog["projects"])
-
+    ach_rows = "\n".join(
+        f"| {a['date']} | **{a['title']}** | {a['organization']} |"
+        for a in profile["achievements"]
+    )
     sec_lines = "\n".join(
         f"- [{h['name']}]({h['url']}) — {h['note']}"
         for h in profile.get("secondaryAccountHighlights", [])
     )
 
-    beyond_line = " · ".join(f"**{b['title']}**" for b in profile["beyondCode"])
-
-    ach_rows = "\n".join(
-        f"| {a['date']} | **{a['title']}** | {a['organization']} |"
-        for a in profile["achievements"]
-    )
-
     md = f"""<div align="center">
 
-<a href="{profile['links']['portfolio']}">
-  <img src="./assets/animations/hero-spectral.svg" alt="Om Kadam — Beyond the Visible" width="100%"/>
+<a href="{portfolio}">
+  <img src="./assets/branding/hero-banner-v4.png" alt="Om Kadam — The Architecture of Curiosity" width="100%"/>
 </a>
 
 <br/>
 
-**[Launch OM — Research Universe →]({profile['links']['portfolio']})**
+**[Explore the Interactive Portfolio →]({portfolio})**
 &nbsp;&nbsp;·&nbsp;&nbsp;
-[Flagship Work](#flagship-work)
-&nbsp;&nbsp;·&nbsp;&nbsp;
-[Research Atlas](#research-capability-atlas)
+[Selected Work](#selected-work)
 &nbsp;&nbsp;·&nbsp;&nbsp;
 [Milestones](#milestones)
 &nbsp;&nbsp;·&nbsp;&nbsp;
-[Activity](#contribution-observatory)
+[Complete Archive](#complete-repository-index)
 &nbsp;&nbsp;·&nbsp;&nbsp;
-[All Repositories]({profile['links']['repositories']})
+[GitHub Repos]({profile['links']['repositories']})
 
 </div>
 
 ---
 
-## About
+I’m **Om Kadam**, an emerging AI researcher and engineer pursuing a **B.Tech in Artificial Intelligence & Data Science** at **Sanjivani University** (expected June 2027), building on a **Diploma in Mechatronics**. Since **April 2026**, I’ve contributed to interdisciplinary computer vision and spectral imaging research at **SMART Lab**.
 
-{profile['intro']}
-
-Currently pursuing a **B.Tech in Artificial Intelligence & Data Science** at **Sanjivani University** (expected June 2027), building on a **Diploma in Mechatronics**. Involved in applied computer vision and spectral imaging research at **SMART Lab**.
-
-> **Scientific note:** Prototype metrics below reflect documented benchmark, simulation, or image-level research evaluations—never clinical certification or unverified production claims.
+My work connects intelligent systems, scientific imaging, predictive maintenance, explainable AI, and multilingual tools—grounded in verifiable evidence and honest scientific limits.
 
 ---
 
-## Flagship Work
+## Selected Work
 
 {flagship_table}
 
 ---
 
-## Research Capability Atlas
-
-<div align="center">
-  <img src="./assets/generated/research-atlas.svg" alt="Research Capability Atlas mapping {n_repos} public repositories across {n_domains} domains" width="100%"/>
-</div>
-
-Browse all **{n_repos} public project repositories** ({n_orig} original · {n_collab} collaborative forks). Expand any domain below, or explore connections visually inside **[OM — Research Universe]({profile['links']['portfolio']})**.
-
-{domain_accordions}
-
-<details>
-<summary><strong>Additional public work · Secondary account (<code>{profile['secondaryHandle']}</code>)</strong></summary>
-
-{sec_lines}
-
-</details>
-
----
-
 ## Milestones
-
-<div align="center">
-  <img src="./assets/generated/achievement-timeline.svg" alt="Verified Milestones Timeline for Om Kadam" width="100%"/>
-</div>
 
 | Date | Milestone | Context |
 | :--- | :--- | :--- |
@@ -185,35 +138,48 @@ Browse all **{n_repos} public project repositories** ({n_orig} original · {n_co
 
 ---
 
-## Contribution Observatory
+## Complete Repository Index
 
-<div align="center">
-  <img src="./assets/generated/contribution-spectrum.svg" alt="12-month GitHub contribution spectrum: {activity['totalContributions']} contributions across {activity['activeDays']} active days" width="100%"/>
-</div>
+Browse all **{n_repos} public project repositories** ({n_orig} original · {n_collab} collaborative forks). Expand a domain below or explore visually in the **[interactive portfolio]({portfolio})**.
 
-<sub>Synced from GitHub GraphQL (`{activity['totalContributions']}` contributions · `{activity['activeDays']}` active days · `{activity['totalStars']}` public stars · `{n_repos}` project repositories). Zero external stats proxies.</sub>
+{domain_accordions}
 
----
+<details>
+<summary><strong>Secondary archive (<code>{profile['secondaryHandle']}</code>)</strong></summary>
 
-## Beyond Code
+{sec_lines}
 
-{beyond_line}
-
-<sub>*“Science is a way of trying not to fool yourself.”* — Exploring complex systems with curiosity, precision, and perspective.</sub>
+</details>
 
 ---
 
+<details>
+<summary><strong>Contribution Observatory</strong> · {activity['totalContributions']} contributions · {activity['activeDays']} active days · {activity['totalStars']} stars</summary>
+
+<br/>
+
+<img src="./assets/generated/contribution-spectrum.svg" alt="12-month GitHub contribution spectrum" width="100%"/>
+
+<sub>Synced via GitHub GraphQL · Zero external proxy badges.</sub>
+
+</details>
+
+---
+
 <div align="center">
 
-**[Interactive Research Universe]({profile['links']['portfolio']})** · **[GitHub Profile]({profile['links']['github']})** · **[All Repositories]({profile['links']['repositories']})** · **[Secondary Archive]({profile['links']['secondaryGithub']})**
+<sub>**Beyond Code:** Quantum Computing · Aerospace · World Affairs &amp; Economics · Human Well-Being · Nature &amp; Cinema</sub>
+
+<br/><br/>
+
+**[Portfolio]({portfolio})** · **[GitHub]({profile['links']['github']})** · **[All Repositories]({profile['links']['repositories']})** · **[Secondary Archive]({profile['links']['secondaryGithub']})**
 
 <sub>Kopargaon, Maharashtra, India · Automatically synchronized via GitHub Actions</sub>
 
 </div>
 """
-
     (ROOT / "README.md").write_text(md, encoding="utf-8")
-    print(f"Generated README.md ({len(md):,} bytes, {n_repos} projects indexed)")
+    print(f"Generated V4 README.md ({len(md):,} bytes)")
 
 
 if __name__ == "__main__":

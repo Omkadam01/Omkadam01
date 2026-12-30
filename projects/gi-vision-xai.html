@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="GI-Vision XAI — Case study by Om Kadam." />
+  <title>GI-Vision XAI — Case Study | Om Kadam</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/branding/ok-monogram.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../src/styles.css" />
+  <style>:root { --gold: #68B5A2; }</style>
+  <script>(function(){try{var t=localStorage.getItem('om_theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+</head>
+<body>
+  <header class="site-nav is-scrolled">
+    <div class="wrap nav-inner">
+      <a class="nav-brand" href="../index.html">Om <em>Kadam</em></a>
+      <nav class="nav-links" aria-label="Case study navigation">
+        <a href="../index.html#work">All Work</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#archive">Archive</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" id="btn-theme" class="nav-btn">Light</button>
+        <a href="https://github.com/Omkadam01/GI-Vision-XAI" class="nav-btn" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="case-hero">
+      <a href="../index.html#work" class="case-back">← Back to Selected Work</a>
+      <p class="band-eyebrow">Medical Computer Vision · Explainable AI</p>
+      <h1>GI-Vision XAI</h1>
+      <p class="lead">Research and AI decision-support prototype for four-class gastrointestinal endoscopy image classification using ResNet-18, Grad-CAM influence maps, and a standalone PySide6 desktop application.</p>
+      <div class="hero-actions"><a href="https://github.com/Omkadam01/GI-Vision-XAI" class="btn-primary" target="_blank" rel="noopener noreferrer">Source Code ↗</a></div>
+      <div class="case-meta-strip">
+        <div><span>ROLE</span>Researcher & Developer</div>
+        <div><span>STATUS</span>Complete Prototype</div>
+        <div><span>STACK</span>Python · PyTorch · ResNet-18 · Grad-CAM · PySide6</div>
+      </div>
+      <div class="case-cover">
+        <img src="../assets/projects/gi-vision-xai/cover.png" alt="GI-Vision XAI cover" />
+      </div>
+    </section>
+
+    <section class="case-grid">
+      <div>
+        <h2>Overview</h2>
+        <p>GI-Vision XAI classifies Normal, Ulcerative Colitis, Polyps, and Esophagitis endoscopy frames while exposing Grad-CAM model-influence regions inside an install-free Windows desktop interface.</p>
+      </div>
+      <div>
+        <h2>Problem &amp; Motivation</h2>
+        <p>Medical imaging benchmarks often suffer from duplicate leakage between train and test splits and report only raw accuracy. This project enforces duplicate-aware grouped splitting and reports sensitivity, specificity, macro F1, and OVR AUC.</p>
+      </div>
+    </section>
+
+    <section class="case-grid">
+      <div>
+        <h2>Architecture &amp; Engineering</h2>
+        <ul><li>Balanced 6,000-image collection (1,500 per class) split with duplicate/near-duplicate grouping: 2,391 train / 1,804 val / 1,805 test.</li><li>Frozen ResNet-18 inference checkpoint targeting layer4[-1].conv2 for Grad-CAM visualization.</li><li>Standalone Windows PySide6 application with fixed viewport, four probability bars, XAI overlay, and PDF/JSON export.</li></ul>
+      </div>
+      <div>
+        <h2>Verified Results</h2>
+        <ul>
+          <li><strong>Accuracy:</strong> 97.06% (duplicate-grouped image-level test split, n=1,805)</li>
+          <li><strong>Macro F1:</strong> 96.98% · <strong>Macro Sensitivity:</strong> 96.98%</li>
+          <li><strong>Macro Specificity:</strong> 99.03% · <strong>Macro OVR AUC:</strong> 99.87%</li>
+        </ul>
+      </div>
+    </section>
+
+    
+
+    <section class="band" style="border-bottom:1px solid var(--line)">
+      <p class="band-eyebrow">Authentic Artifacts</p>
+      <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">Evidence &amp; <em>Visuals.</em></h2>
+      <div class="case-gallery"><figure><img src="../assets/projects/gi-vision-xai/confusion-matrix.png" alt="Normalized four-class confusion matrix (n=1,805)" loading="lazy"/><figcaption>Normalized four-class confusion matrix (n=1,805)</figcaption></figure><figure><img src="../assets/projects/gi-vision-xai/roc-pr.png" alt="ROC and Precision-Recall curves across all classes" loading="lazy"/><figcaption>ROC and Precision-Recall curves across all classes</figcaption></figure><figure><img src="../assets/projects/gi-vision-xai/macro-f1.png" alt="Validation Macro F1 progression" loading="lazy"/><figcaption>Validation Macro F1 progression</figcaption></figure><figure><img src="../assets/projects/gi-vision-xai/logo.png" alt="GI-Vision XAI standalone application identity" loading="lazy"/><figcaption>GI-Vision XAI standalone application identity</figcaption></figure></div>
+      <div class="case-limit">
+        <strong>Scientific Scope &amp; Limitations:</strong> Image-level duplicate-grouped research evaluation only — not patient-level, external, prospective, or clinical validation. Grad-CAM visualizes regions influencing the model score, not lesion localization or diagnostic proof. Raw dataset access is restricted.
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-meta" style="margin-top:0;border-top:0">
+      <a href="../index.html#work" class="btn-link">← Return to Portfolio</a>
+      <span>Om Kadam · Sanjivani University · SMART Lab</span>
+    </div>
+  </footer>
+
+  <script>
+    const btn=document.getElementById('btn-theme');
+    btn.textContent=document.documentElement.getAttribute('data-theme')==='dark'?'Light':'Dark';
+    btn.addEventListener('click',()=>{
+      const n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
+      document.documentElement.setAttribute('data-theme',n);
+      try{localStorage.setItem('om_theme',n);}catch(e){}
+      btn.textContent=n==='dark'?'Light':'Dark';
+    });
+    
+  </script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="HYPERLUMA — Case study by Om Kadam." />
+  <title>HYPERLUMA — Case Study | Om Kadam</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/branding/ok-monogram.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../src/styles.css" />
+  <style>:root { --gold: #A799D4; }</style>
+  <script>(function(){try{var t=localStorage.getItem('om_theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+</head>
+<body>
+  <header class="site-nav is-scrolled">
+    <div class="wrap nav-inner">
+      <a class="nav-brand" href="../index.html">Om <em>Kadam</em></a>
+      <nav class="nav-links" aria-label="Case study navigation">
+        <a href="../index.html#work">All Work</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#archive">Archive</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" id="btn-theme" class="nav-btn">Light</button>
+        <a href="https://github.com/Omkadam01/Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection" class="nav-btn" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="case-hero">
+      <a href="../index.html#work" class="case-back">← Back to Selected Work</a>
+      <p class="band-eyebrow">Spectral Imaging · SMART Lab Collaboration</p>
+      <h1>HYPERLUMA</h1>
+      <p class="lead">Collaborative ophthalmic research prototype combining hyperspectral imaging, soft-voting vision ensembles, Grad-CAM explainability, and dual Windows/Raspberry Pi deployment.</p>
+      <div class="hero-actions"><a href="https://github.com/Omkadam01/Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection" class="btn-primary" target="_blank" rel="noopener noreferrer">Source Code ↗</a></div>
+      <div class="case-meta-strip">
+        <div><span>ROLE</span>SMART Lab Collaborator (Fork preserved with attribution)</div>
+        <div><span>STATUS</span>Collaborative Research Prototype</div>
+        <div><span>STACK</span>Python · PyTorch · Swin · EfficientNetV2 · Grad-CAM · PyQt · Raspberry Pi</div>
+      </div>
+      <div class="case-cover">
+        <img src="../assets/projects/hyperluma/cover.png" alt="HYPERLUMA cover" />
+      </div>
+    </section>
+
+    <section class="case-grid">
+      <div>
+        <h2>Overview</h2>
+        <p>HYPERLUMA integrates retinal fundus classification across six categories (AMD, Cataract, Dementia markers, Diabetic Retinopathy, Glaucoma, Normal) with HSI datacube ingestion, interactive ROI extraction, and wavelength reflectance plotting.</p>
+      </div>
+      <div>
+        <h2>Problem &amp; Motivation</h2>
+        <p>Single-modality RGB screening misses subtle spectral reflectance cues. HYPERLUMA explores pairing ensemble vision backbones with spectral signature curves on portable desktop and Raspberry Pi hardware.</p>
+      </div>
+    </section>
+
+    <section class="case-grid">
+      <div>
+        <h2>Architecture &amp; Engineering</h2>
+        <ul><li>Soft-voting ensembles across Swin Transformer, EfficientNetV2-S, ResNeXt-50, FNet, and Perceiver IO.</li><li>HSI cube ingestion (.mat, .npy, ENVI raw) with interactive rectangle/circle ROI spectral signature plotting.</li><li>Grad-CAM heatmap overlay plus Windows desktop and Raspberry Pi OS deployment launchers.</li></ul>
+      </div>
+      <div>
+        <h2>Verified Results</h2>
+        <ul>
+          <li><strong>Diagnostic categories:</strong> 6 retinal fundus classes</li>
+          <li><strong>Deployment targets:</strong> Windows desktop &amp; Raspberry Pi 4/5 portable edge setup</li>
+          <li><strong>Attribution:</strong> Collaborative SMART Lab repository preserved transparently as a fork.</li>
+        </ul>
+      </div>
+    </section>
+
+    
+
+    <section class="band" style="border-bottom:1px solid var(--line)">
+      <p class="band-eyebrow">Authentic Artifacts</p>
+      <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">Evidence &amp; <em>Visuals.</em></h2>
+      <div class="case-gallery"><figure><img src="../assets/projects/hyperluma/screen-1.png" alt="HYPERLUMA desktop UI: fundus ROI, Grad-CAM overlay & spectral curve (400–750 nm)" loading="lazy"/><figcaption>HYPERLUMA desktop UI: fundus ROI, Grad-CAM overlay & spectral curve (400–750 nm)</figcaption></figure><figure><img src="../assets/projects/hyperluma/screen-2.png" alt="Additional desktop diagnostic screen capture" loading="lazy"/><figcaption>Additional desktop diagnostic screen capture</figcaption></figure><figure><img src="../assets/projects/hyperluma/screen-3.png" alt="Additional hyperspectral analysis view" loading="lazy"/><figcaption>Additional hyperspectral analysis view</figcaption></figure></div>
+      <div class="case-limit">
+        <strong>Scientific Scope &amp; Limitations:</strong> Research prototype developed within SMART Lab — not a clinically certified ophthalmic diagnostic device. Collaborative fork preserved with attribution.
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-meta" style="margin-top:0;border-top:0">
+      <a href="../index.html#work" class="btn-link">← Return to Portfolio</a>
+      <span>Om Kadam · Sanjivani University · SMART Lab</span>
+    </div>
+  </footer>
+
+  <script>
+    const btn=document.getElementById('btn-theme');
+    btn.textContent=document.documentElement.getAttribute('data-theme')==='dark'?'Light':'Dark';
+    btn.addEventListener('click',()=>{
+      const n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
+      document.documentElement.setAttribute('data-theme',n);
+      try{localStorage.setItem('om_theme',n);}catch(e){}
+      btn.textContent=n==='dark'?'Light':'Dark';
+    });
+    
+  </script>
+</body>
+</html>

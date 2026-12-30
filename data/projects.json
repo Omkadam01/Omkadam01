@@ -60,13 +60,17 @@
       "videoUrl": "https://github.com/Omkadam01/FasalBima-Sathi/blob/main/docs/demo.mp4",
       "reportUrl": "https://github.com/Omkadam01/FasalBima-Sathi/blob/main/docs/TECHNICAL_REPORT.md",
       "release": "v1.0.0",
-      "imageUrl": "https://raw.githubusercontent.com/Omkadam01/FasalBima-Sathi/main/docs/images/day11-english.jpg",
+      "imageUrl": "./assets/projects/fasalbima-sathi/cover.png",
       "metricBadge": "EN/MR/HI · RAG + Decimal HITL",
       "related": [
         "DocuMind-AI",
         "VeriNexxa-AI",
         "LeafLens-XAI-Portable-Plant-Disease-Detector"
-      ]
+      ],
+      "slug": "fasalbima-sathi",
+      "accent": "#9CC27E",
+      "caseStudyUrl": "./projects/fasalbima-sathi.html",
+      "readmeImageUrl": "./assets/projects/fasalbima-sathi/cover.png"
     },
     {
       "id": "MaintenX-AI",
@@ -108,13 +112,17 @@
       "videoUrl": "https://github.com/Omkadam01/MaintenX-AI/releases/download/v2.1.0/MaintenX-AI-Cinematic-Demo.mp4",
       "reportUrl": "https://github.com/Omkadam01/MaintenX-AI/blob/main/docs/MaintenX-AI-Technical-Report.pdf",
       "release": "v2.1.0",
-      "imageUrl": "https://raw.githubusercontent.com/Omkadam01/MaintenX-AI/main/docs/demo/MaintenX-AI-Thumbnail.png",
+      "imageUrl": "./assets/projects/maintenx-ai/cover.png",
       "metricBadge": "FD001 RMSE 15.83 · 18.52× speedup",
       "related": [
         "VeriNexxa-AI",
         "credit-risk-prediction",
         "customer-churn-prediction"
-      ]
+      ],
+      "slug": "maintenx-ai",
+      "accent": "#E0A85C",
+      "caseStudyUrl": "./projects/maintenx-ai.html",
+      "readmeImageUrl": "./assets/projects/maintenx-ai/cover.png"
     },
     {
       "id": "VeriNexxa-AI",
@@ -154,13 +162,17 @@
       "videoUrl": "https://github.com/Omkadam01/VeriNexxa-AI/releases/download/v1.0.0/VeriNexxa-AI-v1.0.0-Demo.mp4",
       "reportUrl": "https://github.com/Omkadam01/VeriNexxa-AI/blob/main/docs/ARCHITECTURE.md",
       "release": "v1.0.0",
-      "imageUrl": "https://raw.githubusercontent.com/Omkadam01/VeriNexxa-AI/main/docs/demo-thumbnail.png",
+      "imageUrl": "./assets/projects/verinexxa-ai/cover.png",
       "metricBadge": "71 tests · 28.4 ms P95 · 4 langs",
       "related": [
         "MaintenX-AI",
         "FasalBima-Sathi",
         "DocuMind-AI"
-      ]
+      ],
+      "slug": "verinexxa-ai",
+      "accent": "#63B0C4",
+      "caseStudyUrl": "./projects/verinexxa-ai.html",
+      "readmeImageUrl": "./assets/projects/verinexxa-ai/cover.png"
     },
     {
       "id": "Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection",
@@ -200,13 +212,17 @@
       "videoUrl": null,
       "reportUrl": null,
       "release": null,
-      "imageUrl": null,
+      "imageUrl": "./assets/projects/hyperluma/cover.png",
       "metricBadge": "6 classes · HSI + XAI · Win/Pi",
       "related": [
         "GI-Vision-XAI",
         "Spectrum-Aided-Vision-Enhancer",
         "Low-Cost-Hyperspectral-Imager"
-      ]
+      ],
+      "slug": "hyperluma",
+      "accent": "#A799D4",
+      "caseStudyUrl": "./projects/hyperluma.html",
+      "readmeImageUrl": "./assets/projects/hyperluma/cover.png"
     },
     {
       "id": "AI-Restoration-Studio",
@@ -244,13 +260,17 @@
       "videoUrl": null,
       "reportUrl": "https://github.com/Omkadam01/AI-Restoration-Studio/blob/main/Dataset/Report/README.md",
       "release": null,
-      "imageUrl": null,
+      "imageUrl": "./assets/projects/ai-restoration-studio/cover.png",
       "metricBadge": "9 models · 4,158 paired SEM imgs",
       "related": [
         "Spectrum-Aided-Vision-Enhancer",
         "Axovrim-Toolkit-Inspector",
         "GI-Vision-XAI"
-      ]
+      ],
+      "slug": "ai-restoration-studio",
+      "accent": "#B8C4D0",
+      "caseStudyUrl": "./projects/ai-restoration-studio.html",
+      "readmeImageUrl": "./assets/projects/ai-restoration-studio/cover.png"
     },
     {
       "id": "GI-Vision-XAI",
@@ -287,13 +307,17 @@
       "videoUrl": null,
       "reportUrl": null,
       "release": null,
-      "imageUrl": null,
+      "imageUrl": "./assets/projects/gi-vision-xai/cover.png",
       "metricBadge": "97.06% Acc · 96.98% Macro F1",
       "related": [
         "Gastro-vision",
         "Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection",
         "LeafLens-XAI-Portable-Plant-Disease-Detector"
-      ]
+      ],
+      "slug": "gi-vision-xai",
+      "accent": "#68B5A2",
+      "caseStudyUrl": "./projects/gi-vision-xai.html",
+      "readmeImageUrl": "./assets/projects/gi-vision-xai/cover.png"
     },
     {
       "id": "Axovrim-Toolkit-Inspector",

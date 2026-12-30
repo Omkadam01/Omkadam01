@@ -1,93 +1,92 @@
 <div align="center">
 
 <a href="https://omkadam01.github.io/Omkadam01/">
-  <img src="./assets/animations/hero-spectral.svg" alt="Om Kadam — Beyond the Visible" width="100%"/>
+  <img src="./assets/branding/hero-banner-v4.png" alt="Om Kadam — The Architecture of Curiosity" width="100%"/>
 </a>
 
 <br/>
 
-**[Launch OM — Research Universe →](https://omkadam01.github.io/Omkadam01/)**
+**[Explore the Interactive Portfolio →](https://omkadam01.github.io/Omkadam01/)**
 &nbsp;&nbsp;·&nbsp;&nbsp;
-[Flagship Work](#flagship-work)
-&nbsp;&nbsp;·&nbsp;&nbsp;
-[Research Atlas](#research-capability-atlas)
+[Selected Work](#selected-work)
 &nbsp;&nbsp;·&nbsp;&nbsp;
 [Milestones](#milestones)
 &nbsp;&nbsp;·&nbsp;&nbsp;
-[Activity](#contribution-observatory)
+[Complete Archive](#complete-repository-index)
 &nbsp;&nbsp;·&nbsp;&nbsp;
-[All Repositories](https://github.com/Omkadam01?tab=repositories)
+[GitHub Repos](https://github.com/Omkadam01?tab=repositories)
 
 </div>
 
 ---
 
-## About
+I’m **Om Kadam**, an emerging AI researcher and engineer pursuing a **B.Tech in Artificial Intelligence & Data Science** at **Sanjivani University** (expected June 2027), building on a **Diploma in Mechatronics**. Since **April 2026**, I’ve contributed to interdisciplinary computer vision and spectral imaging research at **SMART Lab**.
 
-I study how machines perceive, reason about, and act on the physical world — from decoding spectral signatures invisible to the naked eye to building reliable predictive and decision-support systems. My work sits where research rigor meets practical engineering, grounded in verifiable evidence and clear scientific limits.
-
-Currently pursuing a **B.Tech in Artificial Intelligence & Data Science** at **Sanjivani University** (expected June 2027), building on a **Diploma in Mechatronics**. Involved in applied computer vision and spectral imaging research at **SMART Lab**.
-
-> **Scientific note:** Prototype metrics below reflect documented benchmark, simulation, or image-level research evaluations—never clinical certification or unverified production claims.
+My work connects intelligent systems, scientific imaging, predictive maintenance, explainable AI, and multilingual tools—grounded in verifiable evidence and honest scientific limits.
 
 ---
 
-## Flagship Work
+## Selected Work
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Omkadam01/MaintenX-AI"><img src="https://raw.githubusercontent.com/Omkadam01/MaintenX-AI/main/docs/demo/MaintenX-AI-Thumbnail.png" alt="MaintenX AI preview" width="100%"/></a><br/><strong><a href="https://github.com/Omkadam01/MaintenX-AI">MaintenX AI</a></strong><br/>
+<a href="https://omkadam01.github.io/Omkadam01/projects/maintenx-ai.html"><img src="./assets/projects/maintenx-ai/cover.png" alt="MaintenX AI preview" width="100%"/></a><br/><strong><a href="https://omkadam01.github.io/Omkadam01/projects/maintenx-ai.html">MaintenX AI</a></strong><br/>
 <sub><code>FD001 RMSE 15.83 · 18.52× speedup</code></sub><br/>Industrial predictive maintenance & RUL forecasting platform with conformal uncertainty, drift monitoring, SHAP explainability, and MLflow/DVC pipelines.<br/>
-<sub>Python · XGBoost · FastAPI · React · TypeScript</sub><br/>
-<sub>[Code](https://github.com/Omkadam01/MaintenX-AI) · [Live Demo](https://maintenx-ai.onrender.com/) · [Video](https://github.com/Omkadam01/MaintenX-AI/releases/download/v2.1.0/MaintenX-AI-Cinematic-Demo.mp4) · [Report](https://github.com/Omkadam01/MaintenX-AI/blob/main/docs/MaintenX-AI-Technical-Report.pdf)</sub>
+<sub>[Case Study](https://omkadam01.github.io/Omkadam01/projects/maintenx-ai.html) · [Code](https://github.com/Omkadam01/MaintenX-AI) · [Live Demo](https://maintenx-ai.onrender.com/)</sub>
 </td>
 <td width="50%" valign="top">
-<strong><a href="https://github.com/Omkadam01/GI-Vision-XAI">GI-Vision XAI</a></strong><br/>
+<a href="https://omkadam01.github.io/Omkadam01/projects/gi-vision-xai.html"><img src="./assets/projects/gi-vision-xai/cover.png" alt="GI-Vision XAI preview" width="100%"/></a><br/><strong><a href="https://omkadam01.github.io/Omkadam01/projects/gi-vision-xai.html">GI-Vision XAI</a></strong><br/>
 <sub><code>97.06% Acc · 96.98% Macro F1</code></sub><br/>Explainable four-class gastrointestinal endoscopy image classification using ResNet-18, Grad-CAM influence maps, and a standalone PySide6 desktop app.<br/>
-<sub>Python · PyTorch · ResNet-18 · Grad-CAM · PySide6</sub><br/>
-<sub>[Code](https://github.com/Omkadam01/GI-Vision-XAI)</sub>
+<sub>[Case Study](https://omkadam01.github.io/Omkadam01/projects/gi-vision-xai.html) · [Code](https://github.com/Omkadam01/GI-Vision-XAI)</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Omkadam01/VeriNexxa-AI"><img src="https://raw.githubusercontent.com/Omkadam01/VeriNexxa-AI/main/docs/demo-thumbnail.png" alt="VeriNexxa AI preview" width="100%"/></a><br/><strong><a href="https://github.com/Omkadam01/VeriNexxa-AI">VeriNexxa AI</a></strong><br/>
+<a href="https://omkadam01.github.io/Omkadam01/projects/verinexxa-ai.html"><img src="./assets/projects/verinexxa-ai/cover.png" alt="VeriNexxa AI preview" width="100%"/></a><br/><strong><a href="https://omkadam01.github.io/Omkadam01/projects/verinexxa-ai.html">VeriNexxa AI</a></strong><br/>
 <sub><code>71 tests · 28.4 ms P95 · 4 langs</code></sub><br/>Explainable, human-in-the-loop healthcare payment integrity workspace for claims edits, cross-claim pattern detection, and temporal policy intelligence.<br/>
-<sub>Python · pandas · NumPy · Pydantic · SQLite WAL</sub><br/>
-<sub>[Code](https://github.com/Omkadam01/VeriNexxa-AI) · [Live Demo](https://verinexxa-ai.onrender.com/) · [Video](https://github.com/Omkadam01/VeriNexxa-AI/releases/download/v1.0.0/VeriNexxa-AI-v1.0.0-Demo.mp4) · [Report](https://github.com/Omkadam01/VeriNexxa-AI/blob/main/docs/ARCHITECTURE.md)</sub>
+<sub>[Case Study](https://omkadam01.github.io/Omkadam01/projects/verinexxa-ai.html) · [Code](https://github.com/Omkadam01/VeriNexxa-AI) · [Live Demo](https://verinexxa-ai.onrender.com/)</sub>
 </td>
 <td width="50%" valign="top">
-<strong><a href="https://github.com/Omkadam01/AI-Restoration-Studio">AI Restoration Studio</a></strong><br/>
+<a href="https://omkadam01.github.io/Omkadam01/projects/ai-restoration-studio.html"><img src="./assets/projects/ai-restoration-studio/cover.png" alt="AI Restoration Studio preview" width="100%"/></a><br/><strong><a href="https://omkadam01.github.io/Omkadam01/projects/ai-restoration-studio.html">AI Restoration Studio</a></strong><br/>
 <sub><code>9 models · 4,158 paired SEM imgs</code></sub><br/>Two-stage grayscale microscopy and semiconductor image restoration pipeline (Restormer → EDSR ×2) with 9 model benchmarks and a PyQt6 desktop app.<br/>
-<sub>Python · PyTorch · Restormer · EDSR · PyQt6</sub><br/>
-<sub>[Code](https://github.com/Omkadam01/AI-Restoration-Studio) · [Report](https://github.com/Omkadam01/AI-Restoration-Studio/blob/main/Dataset/Report/README.md)</sub>
+<sub>[Case Study](https://omkadam01.github.io/Omkadam01/projects/ai-restoration-studio.html) · [Code](https://github.com/Omkadam01/AI-Restoration-Studio)</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<strong><a href="https://github.com/Omkadam01/Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection">HYPERLUMA</a></strong> · <em>SMART Lab / collab</em><br/>
-<sub><code>6 classes · HSI + XAI · Win/Pi</code></sub><br/>SMART Lab collaborative prototype combining hyperspectral imaging, soft-voting vision ensembles, and Grad-CAM for retinal fundus research.<br/>
-<sub>Python · PyTorch · Swin · EfficientNetV2 · Grad-CAM</sub><br/>
-<sub>[Code](https://github.com/Omkadam01/Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection)</sub>
+<a href="https://omkadam01.github.io/Omkadam01/projects/fasalbima-sathi.html"><img src="./assets/projects/fasalbima-sathi/cover.png" alt="FasalBima Sathi preview" width="100%"/></a><br/><strong><a href="https://omkadam01.github.io/Omkadam01/projects/fasalbima-sathi.html">FasalBima Sathi</a></strong><br/>
+<sub><code>EN/MR/HI · RAG + Decimal HITL</code></sub><br/>Source-grounded PMFBY crop insurance assistant in English, Marathi, and Hindi with deterministic Decimal estimates and offline claim checklists.<br/>
+<sub>[Case Study](https://omkadam01.github.io/Omkadam01/projects/fasalbima-sathi.html) · [Code](https://github.com/Omkadam01/FasalBima-Sathi) · [Live Demo](https://fasalbima-sathi.onrender.com/)</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Omkadam01/FasalBima-Sathi"><img src="https://raw.githubusercontent.com/Omkadam01/FasalBima-Sathi/main/docs/images/day11-english.jpg" alt="FasalBima Sathi preview" width="100%"/></a><br/><strong><a href="https://github.com/Omkadam01/FasalBima-Sathi">FasalBima Sathi</a></strong><br/>
-<sub><code>EN/MR/HI · RAG + Decimal HITL</code></sub><br/>Source-grounded PMFBY crop insurance assistant in English, Marathi, and Hindi with deterministic Decimal estimates and offline claim checklists.<br/>
-<sub>Python · FastAPI · LangGraph · Chroma · Streamlit</sub><br/>
-<sub>[Code](https://github.com/Omkadam01/FasalBima-Sathi) · [Live Demo](https://fasalbima-sathi.onrender.com/) · [Video](https://github.com/Omkadam01/FasalBima-Sathi/blob/main/docs/demo.mp4) · [Report](https://github.com/Omkadam01/FasalBima-Sathi/blob/main/docs/TECHNICAL_REPORT.md)</sub>
+<a href="https://omkadam01.github.io/Omkadam01/projects/hyperluma.html"><img src="./assets/projects/hyperluma/cover.png" alt="HYPERLUMA preview" width="100%"/></a><br/><strong><a href="https://omkadam01.github.io/Omkadam01/projects/hyperluma.html">HYPERLUMA</a></strong> · <em>SMART Lab collab</em><br/>
+<sub><code>6 classes · HSI + XAI · Win/Pi</code></sub><br/>SMART Lab collaborative prototype combining hyperspectral imaging, soft-voting vision ensembles, and Grad-CAM for retinal fundus research.<br/>
+<sub>[Case Study](https://omkadam01.github.io/Omkadam01/projects/hyperluma.html) · [Code](https://github.com/Omkadam01/Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection)</sub>
 </td>
 </tr>
 </table>
 
 ---
 
-## Research Capability Atlas
+## Milestones
 
-<div align="center">
-  <img src="./assets/generated/research-atlas.svg" alt="Research Capability Atlas mapping 26 public repositories across 7 domains" width="100%"/>
-</div>
+| Date | Milestone | Context |
+| :--- | :--- | :--- |
+| Dec 2026 | **First Place — TiH Physical AI i-Hack** | E-Summit 2026, IIT Bombay (Team Technovexxa) |
+| Jul–Aug 2026 | **AWS re/Start Program** | Cloud Foundations & Practical Engineering Training |
+| 2026 | **Research Paper Presentation — SIESM-2026** | Academic Research Conference |
+| 2025–26 | **Project Presentation — ANVESHAN West Zone** | ANVESHAN 2025–26 Student Research Convention |
+| 2026 | **Exhibitor — Bharat Bodhan AI Conclave** | AI Exhibition & Live Demonstration |
+| Apr 2026 | **Research Involvement — SMART Lab** | Sanjivani Multidisciplinary AI Research & Technology Lab (Ongoing) |
+| Jan 2026 | **First Runner-Up — Ignite Startup Pitching Competition** | Entrepreneurship & Innovation Showcase |
+| Verified | **AWS Certified Cloud Practitioner** | Amazon Web Services |
 
-Browse all **26 public project repositories** (17 original · 9 collaborative forks). Expand any domain below, or explore connections visually inside **[OM — Research Universe](https://omkadam01.github.io/Omkadam01/)**.
+---
+
+## Complete Repository Index
+
+Browse all **26 public project repositories** (17 original · 9 collaborative forks). Expand a domain below or explore visually in the **[interactive portfolio](https://omkadam01.github.io/Omkadam01/)**.
 
 <details>
 <summary><strong>Industrial AI & MLOps</strong> · 2 projects</summary>
@@ -158,7 +157,7 @@ Browse all **26 public project repositories** (17 original · 9 collaborative fo
 </details>
 
 <details>
-<summary><strong>Additional public work · Secondary account (<code>omkadam78</code>)</strong></summary>
+<summary><strong>Secondary archive (<code>omkadam78</code>)</strong></summary>
 
 - [Bladder-cancer-project](https://github.com/omkadam78/Bladder-cancer-project) — Medical ML exploration notebook on secondary account.
 - [employee-attrition-analytics-platform](https://github.com/omkadam78/employee-attrition-analytics-platform) — End-to-end workforce attrition analytics suite (paired with preparation, prediction, and segmentation repos).
@@ -168,45 +167,26 @@ Browse all **26 public project repositories** (17 original · 9 collaborative fo
 
 ---
 
-## Milestones
+<details>
+<summary><strong>Contribution Observatory</strong> · 134 contributions · 25 active days · 56 stars</summary>
 
-<div align="center">
-  <img src="./assets/generated/achievement-timeline.svg" alt="Verified Milestones Timeline for Om Kadam" width="100%"/>
-</div>
+<br/>
 
-| Date | Milestone | Context |
-| :--- | :--- | :--- |
-| 2026 | **First Place — TiH Physical AI i-Hack** | E-Summit 2026, IIT Bombay (Team Technovexxa) |
-| 2026 | **Research Paper Presentation — SIESM-2026** | Academic Research Conference |
-| 2025–26 | **Project Presentation — ANVESHAN West Zone** | ANVESHAN 2025–26 Student Research Convention |
-| 2026 | **Exhibitor — Bharat Bodhan AI Conclave** | AI Exhibition & Demonstration |
-| Verified | **AWS Certified Cloud Practitioner** | Amazon Web Services |
-| Verified | **First Runner-Up — Ignite Startup Pitching Competition** | Entrepreneurship & Innovation Showcase |
-| Ongoing | **Research Involvement — SMART Lab** | Sanjivani Multidisciplinary AI Research & Technology Lab |
+<img src="./assets/generated/contribution-spectrum.svg" alt="12-month GitHub contribution spectrum" width="100%"/>
 
----
+<sub>Synced via GitHub GraphQL · Zero external proxy badges.</sub>
 
-## Contribution Observatory
-
-<div align="center">
-  <img src="./assets/generated/contribution-spectrum.svg" alt="12-month GitHub contribution spectrum: 134 contributions across 25 active days" width="100%"/>
-</div>
-
-<sub>Synced from GitHub GraphQL (`134` contributions · `25` active days · `56` public stars · `26` project repositories). Zero external stats proxies.</sub>
-
----
-
-## Beyond Code
-
-**Quantum Computing** · **Aerospace** · **World Affairs & Economics** · **Human Well-Being & Social Impact** · **Nature & Cinema**
-
-<sub>*“Science is a way of trying not to fool yourself.”* — Exploring complex systems with curiosity, precision, and perspective.</sub>
+</details>
 
 ---
 
 <div align="center">
 
-**[Interactive Research Universe](https://omkadam01.github.io/Omkadam01/)** · **[GitHub Profile](https://github.com/Omkadam01)** · **[All Repositories](https://github.com/Omkadam01?tab=repositories)** · **[Secondary Archive](https://github.com/omkadam78)**
+<sub>**Beyond Code:** Quantum Computing · Aerospace · World Affairs &amp; Economics · Human Well-Being · Nature &amp; Cinema</sub>
+
+<br/><br/>
+
+**[Portfolio](https://omkadam01.github.io/Omkadam01/)** · **[GitHub](https://github.com/Omkadam01)** · **[All Repositories](https://github.com/Omkadam01?tab=repositories)** · **[Secondary Archive](https://github.com/omkadam78)**
 
 <sub>Kopargaon, Maharashtra, India · Automatically synchronized via GitHub Actions</sub>
 

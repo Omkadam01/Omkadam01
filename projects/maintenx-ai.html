@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="MaintenX AI — Case study by Om Kadam." />
+  <title>MaintenX AI — Case Study | Om Kadam</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/branding/ok-monogram.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../src/styles.css" />
+  <style>:root { --gold: #E0A85C; }</style>
+  <script>(function(){try{var t=localStorage.getItem('om_theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+</head>
+<body>
+  <header class="site-nav is-scrolled">
+    <div class="wrap nav-inner">
+      <a class="nav-brand" href="../index.html">Om <em>Kadam</em></a>
+      <nav class="nav-links" aria-label="Case study navigation">
+        <a href="../index.html#work">All Work</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#archive">Archive</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" id="btn-theme" class="nav-btn">Light</button>
+        <a href="https://github.com/Omkadam01/MaintenX-AI" class="nav-btn" target="_blank" rel="noopener noreferrer">Repo ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="case-hero">
+      <a href="../index.html#work" class="case-back">← Back to Selected Work</a>
+      <p class="band-eyebrow">Industrial AI · Predictive Maintenance & MLOps</p>
+      <h1>MaintenX AI</h1>
+      <p class="lead">Industrial asset intelligence platform featuring remaining useful life (RUL) forecasting, split-conformal uncertainty, KS/PSI drift monitoring, SHAP explainability, and reproducible MLflow/DVC pipelines.</p>
+      <div class="hero-actions"><a href="https://github.com/Omkadam01/MaintenX-AI" class="btn-primary" target="_blank" rel="noopener noreferrer">Source Code ↗</a> <a href="https://maintenx-ai.onrender.com/" class="btn-link" target="_blank" rel="noopener noreferrer">Live Demo</a> <a href="https://github.com/Omkadam01/MaintenX-AI/releases/download/v2.1.0/MaintenX-AI-Cinematic-Demo.mp4" class="btn-link" target="_blank" rel="noopener noreferrer">Demo Video (MP4)</a> <a href="https://github.com/Omkadam01/MaintenX-AI/blob/main/docs/MaintenX-AI-Technical-Report.pdf" class="btn-link" target="_blank" rel="noopener noreferrer">Technical Report (PDF)</a></div>
+      <div class="case-meta-strip">
+        <div><span>ROLE</span>Creator & Sole Developer</div>
+        <div><span>STATUS</span>Release v2.1.0</div>
+        <div><span>STACK</span>Python · XGBoost · FastAPI · React · TypeScript · MLflow · DVC · SHAP · Docker</div>
+      </div>
+      <div class="case-cover">
+        <img src="../assets/projects/maintenx-ai/cover.png" alt="MaintenX AI cover" />
+      </div>
+    </section>
+
+    <section class="case-grid">
+      <div>
+        <h2>Overview</h2>
+        <p>MaintenX AI turns multi-sensor degradation sequences into transparent maintenance decisions. It pairs a fast, vectorized NumPy feature pipeline with served XGBoost models, conformal prediction intervals, and a 12-workflow React + TypeScript interface.</p>
+      </div>
+      <div>
+        <h2>Problem &amp; Motivation</h2>
+        <p>Predictive maintenance demos frequently ignore temporal leakage, model uncertainty, and drift detection. MaintenX AI addresses these gaps with strict chronology validation, engine-grouped 3-way splits (70/15/15, zero overlap), and operational monitoring.</p>
+      </div>
+    </section>
+
+    <section class="case-grid">
+      <div>
+        <h2>Architecture &amp; Engineering</h2>
+        <ul><li>Causal vectorized NumPy feature engineering (153 features, zero future leakage) delivering 18.52× speedup (272.56 ms → 14.71 ms).</li><li>Active served champion fd001-xgboost-v2.0.0 with offline GRU/CNN1D sequence benchmarks trained on Kaggle T4 GPU.</li><li>Split-conformal 90% uncertainty intervals (±31.53 cyc XGBoost, ±25.06 cyc GRU with 92% test coverage).</li><li>MLflow 3.19 tracking/registry/rollback, reproducible DVC pipeline, SHAP TreeExplainer, and Bonferroni-calibrated KS/PSI drift alerts.</li><li>FastAPI backend + Prometheus /metrics + read-only public demo lockdown (HTTP 403 on mutations, 90 RPM limiter).</li></ul>
+      </div>
+      <div>
+        <h2>Verified Results</h2>
+        <ul>
+          <li><strong>Served XGBoost (fd001-xgboost-v2.0.0):</strong> 15.83 historical test RMSE (cap 125) / 17.07 uncapped · 15.09 Sel-Val RMSE.</li>
+          <li><strong>Offline GRU research leader:</strong> 14.08 test RMSE (cap 125) / 15.23 uncapped.</li>
+          <li><strong>Failure risk classifier (≤30 cyc):</strong> 0.988 test ROC-AUC, 0.870 F1.</li>
+          <li><strong>Serving latency:</strong> 31.70 ms median / 44.55 ms P95 local HTTP inference.</li>
+        </ul>
+      </div>
+    </section>
+
+    
+
+    <section class="band" style="border-bottom:1px solid var(--line)">
+      <p class="band-eyebrow">Authentic Artifacts</p>
+      <h2 class="band-title" style="font-size:clamp(1.8rem,3vw,2.6rem)">Evidence &amp; <em>Visuals.</em></h2>
+      <div class="case-gallery"><figure><img src="../assets/projects/maintenx-ai/trajectories.png" alt="NASA C-MAPSS FD001 sensor degradation trajectories" loading="lazy"/><figcaption>NASA C-MAPSS FD001 sensor degradation trajectories</figcaption></figure><figure><img src="../assets/projects/maintenx-ai/diagnostics.png" alt="Champion model residual & prediction diagnostics" loading="lazy"/><figcaption>Champion model residual & prediction diagnostics</figcaption></figure><figure><img src="../assets/projects/maintenx-ai/comparison.png" alt="Model comparison across baselines, XGBoost, and deep sequence models" loading="lazy"/><figcaption>Model comparison across baselines, XGBoost, and deep sequence models</figcaption></figure><figure><img src="../assets/projects/maintenx-ai/cover-raw.png" alt="MaintenX AI cinematic product thumbnail" loading="lazy"/><figcaption>MaintenX AI cinematic product thumbnail</figcaption></figure></div>
+      <div class="case-limit">
+        <strong>Scientific Scope &amp; Limitations:</strong> Trained and evaluated exclusively on simulated NASA C-MAPSS FD001 turbofan degradation data. Not a certified industrial control system. Official FD001 test metrics are historical benchmark comparisons, not a newly unseen blind holdout.
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-meta" style="margin-top:0;border-top:0">
+      <a href="../index.html#work" class="btn-link">← Return to Portfolio</a>
+      <span>Om Kadam · Sanjivani University · SMART Lab</span>
+    </div>
+  </footer>
+
+  <script>
+    const btn=document.getElementById('btn-theme');
+    btn.textContent=document.documentElement.getAttribute('data-theme')==='dark'?'Light':'Dark';
+    btn.addEventListener('click',()=>{
+      const n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
+      document.documentElement.setAttribute('data-theme',n);
+      try{localStorage.setItem('om_theme',n);}catch(e){}
+      btn.textContent=n==='dark'?'Light':'Dark';
+    });
+    
+  </script>
+</body>
+</html>

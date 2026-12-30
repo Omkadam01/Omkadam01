@@ -1,12 +1,14 @@
 <!doctype html>
-<html lang="en" data-theme="dark" data-mode="explorer">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="OM — Research Universe: Interactive portfolio and project constellation of Om Kadam across AI, computer vision, hyperspectral imaging, MLOps, and scientific engineering." />
-  <meta name="theme-color" content="#080E19" />
-  <title>OM — Research Universe | Om Kadam</title>
+  <meta name="description" content="Om Kadam — The Architecture of Curiosity. Exploring intelligence, scientific imaging, explainable AI, mechatronics, and human-centered systems." />
+  <title>Om Kadam — The Architecture of Curiosity</title>
   <link rel="icon" type="image/svg+xml" href="./assets/branding/ok-monogram.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./src/styles.css" />
   <script>
     (function(){
@@ -19,252 +21,143 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
-  <canvas id="signal-bg" aria-hidden="true"></canvas>
 
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="OM — Research Universe home">
-        <img src="./assets/branding/ok-monogram.svg" width="32" height="32" alt="" />
-        <span class="brand-text">
-          <strong>Om Kadam</strong>
-          <span>Research Universe</span>
-        </span>
-      </a>
-
-      <nav class="main-nav" aria-label="Primary navigation">
-        <a href="#constellation">Constellation</a>
-        <a href="#atlas">Atlas</a>
-        <a href="#observatory">Activity</a>
-        <a href="#timeline">Milestones</a>
-        <a href="#beyond">Beyond</a>
+  <header class="site-nav" id="site-nav">
+    <div class="wrap nav-inner">
+      <a class="nav-brand" href="#top">Om <em>Kadam</em></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#work">Selected Work</a>
+        <a href="#about">About</a>
+        <a href="#beyond">Curiosity</a>
+        <a href="#archive">Archive</a>
       </nav>
-
-      <div class="header-actions">
-        <div class="mode-switch" role="group" aria-label="Presentation mode">
-          <button type="button" id="mode-explorer" class="mode-btn is-active" aria-pressed="true">Explorer</button>
-          <button type="button" id="mode-recruiter" class="mode-btn" aria-pressed="false">Recruiter</button>
-        </div>
-        <button type="button" id="btn-palette" class="icon-btn" aria-label="Open command palette (Ctrl+K)" title="Command Palette (Ctrl+K)">
-          <span class="kbd-hint">⌘K</span>
-        </button>
-        <button type="button" id="btn-terminal" class="icon-btn" aria-label="Open terminal interface" title="Terminal (~)">
-          <span>&gt;_</span>
-        </button>
-        <button type="button" id="btn-theme" class="icon-btn" aria-label="Toggle light and dark theme" title="Toggle theme">
-          <span id="theme-icon" aria-hidden="true">☀</span>
-        </button>
+      <div class="nav-actions">
+        <button type="button" id="btn-theme" class="nav-btn" aria-label="Toggle light and dark theme">Light</button>
+        <a href="https://github.com/Omkadam01" class="nav-btn" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </div>
     </div>
   </header>
 
   <main id="main">
-    <!-- Hero -->
-    <section id="top" class="hero wrap">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="pulse-dot"></span> SANJIVANI UNIVERSITY · SMART LAB · KOPARGAON, INDIA</p>
-        <h1>Beyond the <span class="spectral-text">Visible.</span></h1>
-        <p class="hero-lead" id="hero-intro">
-          I study how machines perceive, reason about, and act on the physical world — from decoding spectral signatures invisible to the naked eye to building reliable predictive and decision-support systems.
+    <!-- Full-Viewport Cinematic Hero (ZERO statistic cards above the fold) -->
+    <section id="top" class="hero">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="wrap hero-content">
+        <p class="hero-kicker">The Architecture of Curiosity</p>
+        <h1>Om <em>Kadam</em></h1>
+        <p class="hero-statement">
+          Exploring intelligence. Engineering possibilities. Emerging AI researcher and engineer working across computer vision, predictive systems, scientific imaging, and human-centered software.
         </p>
-        <div class="hero-cta">
-          <a href="#constellation" class="btn btn-primary">Explore Constellation</a>
-          <a href="https://github.com/Omkadam01" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
-          <button type="button" class="btn btn-ghost" id="btn-hero-palette">Search projects <kbd>⌘K</kbd></button>
+        <div class="hero-actions">
+          <a href="#work" class="btn-primary">Explore selected work →</a>
+          <a href="https://github.com/Omkadam01" class="btn-link" target="_blank" rel="noopener noreferrer">View GitHub profile</a>
         </div>
       </div>
-
-      <div class="hero-metrics" id="hero-metrics" aria-label="Verified profile telemetry">
-        <div class="metric-card"><span class="metric-label">PROJECT REPOS</span><strong id="m-repos">26</strong></div>
-        <div class="metric-card"><span class="metric-label">RESEARCH DOMAINS</span><strong id="m-domains">7</strong></div>
-        <div class="metric-card"><span class="metric-label">CONTRIBUTIONS</span><strong id="m-contribs">134</strong></div>
-        <div class="metric-card"><span class="metric-label">PUBLIC STARS</span><strong id="m-stars">56</strong></div>
-      </div>
+      <div class="hero-scroll" aria-hidden="true">SCROLL ↓</div>
     </section>
 
-    <!-- Recruiter Executive Brief (shown prominently in Recruiter Mode) -->
-    <section id="recruiter-brief" class="wrap recruiter-brief" aria-labelledby="recruiter-heading">
-      <div class="section-head">
-        <div>
-          <p class="section-eyebrow">EXECUTIVE BRIEF</p>
-          <h2 id="recruiter-heading">Snapshot for Research &amp; Engineering Teams</h2>
-        </div>
-        <button type="button" class="btn btn-secondary" id="btn-back-explorer">Switch to Explorer View</button>
-      </div>
-      <div class="brief-grid" id="brief-grid"></div>
-    </section>
-
-    <!-- Flagship Spotlight -->
-    <section id="flagships" class="wrap section">
-      <div class="section-head">
-        <div>
-          <p class="section-eyebrow">SELECTED WORK</p>
-          <h2>Flagship Research &amp; Engineering</h2>
-        </div>
-        <p class="section-sub">Six prioritized systems with verified benchmarks, explicit scientific limits, and open source evidence.</p>
-      </div>
-      <div class="flagship-grid" id="flagship-grid"></div>
-    </section>
-
-    <!-- Interactive Constellation & Project Explorer -->
-    <section id="constellation" class="wrap section">
-      <div class="section-head">
-        <div>
-          <p class="section-eyebrow">INTERACTIVE UNIVERSE</p>
-          <h2>Project Constellation</h2>
-        </div>
-        <div class="view-toggle" role="group" aria-label="Project layout">
-          <button type="button" id="view-graph" class="seg-btn is-active" aria-pressed="true">Constellation</button>
-          <button type="button" id="view-grid" class="seg-btn" aria-pressed="false">Grid</button>
-        </div>
-      </div>
-
-      <div class="controls-bar">
-        <div class="search-wrap">
-          <label for="project-search" class="sr-only">Search projects</label>
-          <input id="project-search" type="search" placeholder="Search 26 repositories, methods, or domains…" autocomplete="off" />
-        </div>
-        <div class="filter-selects">
-          <label for="filter-lang" class="sr-only">Filter by language</label>
-          <select id="filter-lang"><option value="all">All languages</option></select>
-          <label for="filter-type" class="sr-only">Filter by repository type</label>
-          <select id="filter-type">
-            <option value="all">All repos</option>
-            <option value="original">Original only</option>
-            <option value="fork">Collaborative forks</option>
-            <option value="flagship">Flagship only</option>
-          </select>
-          <button type="button" id="filter-reset" class="btn btn-ghost btn-sm">Reset</button>
-        </div>
-      </div>
-
-      <div class="domain-chips" id="domain-chips" role="group" aria-label="Filter by research domain"></div>
-
-      <p class="results-status" id="results-status" role="status" aria-live="polite"></p>
-
-      <!-- Constellation Canvas Panel -->
-      <div id="constellation-stage" class="constellation-stage">
-        <canvas id="constellation-canvas" aria-label="Interactive constellation graph of Om Kadam's repositories"></canvas>
-        <div class="constellation-tooltip" id="constellation-tooltip" hidden></div>
-        <p class="stage-hint">Hover to trace related work · Click any node to open the full research brief</p>
-      </div>
-
-      <!-- Accessible Grid Fallback / Alternate View -->
-      <div id="project-grid" class="project-grid" hidden></div>
-
-      <noscript>
-        <p class="noscript-note">JavaScript is disabled. Browse all repositories directly on <a href="https://github.com/Omkadam01?tab=repositories">GitHub</a>.</p>
-      </noscript>
-    </section>
-
-    <!-- Research Atlas -->
-    <section id="atlas" class="wrap section">
-      <div class="section-head">
-        <div>
-          <p class="section-eyebrow">TECHNICAL DOMAINS</p>
-          <h2>Research Atlas</h2>
-        </div>
-        <p class="section-sub">Mapped strictly to real repositories — no arbitrary percentage skill bars.</p>
-      </div>
-      <div class="atlas-grid" id="atlas-grid"></div>
-    </section>
-
-    <!-- Contribution Observatory -->
-    <section id="observatory" class="wrap section">
-      <div class="section-head">
-        <div>
-          <p class="section-eyebrow">REAL GITHUB TELEMETRY</p>
-          <h2>Contribution Observatory</h2>
-        </div>
-        <p class="section-sub">Synced from GitHub GraphQL contributionCalendar · Zero external proxy badges.</p>
-      </div>
-      <div class="observatory-panel">
-        <div class="obs-header">
+    <!-- Flagship Product Showcases (Alternating Editorial Rows) -->
+    <section id="work" class="band">
+      <div class="wrap">
+        <div class="band-head">
           <div>
-            <strong id="obs-total">134 contributions</strong>
-            <span id="obs-sub">across 25 active days · peak day recorded automatically</span>
+            <p class="band-eyebrow">Selected Work · 01–06</p>
+            <h2 class="band-title">Built with rigor.<br/><em>Shown with evidence.</em></h2>
           </div>
-          <span class="obs-badge">Live JSON Source</span>
+          <p class="band-intro">Each flagship project includes its own dedicated case study, authentic application captures or evaluation plots, architecture notes, and honest scientific boundaries.</p>
         </div>
-        <div class="heatmap-scroll">
-          <div id="heatmap-grid" class="heatmap-grid" role="img" aria-label="52-week GitHub contribution heatmap"></div>
-        </div>
-        <div class="monthly-bars" id="monthly-bars" aria-label="Monthly contribution breakdown"></div>
+        <div class="showcase-list" id="showcase-list"></div>
       </div>
     </section>
 
-    <!-- Journey Through Time -->
-    <section id="timeline" class="wrap section">
-      <div class="section-head">
-        <div>
-          <p class="section-eyebrow">VERIFIED MILESTONES</p>
-          <h2>Journey Through Time</h2>
+    <!-- The Person Behind the Work -->
+    <section id="about" class="band">
+      <div class="wrap">
+        <div class="band-head">
+          <div>
+            <p class="band-eyebrow">The Person Behind the Work</p>
+            <h2 class="band-title">From machines to <em>intelligence.</em></h2>
+          </div>
         </div>
-        <p class="section-sub">Recognitions, certifications, research presentations, and ongoing lab work.</p>
+        <div class="about-grid">
+          <div class="about-prose">
+            <p>
+              My path began with a <strong>Diploma in Mechatronics</strong> — learning how sensors, actuators, and control loops meet physical reality. Today I am pursuing a <strong>B.Tech in Artificial Intelligence &amp; Data Science</strong> at Sanjivani University (expected June 2027), asking how machine intelligence can stay explainable, grounded, and genuinely useful.
+            </p>
+            <p>
+              Since <strong>April 2026</strong>, I have contributed to interdisciplinary computer vision and spectral imaging research at <strong>SMART Lab</strong>, alongside building independent platforms for industrial reliability, healthcare claims integrity, and multilingual public guidance.
+            </p>
+            <p>
+              Outside engineering, I follow quantum computing, aerospace, economics, world affairs, nature, and cinema — disciplines that keep reminding me that technology matters only in proportion to the human lives it serves.
+            </p>
+          </div>
+          <div class="arc-list" id="milestones-list" aria-label="Verified achievements and milestones"></div>
+        </div>
       </div>
-      <ol class="timeline-list" id="timeline-list"></ol>
     </section>
 
-    <!-- Beyond Code -->
-    <section id="beyond" class="wrap section">
-      <div class="section-head">
-        <div>
-          <p class="section-eyebrow">BROADER CURIOSITY</p>
-          <h2>Beyond Code</h2>
+    <!-- Broader Curiosity -->
+    <section id="beyond" class="band">
+      <div class="wrap">
+        <div class="band-head">
+          <div>
+            <p class="band-eyebrow">Beyond Code</p>
+            <h2 class="band-title">A wider <em>horizon.</em></h2>
+          </div>
         </div>
-        <p class="section-sub">Ideas and disciplines that shape how I think about technology and people.</p>
+        <div class="beyond-strip" id="beyond-strip"></div>
       </div>
-      <div class="beyond-grid" id="beyond-grid"></div>
+    </section>
+
+    <!-- Complete Repository Archive (Quiet, clean, searchable + optional Constellation) -->
+    <section id="archive" class="band">
+      <div class="wrap">
+        <div class="band-head">
+          <div>
+            <p class="band-eyebrow">Complete Index</p>
+            <h2 class="band-title">Repository <em>Archive.</em></h2>
+          </div>
+          <button type="button" id="toggle-constellation" class="nav-btn">Open Constellation Map</button>
+        </div>
+
+        <div class="archive-controls">
+          <label for="archive-search" class="sr-only">Search repositories</label>
+          <input id="archive-search" class="archive-search" type="search" placeholder="Search repositories, domains, or methods…" autocomplete="off" />
+          <label for="archive-lang" class="sr-only">Filter by language</label>
+          <select id="archive-lang" class="archive-select"><option value="all">All languages</option></select>
+          <button type="button" id="archive-reset" class="nav-btn">Reset</button>
+        </div>
+
+        <div class="chip-row" id="domain-chips" role="group" aria-label="Filter by domain"></div>
+        <p class="archive-status" id="archive-status" role="status"></p>
+
+        <div id="constellation-box" class="constellation-box" hidden>
+          <canvas id="constellation-canvas"></canvas>
+          <div id="constellation-tip" class="constellation-tip" hidden></div>
+        </div>
+
+        <div class="archive-list" id="archive-list"></div>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <div>
-        <strong>Om Kiran Kadam</strong>
-        <p>B.Tech AI &amp; Data Science · Sanjivani University · Kopargaon, Maharashtra, India</p>
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-sign">Om <em>Kadam</em></div>
+        <div class="footer-links">
+          <a href="https://github.com/Omkadam01" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://github.com/Omkadam01?tab=repositories" target="_blank" rel="noopener noreferrer">All Repositories</a>
+          <a href="https://github.com/omkadam78" target="_blank" rel="noopener noreferrer">Secondary Archive</a>
+        </div>
       </div>
-      <div class="footer-links">
-        <a href="https://github.com/Omkadam01" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://github.com/Omkadam01?tab=repositories" target="_blank" rel="noopener noreferrer">All Repos</a>
-        <a href="https://github.com/omkadam78" target="_blank" rel="noopener noreferrer">Secondary Archive</a>
+      <div class="footer-meta">
+        <span>Kopargaon, Maharashtra, India · Sanjivani University · SMART Lab</span>
+        <span id="footer-telemetry">26 public project repos · 134 contributions · 56 stars</span>
       </div>
     </div>
   </footer>
-
-  <!-- Project Deep Dive Modal -->
-  <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
-    <div class="modal-backdrop" data-close="project-modal"></div>
-    <div class="modal-dialog">
-      <button type="button" class="modal-close" data-close="project-modal" aria-label="Close project details">×</button>
-      <div id="modal-body"></div>
-    </div>
-  </div>
-
-  <!-- Command Palette -->
-  <div id="palette-modal" class="modal" role="dialog" aria-modal="true" aria-label="Command palette" hidden>
-    <div class="modal-backdrop" data-close="palette-modal"></div>
-    <div class="palette-dialog">
-      <input id="palette-input" type="search" placeholder="Jump to project, domain, section, or command…" autocomplete="off" />
-      <ul id="palette-results" class="palette-results" role="listbox"></ul>
-      <div class="palette-foot"><span>↑↓ Navigate</span><span>↵ Open</span><span>ESC Close</span></div>
-    </div>
-  </div>
-
-  <!-- Terminal Drawer -->
-  <div id="terminal-modal" class="modal" role="dialog" aria-modal="true" aria-label="Interactive command terminal" hidden>
-    <div class="modal-backdrop" data-close="terminal-modal"></div>
-    <div class="terminal-dialog">
-      <div class="terminal-bar">
-        <span>om@research-universe ~</span>
-        <button type="button" class="modal-close" data-close="terminal-modal" aria-label="Close terminal">×</button>
-      </div>
-      <div id="terminal-output" class="terminal-output" aria-live="polite"></div>
-      <form id="terminal-form" class="terminal-form">
-        <span class="prompt">$</span>
-        <input id="terminal-input" type="text" placeholder="Type 'help' for commands…" autocomplete="off" spellcheck="false" />
-      </form>
-    </div>
-  </div>
 
   <script type="module" src="./src/app.js"></script>
 </body>
