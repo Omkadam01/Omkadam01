@@ -2,6 +2,8 @@
 
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 let activeSlot = null;
+// Sound is preferred by default; respect an explicit mute choice across teasers.
+let preferSound = true;
 
 const state = {
   catalog: null,
@@ -76,7 +78,6 @@ function buildMediaSlot(p) {
   }
 
   const video = el("video", {
-    muted: "",
     playsinline: "",
     preload: "none",
     poster,
@@ -106,7 +107,8 @@ function buildMediaSlot(p) {
   const fullLink = p.videoUrl ? el("a", { href: p.videoUrl, target: "_blank", rel: "noopener noreferrer", class: "v-full", text: "Full Demo ↗", title: "Watch full demonstration" }) : null;
 
   setIcon(playBtn, "play", "Play preview");
-  setIcon(muteBtn, "muted", "Unmute preview");
+  video.muted = !preferSound;
+  setIcon(muteBtn, video.muted ? "muted" : "unmuted", video.muted ? "Unmute preview" : "Mute preview");
   setIcon(fsBtn, "expand", "Enter fullscreen");
 
   const controls = el("div", { class: "v-controls" }, [playBtn, muteBtn, seek, timeLbl, fsBtn, fullLink]);
@@ -115,8 +117,14 @@ function buildMediaSlot(p) {
 
   let manualMode = false;
   let endedState = false;
+  let playAttempt = 0;
 
-  function startPreview(manual = false) {
+  function syncMuteIcon() {
+    setIcon(muteBtn, video.muted ? "muted" : "unmuted", video.muted ? "Unmute preview" : "Mute preview");
+  }
+
+  async function startPreview(manual = false) {
+    const attempt = ++playAttempt;
     pauseActive(slot);
     ensureSource();
     if (endedState || video.ended) {
@@ -125,15 +133,30 @@ function buildMediaSlot(p) {
       hint.textContent = "▶ Hover / tap teaser";
     }
     activeSlot = slot;
-    video.muted = manual ? video.muted : true;
-    setIcon(muteBtn, video.muted ? "muted" : "unmuted", video.muted ? "Unmute preview" : "Mute preview");
+    video.muted = !preferSound;
+    syncMuteIcon();
     manualMode = manual;
     slot.classList.add(manual ? "is-manual" : "is-playing", "show-controls");
-    video.play().then(() => {
-      setIcon(playBtn, "pause", "Pause preview");
-    }).catch(() => {
+    const isCurrent = () => activeSlot === slot && playAttempt === attempt;
+    try {
+      try {
+        await video.play();
+      } catch (err) {
+        if (!isCurrent()) return;
+        // Audible autoplay may require a prior click/tap. Keep previews usable.
+        if (err.name !== "NotAllowedError" || video.muted) throw err;
+        video.muted = true;
+        syncMuteIcon();
+        await video.play();
+      }
+      if (isCurrent()) setIcon(playBtn, "pause", "Pause preview");
+    } catch (err) {
+      if (!isCurrent()) return;
       slot.classList.remove("is-playing", "is-manual", "show-controls");
-    });
+      manualMode = false;
+      activeSlot = null;
+      setIcon(playBtn, "play", "Play preview");
+    }
   }
 
   function stopPreview() {
@@ -154,7 +177,15 @@ function buildMediaSlot(p) {
   slot.addEventListener("click", (e) => {
     if (e.target.closest(".v-controls")) return;
     if (video.paused || endedState) startPreview(true);
-    else {
+    else if (video.muted && preferSound) {
+      // An explicit click can enable sound after a browser-blocked hover attempt.
+      video.muted = false;
+      syncMuteIcon();
+      video.play().catch(() => {
+        video.muted = true;
+        syncMuteIcon();
+      });
+    } else {
       video.pause();
       manualMode = false;
       setIcon(playBtn, "play", "Play preview");
@@ -200,9 +231,12 @@ function buildMediaSlot(p) {
   });
 
   muteBtn.addEventListener("click", () => {
-    video.muted = !video.muted;
-    setIcon(muteBtn, video.muted ? "muted" : "unmuted", video.muted ? "Unmute preview" : "Mute preview");
+    preferSound = video.muted;
+    video.muted = !preferSound;
+    syncMuteIcon();
   });
+
+  video.addEventListener("volumechange", syncMuteIcon);
 
   fsBtn.addEventListener("click", () => {
     if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
