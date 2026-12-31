@@ -90,6 +90,8 @@ h1, h2, h3, h4, p { margin: 0; }
 }
 .icon-btn:hover { border-color: var(--ink); }
 
+#work { scroll-margin-top: 58px; }
+
 /* Compact Exhibition Intro Strip (first flagship visible immediately) */
 .exhibition-head {
   padding: 1.65rem 0 1.25rem;

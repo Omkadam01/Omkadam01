@@ -73,7 +73,7 @@
       "readmeImageUrl": "./assets/projects/fasalbima-sathi/thumb-v51.png",
       "logoUrl": "./assets/projects/fasalbima-sathi/logo.svg",
       "posterUrl": "./assets/projects/fasalbima-sathi/thumb-v51.png",
-      "previewVideoUrl": "./assets/videos/fasalbima-sathi-preview.mp4",
+      "previewVideoUrl": "./assets/videos/fasalbima-sathi-preview.mp4?v=5.2",
       "logoDarkBg": false,
       "specialization": "Generative AI for Agricultural Insurance",
       "version": "v1.0.0",
@@ -132,7 +132,7 @@
       "readmeImageUrl": "./assets/projects/maintenx-ai/thumb-v51.png",
       "logoUrl": "./assets/projects/maintenx-ai/logo.svg",
       "posterUrl": "./assets/projects/maintenx-ai/thumb-v51.png",
-      "previewVideoUrl": "./assets/videos/maintenx-ai-preview.mp4",
+      "previewVideoUrl": "./assets/videos/maintenx-ai-preview.mp4?v=5.2",
       "logoDarkBg": true,
       "specialization": "Industrial Predictive Maintenance & MLOps",
       "version": "v2.1.0",
@@ -189,7 +189,7 @@
       "readmeImageUrl": "./assets/projects/verinexxa-ai/thumb-v51.png",
       "logoUrl": "./assets/projects/verinexxa-ai/logo.svg",
       "posterUrl": "./assets/projects/verinexxa-ai/thumb-v51.png",
-      "previewVideoUrl": "./assets/videos/verinexxa-ai-preview.mp4",
+      "previewVideoUrl": "./assets/videos/verinexxa-ai-preview.mp4?v=5.2",
       "logoDarkBg": false,
       "specialization": "Healthcare Payment Integrity & Intelligence",
       "version": "v1.0.0",
@@ -205,7 +205,7 @@
         "vision-healthcare",
         "trustworthy-xai"
       ],
-      "tier": "flagship",
+      "tier": "featured",
       "type": "Collaborative Prototype",
       "description": "SMART Lab collaborative prototype combining hyperspectral imaging, soft-voting vision ensembles, and Grad-CAM for retinal fundus research.",
       "highlights": [
@@ -260,7 +260,7 @@
       "secondaryDomains": [
         "spectral-imaging"
       ],
-      "tier": "flagship",
+      "tier": "featured",
       "type": "Research & Desktop App",
       "description": "Two-stage grayscale microscopy and semiconductor image restoration pipeline (Restormer → EDSR ×2) with 9 model benchmarks and a PyQt6 desktop app.",
       "highlights": [
@@ -356,11 +356,12 @@
       "readmeImageUrl": "./assets/projects/gi-vision-xai/thumb-v51.png",
       "logoUrl": "./assets/projects/gi-vision-xai/logo.png",
       "posterUrl": "./assets/projects/gi-vision-xai/thumb-v51.png",
-      "previewVideoUrl": "./assets/videos/gi-vision-xai-preview.mp4",
+      "previewVideoUrl": "./assets/videos/gi-vision-xai-preview.mp4?v=5.2",
       "logoDarkBg": false,
       "specialization": "Explainable AI for Gastrointestinal Imaging",
       "version": "v2.0.0",
-      "factualNote": "Medical imaging research (image-level split); not clinically validated diagnostic software."
+      "factualNote": "Medical imaging research (image-level split); not clinically validated diagnostic software.",
+      "captionsUrl": "./assets/videos/gi-vision-xai-preview.vtt?v=5.2"
     },
     {
       "id": "Axovrim-Toolkit-Inspector",
@@ -535,7 +536,7 @@
       "readmeImageUrl": "./assets/projects/documind-ai/thumb-v51.png",
       "caseStudyUrl": "./projects/documind-ai.html",
       "posterUrl": "./assets/projects/documind-ai/thumb-v51.png",
-      "previewVideoUrl": "./assets/videos/documind-ai-preview.mp4",
+      "previewVideoUrl": "./assets/videos/documind-ai-preview.mp4?v=5.2",
       "logoDarkBg": false,
       "specialization": "Intelligent Document Analysis & RAG",
       "version": "v3.0 RC (Live: v2.0)",
@@ -1155,8 +1156,6 @@
     "DocuMind-AI",
     "VeriNexxa-AI",
     "GI-Vision-XAI",
-    "FasalBima-Sathi",
-    "AI-Restoration-Studio",
-    "Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection"
+    "FasalBima-Sathi"
   ]
 }

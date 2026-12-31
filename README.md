@@ -57,18 +57,6 @@ My work spans **AI, scientific research, and intelligent systems**—from indust
 <sub><code>EN/MR/HI · RAG + Decimal HITL</code></sub><br/>A multilingual, source-grounded AI assistant that simplifies crop insurance for Indian farmers through intelligent PMFBY policy guidance, premium estimation, voice assistance and personalized claim preparation in English, Hindi and Marathi.<br/>
 <sub>[Live Application](https://fasalbima-sathi.onrender.com/) · [Watch Demo](https://drive.google.com/file/d/1vNWJ1aUgT-T9yF5BkM_MHyvMGO0--0x7/view) · [GitHub](https://github.com/Omkadam01/FasalBima-Sathi) · [Case Study](https://omkadam01.github.io/Omkadam01/projects/fasalbima-sathi.html)</sub>
 </td>
-<td width="50%" valign="top">
-<a href="https://omkadam01.github.io/Omkadam01/projects/ai-restoration-studio.html"><img src="./assets/projects/ai-restoration-studio/thumb-v51.png" alt="AI Restoration Studio preview" width="100%"/></a><br/><img src="./assets/projects/ai-restoration-studio/logo.png" alt="AI Restoration Studio logo" height="20" align="absmiddle"/> &nbsp;<strong><a href="https://omkadam01.github.io/Omkadam01/projects/ai-restoration-studio.html">AI Restoration Studio</a></strong><br/>
-<sub><code>9 models · 4,158 paired SEM imgs</code></sub><br/>Two-stage grayscale microscopy and semiconductor image restoration pipeline (Restormer → EDSR ×2) with 9 model benchmarks and a PyQt6 desktop app.<br/>
-<sub>[GitHub](https://github.com/Omkadam01/AI-Restoration-Studio) · [Case Study](https://omkadam01.github.io/Omkadam01/projects/ai-restoration-studio.html)</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://omkadam01.github.io/Omkadam01/projects/hyperluma.html"><img src="./assets/projects/hyperluma/thumb-v51.png" alt="HYPERLUMA preview" width="100%"/></a><br/><strong><a href="https://omkadam01.github.io/Omkadam01/projects/hyperluma.html">HYPERLUMA</a></strong> · <em>SMART Lab collab</em><br/>
-<sub><code>6 classes · HSI + XAI · Win/Pi</code></sub><br/>SMART Lab collaborative prototype combining hyperspectral imaging, soft-voting vision ensembles, and Grad-CAM for retinal fundus research.<br/>
-<sub>[GitHub](https://github.com/Omkadam01/Hyperluma-Portable-Hyperspectrum-Based-Diabetic-Retinopathy-Detection) · [Case Study](https://omkadam01.github.io/Omkadam01/projects/hyperluma.html)</sub>
-</td>
 <td width="50%"></td>
 </tr>
 </table>

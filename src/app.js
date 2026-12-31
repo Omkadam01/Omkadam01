@@ -34,6 +34,7 @@ function fmtTime(sec) {
 const ICONS = {
   play: '<svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg>',
   pause: '<svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>',
+  replay: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>',
   muted: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>',
   unmuted: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>',
   expand: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>',
@@ -76,12 +77,19 @@ function buildMediaSlot(p) {
 
   const video = el("video", {
     muted: "",
-    loop: "",
     playsinline: "",
     preload: "none",
     poster,
-    "aria-label": `${p.name} interactive demo preview`,
+    "aria-label": `${p.name} narrated cinematic teaser`,
   });
+  if (p.captionsUrl) {
+    video.append(el("track", {
+      kind: "captions",
+      src: p.captionsUrl,
+      srclang: "en",
+      label: "English",
+    }));
+  }
   let sourceAttached = false;
   function ensureSource() {
     if (!sourceAttached) {
@@ -93,23 +101,29 @@ function buildMediaSlot(p) {
   const playBtn = el("button", { type: "button", class: "v-btn", "data-act": "play" });
   const muteBtn = el("button", { type: "button", class: "v-btn", "data-act": "mute" });
   const timeLbl = el("span", { class: "v-time", text: "0:00 / 0:00" });
-  const seek = el("input", { type: "range", class: "v-seek", min: "0", max: "100", value: "0", "aria-label": `Seek ${p.name} preview`, title: "Seek preview" });
+  const seek = el("input", { type: "range", class: "v-seek", min: "0", max: "100", value: "0", "aria-label": `Seek ${p.name} teaser`, title: "Seek preview" });
   const fsBtn = el("button", { type: "button", class: "v-btn", "data-act": "fs" });
   const fullLink = p.videoUrl ? el("a", { href: p.videoUrl, target: "_blank", rel: "noopener noreferrer", class: "v-full", text: "Full Demo ↗", title: "Watch full demonstration" }) : null;
 
-  setIcon(playBtn, "pause", "Pause preview");
+  setIcon(playBtn, "play", "Play preview");
   setIcon(muteBtn, "muted", "Unmute preview");
   setIcon(fsBtn, "expand", "Enter fullscreen");
 
   const controls = el("div", { class: "v-controls" }, [playBtn, muteBtn, seek, timeLbl, fsBtn, fullLink]);
-  const hint = el("span", { class: "preview-hint", text: "▶ Hover / tap" });
-  const slot = el("div", { class: "media-slot" }, [img, video, hint, controls]);
+  const hint = el("span", { class: "preview-hint", text: "▶ Hover / tap teaser" });
+  const slot = el("div", { class: "media-slot", tabindex: "0", role: "region", "aria-label": `${p.name} teaser player` }, [img, video, hint, controls]);
 
   let manualMode = false;
+  let endedState = false;
 
   function startPreview(manual = false) {
     pauseActive(slot);
     ensureSource();
+    if (endedState || video.ended) {
+      video.currentTime = 0;
+      endedState = false;
+      hint.textContent = "▶ Hover / tap teaser";
+    }
     activeSlot = slot;
     video.muted = manual ? video.muted : true;
     setIcon(muteBtn, video.muted ? "muted" : "unmuted", video.muted ? "Unmute preview" : "Mute preview");
@@ -126,11 +140,12 @@ function buildMediaSlot(p) {
     if (document.fullscreenElement === slot || document.fullscreenElement === video || manualMode) return;
     video.pause();
     slot.classList.remove("is-playing", "show-controls");
+    setIcon(playBtn, endedState ? "replay" : "play", endedState ? "Replay preview" : "Play preview");
     if (activeSlot === slot) activeSlot = null;
   }
 
   slot.addEventListener("pointerenter", (e) => {
-    if (e.pointerType === "mouse" && !reducedMotion.matches) startPreview(false);
+    if (e.pointerType === "mouse" && !reducedMotion.matches && !endedState) startPreview(false);
   });
   slot.addEventListener("pointerleave", (e) => {
     if (e.pointerType === "mouse") stopPreview();
@@ -138,7 +153,7 @@ function buildMediaSlot(p) {
 
   slot.addEventListener("click", (e) => {
     if (e.target.closest(".v-controls")) return;
-    if (video.paused) startPreview(true);
+    if (video.paused || endedState) startPreview(true);
     else {
       video.pause();
       manualMode = false;
@@ -147,13 +162,41 @@ function buildMediaSlot(p) {
     }
   });
 
+  slot.addEventListener("keydown", (e) => {
+    if (e.target.closest("input, button, a")) return;
+    if (e.key === " " || e.key === "Enter") {
+      e.preventDefault();
+      if (video.paused || endedState) startPreview(true);
+      else {
+        video.pause();
+        manualMode = true;
+        setIcon(playBtn, "play", "Play preview");
+      }
+    } else if (e.key === "ArrowRight" && Number.isFinite(video.duration)) {
+      e.preventDefault();
+      video.currentTime = Math.min(video.duration, video.currentTime + 5);
+    } else if (e.key === "ArrowLeft" && Number.isFinite(video.duration)) {
+      e.preventDefault();
+      video.currentTime = Math.max(0, video.currentTime - 5);
+    }
+  });
+
   playBtn.addEventListener("click", () => {
-    if (video.paused) startPreview(true);
+    if (video.paused || endedState) startPreview(true);
     else {
       video.pause();
       setIcon(playBtn, "play", "Play preview");
       manualMode = true;
     }
+  });
+
+  video.addEventListener("ended", () => {
+    endedState = true;
+    manualMode = false;
+    slot.classList.remove("is-playing", "is-manual", "show-controls");
+    hint.textContent = "↻ Replay teaser";
+    setIcon(playBtn, "replay", "Replay preview");
+    if (activeSlot === slot) activeSlot = null;
   });
 
   muteBtn.addEventListener("click", () => {
@@ -265,6 +308,9 @@ function initTheme() {
 
 async function init() {
   initTheme();
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) pauseActive(null);
+  });
   const [profile, catalog] = await Promise.all([
     fetch("./data/profile.json").then((r) => r.json()),
     fetch("./data/projects.json").then((r) => r.json()),

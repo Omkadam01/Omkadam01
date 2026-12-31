@@ -82,6 +82,7 @@ def sync_repos():
             "logoDarkBg": cur.get("logoDarkBg"),
             "posterUrl": cur.get("posterUrl"),
             "previewVideoUrl": cur.get("previewVideoUrl"),
+            "captionsUrl": cur.get("captionsUrl"),
             "specialization": cur.get("specialization"),
             "version": cur.get("version"),
             "factualNote": cur.get("factualNote"),
