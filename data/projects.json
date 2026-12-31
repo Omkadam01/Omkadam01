@@ -498,22 +498,25 @@
       ],
       "tier": "flagship",
       "type": "Full-Stack AI App",
-      "description": "An evidence-grounded multi-studio document workspace featuring Hybrid RAG (BM25 + Semantic RRF), SSE streaming, Evidence Inspector, Research Studio, Study Studio, and multi-format exports.",
+      "description": "An evidence-grounded document workspace with multi-format uploads, hybrid BM25 and TF-IDF retrieval, live GPT-OSS answers, interactive page citations, Research and Study Studios, and artifact exports.",
       "highlights": [
-        "Balanced FAISS retrieval across multiple uploaded PDFs using MiniLM-L6-v2 (384-d) embeddings.",
-        "6-turn conversational memory persisted in SQLite with optional DuckDuckGo web search augmentation.",
-        "Decoupled React 18 + Vite + Framer Motion frontend and FastAPI async backend."
+        "BM25 and TF-IDF cosine retrieval combined with Reciprocal Rank Fusion for multi-document workspaces.",
+        "GPT-OSS 120B on Groq with a configurable GPT-OSS 20B fallback and visible answer streaming.",
+        "Vercel hosts the React and Vite frontend. Render Free hosts the FastAPI backend."
       ],
-      "limitation": "Answers depend on retrieved chunk coverage and external LLM availability.",
+      "limitation": "Render Free can cold start after inactivity. Temporary storage can reset demo accounts, documents, sessions, and artifacts.",
       "language": "JavaScript",
       "tech": [
         "React 18",
+        "Vite 5",
         "FastAPI",
-        "Hybrid RAG",
-        "BM25 + RRF",
+        "BM25 + TF-IDF",
+        "RRF",
         "SSE",
-        "Groq LLaMA 3.3",
-        "SQLite WAL"
+        "Groq GPT-OSS",
+        "SQLite WAL",
+        "Render",
+        "Vercel"
       ],
       "stars": 3,
       "forks": 0,
@@ -522,10 +525,10 @@
       "createdAt": "2026-06-25",
       "liveUrl": "https://documind-ai-beige.vercel.app/",
       "videoUrl": "https://drive.google.com/file/d/1BVhkdhrlCVOmGRUUUyOOHXGTVyvonMZ6/view",
-      "reportUrl": null,
-      "release": null,
+      "reportUrl": "https://github.com/Omkadam01/DocuMind-AI/releases/download/v3.0.0/DocuMind_AI_v3.0_Technical_Report.pdf",
+      "release": "v3.0.0",
       "imageUrl": "./assets/projects/documind-ai/thumb-v51.png",
-      "metricBadge": "v3.0 Hybrid RAG · SSE · 5 Exports",
+      "metricBadge": "v3.0.0 · GPT-OSS · Live SSE",
       "related": [
         "FasalBima-Sathi",
         "VeriNexxa-AI"
@@ -539,8 +542,8 @@
       "previewVideoUrl": "./assets/videos/documind-ai-preview.mp4?v=5.2",
       "logoDarkBg": false,
       "specialization": "Intelligent Document Analysis & RAG",
-      "version": "v3.0 RC (Live: v2.0)",
-      "factualNote": "v3.0 screenshots & preview are from the local release candidate; live Vercel hosts v2.0."
+      "version": "v3.0.0",
+      "factualNote": "Production v3.0.0 verified with real GPT-OSS answers, streamed tokens, and interactive source citations. Render Free can cold start after inactivity. Temporary storage can reset demo accounts, documents, sessions, and artifacts."
     },
     {
       "id": "uplift-modeling-marketing-campaign",

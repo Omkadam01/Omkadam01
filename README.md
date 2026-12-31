@@ -36,7 +36,7 @@ My work spans **AI, scientific research, and intelligent systems**—from indust
 <td width="50%" valign="top">
 <a href="https://omkadam01.github.io/Omkadam01/projects/documind-ai.html"><img src="./assets/projects/documind-ai/thumb-v51.png" alt="DocuMind AI preview" width="100%"/></a><br/><img src="./assets/projects/documind-ai/logo.svg" alt="DocuMind AI logo" height="20" align="absmiddle"/> &nbsp;<strong><a href="https://omkadam01.github.io/Omkadam01/projects/documind-ai.html">DocuMind AI</a></strong><br/>
 <sub><code>v3.0 Hybrid RAG · SSE · 5 Exports</code></sub><br/>An evidence-grounded multi-studio document workspace featuring Hybrid RAG (BM25 + Semantic RRF), SSE streaming, Evidence Inspector, Research Studio, Study Studio, and multi-format exports.<br/>
-<sub>[Live Application](https://documind-ai-beige.vercel.app/) · [Watch Demo](https://drive.google.com/file/d/1BVhkdhrlCVOmGRUUUyOOHXGTVyvonMZ6/view) · [GitHub](https://github.com/Omkadam01/DocuMind-AI) · [Case Study](https://omkadam01.github.io/Omkadam01/projects/documind-ai.html)</sub>
+<sub>[Live Application](https://documind-ai-beige.vercel.app/) · [Watch Demo](https://drive.google.com/file/d/1BVhkdhrlCVOmGRUUUyOOHXGTVyvonMZ6/view) · [v3.0.0 Release](https://github.com/Omkadam01/DocuMind-AI/releases/tag/v3.0.0) · [GitHub](https://github.com/Omkadam01/DocuMind-AI) · [Case Study](https://omkadam01.github.io/Omkadam01/projects/documind-ai.html)</sub>
 </td>
 </tr>
 <tr>
@@ -127,7 +127,7 @@ My work spans **AI, scientific research, and intelligent systems**—from indust
 | Project | Specialization | Technologies | Type | Links |
 | :--- | :--- | :--- | :--- | :--- |
 | **[FasalBima Sathi](https://github.com/Omkadam01/FasalBima-Sathi)** | A multilingual, source-grounded AI assistant that simplifies crop… | `Python · FastAPI · LangGraph` | Original | [Case](https://omkadam01.github.io/Omkadam01/projects/fasalbima-sathi.html) · [Repo](https://github.com/Omkadam01/FasalBima-Sathi) · [Live](https://fasalbima-sathi.onrender.com/) |
-| **[DocuMind AI](https://github.com/Omkadam01/DocuMind-AI)** | An evidence-grounded multi-studio document workspace featuring Hy… | `React 18 · FastAPI · Hybrid RAG` | Original | [Case](https://omkadam01.github.io/Omkadam01/projects/documind-ai.html) · [Repo](https://github.com/Omkadam01/DocuMind-AI) · [Live](https://documind-ai-beige.vercel.app/) |
+| **[DocuMind AI](https://github.com/Omkadam01/DocuMind-AI)** | Hybrid document retrieval, streamed GPT-OSS answers and page-level citations | `React 18 · FastAPI · Groq GPT-OSS · Render` | Original | [Case](https://omkadam01.github.io/Omkadam01/projects/documind-ai.html) · [Release](https://github.com/Omkadam01/DocuMind-AI/releases/tag/v3.0.0) · [Live](https://documind-ai-beige.vercel.app/) |
 
 </details>
 
