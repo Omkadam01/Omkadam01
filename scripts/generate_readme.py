@@ -29,6 +29,8 @@ def build_flagship_cards(projects: list[dict], flagship_order: list[str], portfo
                 links.append(f"[Live Application]({p['liveUrl']})")
             if p.get("videoUrl"):
                 links.append(f"[Watch Demo]({p['videoUrl']})")
+            if p["id"] == "DocuMind-AI" and p.get("release"):
+                links.append(f"[{p['release']} Release]({p['url']}/releases/tag/{p['release']})")
             links.append(f"[GitHub]({p['url']})")
             links.append(f"[Case Study]({case_url})")
             collab = " · <em>SMART Lab collab</em>" if p.get("isFork") else ""
@@ -76,6 +78,8 @@ def build_atlas_tables(domains: list[dict], projects: list[dict], portfolio_url:
                 links.insert(0, f"[Case]({portfolio_url.rstrip('/')}/projects/{p['slug']}.html)")
             if p.get("liveUrl"):
                 links.append(f"[Live]({p['liveUrl']})")
+            if p["id"] == "DocuMind-AI" and p.get("release"):
+                links.insert(1, f"[Release]({p['url']}/releases/tag/{p['release']})")
             table_rows.append(
                 f"| **[{p['name']}]({p['url']})** | {spec} | `{tech}` | {kind} | {' · '.join(links)} |"
             )
